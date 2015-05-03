@@ -1,5 +1,3 @@
-#BadArma Wiki
-
 Come here to learn how to walk for 4km and get blown up. Also come here to make missions where people walk for 4km and get blown up.
 
 ##Scripts
