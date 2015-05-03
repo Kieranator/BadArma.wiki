@@ -14,4 +14,4 @@ Template missions to quickly set up different scenarios. Adversarial missions, B
 
 #Documents
 
-Wiki pages with useful information for players. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
+Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
