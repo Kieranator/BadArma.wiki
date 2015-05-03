@@ -1,5 +1,7 @@
 #BadArma Wiki
 
+Come here to learn how to walk for 4km and get blown up. Also come here to make missions where people walk for 4km and get blown up.
+
 ##Scripts
 
 Collection of miscellaneous scripts to automate tedious tasks that missions commonly require. Examples include setting up radios, adding group markers to the map, and "game on" scripts.
