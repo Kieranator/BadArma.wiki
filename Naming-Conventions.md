@@ -1,7 +1,7 @@
 Summary here. We need naming conventions cause Arma is a mule. Missions are hard to sort. Player slots have shitty names and you can't rename groups on the lobby screen.
 
 ###Mission Names
-All mission names should start with [MissionType PlayerCount]. For example:
+All mission names should start with [missionType playerCount]. For example:
 
 >[CO 8-30] Liberate Hitler's Remains
 
