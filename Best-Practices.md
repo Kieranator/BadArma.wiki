@@ -1,3 +1,4 @@
+##Naming Conventions
 Summary here. We need naming conventions cause Arma is a mule. Missions are hard to sort. Player slots have shitty names and you can't rename groups on the lobby screen.
 
 ###Mission Names
