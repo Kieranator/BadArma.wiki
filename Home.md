@@ -8,7 +8,7 @@ Wiki pages with useful information for players and mission makers. Badger Need-t
 Text and video tutorials to help editors get started
 
 ###[Naming Conventions](https://github.com/Kieranator/BadArma/wiki/Naming-Conventions)
-Some naming rules that help keep things more consistent
+Some naming rules that help keep missions more consistent
 
 #Mission Templates
 
