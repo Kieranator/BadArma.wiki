@@ -1,4 +1,4 @@
-
+Summary here. We need naming conventions cause Arma is a mule. Missions are hard to sort. Player slots have shitty names and you can't rename groups on the lobby screen.
 
 ###Mission Names
 All mission names should start with [MissionType PlayerCount]. For example:
@@ -19,3 +19,7 @@ Other example mission names:
 >[CO 10-25] 
 >[ADV 3-100] Everyone Murder Ronnie  
 >[CO 12] Operation Merc Pig Go Home  
+
+
+###Unit Descriptions
+A playable unit's "Description" determines the name you see when you are slotting up for a mission. By default, this is the name of the unit's 'type' such as "Team Leader," or "Rifleman." The main reason this is problematic is because you can't change group names on the lobby screen. That means they always say Alpha 1-1, Alpha 1-2, Alpha 2-1, etc., even though they change once in-game. To help alleviate confusion, we use the unit's description to more explicitly describe their role. For example, instead of "Team Leader," use "Team Leader - Bravo" so that players seeing that group know it's bravo squad.
