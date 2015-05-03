@@ -1,5 +1,13 @@
 Welcome 2 BadArma wiki! Come here to learn how to walk 4km and get blown up. Also come here to make missions where people walk 4km and get blown up.
 
+#Documents
+
+Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
+
+#Mission Templates
+
+Template missions to quickly set up different scenarios. Adversarial missions, Badger Alliance 2, Area Control, etc.
+
 #Scripts
 
 Collection of miscellaneous scripts to automate tedious tasks that missions commonly require. Examples include setting up radios, adding group markers to the map, and "game on" scripts.
@@ -7,11 +15,3 @@ Collection of miscellaneous scripts to automate tedious tasks that missions comm
 ###[deployUnit.sqf](https://github.com/Kieranator/BadArma/blob/master/scripts/deployUnit.sqf)
 * Helper script for creating missions with in-game briefing (Also see mission template 
 [here](todo)).
-
-#Mission Templates
-
-Template missions to quickly set up different scenarios. Adversarial missions, Badger Alliance 2, Area Control, etc.
-
-#Documents
-
-Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
