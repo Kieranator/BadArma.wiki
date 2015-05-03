@@ -1,3 +1,5 @@
+Editing Arma isn't that difficult, but it has a steep learning curve. SQF syntax is ugly, and the mission editor is not intuitively designed. These tutorials will help you get over that initial hurdle so you can build virtual murder fast.
+
 #Video Tutorials
 
 There are a lot of really good video tutorials for the Arma 3 editor and scripting. Most of them start out very simplistic and ramp up in complexity to show off different features of the editor. If you're looking for something specific, they probably have a video showcasing it.
