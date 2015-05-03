@@ -16,7 +16,7 @@ Player count expresses the number of slots the mission has:
 
 Other example mission names:
 >[ADV 24] Murder Everyone
->[CO 10-25] Badger Down
+>[CO 10-25] Badger Down  
 >[ADV 3-100] Everyone Murder Ronnie  
 >[CO 12] Operation Merc Pig Go Home  
 
