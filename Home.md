@@ -4,6 +4,9 @@ Welcome 2 BadArma wiki! Come here to learn how to walk 4km and get blown up. Als
 
 Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
 
+###[Editor Quick-Start Guide](Editor-Quick-Start)
+Go here if you're new to making Arma missions and want to get up and running as fast as possible.
+
 ###[Tutorials](Tutorials)
 Text and video tutorials to help editors get started.
 
