@@ -4,10 +4,10 @@ Welcome 2 BadArma wiki! Come here to learn how to walk 4km and get blown up. Als
 
 Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
 
-###[Tutorials](https://github.com/Kieranator/BadArma/wiki/Tutorials)
+###[Tutorials](Tutorials)
 Text and video tutorials to help editors get started
 
-###[Naming Conventions](https://github.com/Kieranator/BadArma/wiki/Naming-Conventions)
+###[Naming Conventions](Naming-Conventions)
 Some naming rules that help keep missions more consistent
 
 #Mission Templates
