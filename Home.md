@@ -7,14 +7,14 @@ Wiki pages with useful information for players and mission makers. Badger Need-t
 ###[Editor Quick-Start Guide](Editor-Quick-Start)
 Go here if you're new to making Arma missions and want to get up and running as fast as possible.
 
+###[Badger Handbook](Badger-Handbook)
+Need-to-know cheat sheet for not being a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for yourself and others.
+
 ###[Tutorials](Tutorials)
 Text and video tutorials that cover almost everything you need to know, from making your first mission to complex triggers and AI interaction.
 
 ###[Naming Conventions](Naming-Conventions)
 Some naming practices that help keep missions more consistent.
-
-###[Badger Handbook](Badger-Handbook)
-Need-to-know cheat sheet for not being a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for yourself and others.
 
 #Mission Templates
 
