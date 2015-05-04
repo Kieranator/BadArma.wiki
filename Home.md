@@ -8,7 +8,7 @@ Wiki pages with useful information for players and mission makers. Badger Need-t
 Go here if you're new to making Arma missions and want to get up and running as fast as possible.
 
 ###[Tutorials](Tutorials)
-Text and video tutorials to help editors get started.
+Text and video tutorials that cover almost everything you need to know, from making your first mission to complex triggers and AI interaction.
 
 ###[Naming Conventions](Naming-Conventions)
 Some naming rules that help keep missions more consistent.
