@@ -11,7 +11,7 @@ Go here if you're new to making Arma missions and want to get up and running as 
 Text and video tutorials that cover almost everything you need to know, from making your first mission to complex triggers and AI interaction.
 
 ###[Naming Conventions](Naming-Conventions)
-Some naming rules that help keep missions more consistent.
+Some naming practices that help keep missions more consistent.
 
 ###[Badger Handbook](Badger-Handbook)
 Need-to-know cheat sheet for not being a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for yourself and others.
