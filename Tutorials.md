@@ -2,7 +2,7 @@ Editing Arma isn't that difficult, but it has a steep learning curve. SQF syntax
 
 #Video Tutorials
 
-There are a lot of really good video tutorials for the Arma 3 editor and scripting. Most of them start out very simplistic and ramp up in complexity to show off different features of the editor. If you're looking for something specific, they probably have a video showcasing it.
+There are a lot of good video tutorials for the Arma 3 editor and scripting. Most of them start out very simplistic and ramp up in complexity to show off different features of the editor. If you're looking for something specific, they probably have a video showcasing it.
 
 ##[Jester814](https://www.youtube.com/playlist?list=PLmfRxJX4Bs7FkhsducKrEmH5TBphUYzJV)
 
