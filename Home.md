@@ -11,7 +11,7 @@ Text and video tutorials to help editors get started
 Some naming rules that help keep missions more consistent
 
 ###[Badger Handbook](Badger-Handbook)
-A quick reference of need-to-know information if you don't wanna be a fuckerlord. These are rules or suggestions that help you avoid making the gameplay experience shitty for other people.
+A quick reference of need-to-know information if you don't wanna be a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for other people.
 
 #Mission Templates
 
