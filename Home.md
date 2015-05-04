@@ -5,10 +5,10 @@ Welcome 2 BadArma wiki! Come here to learn how to walk 4km and get blown up. Als
 Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
 
 ###[Tutorials](Tutorials)
-Text and video tutorials to help editors get started
+Text and video tutorials to help editors get started.
 
 ###[Naming Conventions](Naming-Conventions)
-Some naming rules that help keep missions more consistent
+Some naming rules that help keep missions more consistent.
 
 ###[Badger Handbook](Badger-Handbook)
 Need-to-know cheat sheet for not being a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for yourself and others.
