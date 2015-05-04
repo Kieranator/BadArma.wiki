@@ -1,0 +1,1 @@
+A quick reference of need-to-know information if you don't wanna be a fuckerlord.
