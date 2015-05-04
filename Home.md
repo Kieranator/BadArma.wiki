@@ -20,4 +20,4 @@ Collection of miscellaneous scripts to automate tedious tasks that missions comm
 
 ###[deployUnit.sqf](https://github.com/Kieranator/BadArma/blob/master/scripts/deployUnit.sqf)
 * Helper script for creating missions with in-game briefing (Also see mission template 
-[here](todo)).
+[here](TODO)).
