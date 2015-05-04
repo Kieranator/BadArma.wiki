@@ -1,3 +1,5 @@
+![](http://i.imgur.com/7CtdrXw.gif)
+
 Welcome 2 BadArma wiki! Come here to learn how to walk 4km and get blown up. Also come here to make missions where people walk 4km and get blown up.
 
 #Documents
