@@ -9,40 +9,48 @@ The breakdown of groups is as follows:
 **Platoon Lead**
 * Platoon Team Leader
 * Marksman
-* Medic  
+* Medic
+ 
 **Alpha 1**  
 * Alpha Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
-* AT Rifleman  
+* AT Rifleman
+
 **Alpha 2**
 * Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
-* AT Rifleman  
+* AT Rifleman
+
 **Bravo 1**
 * Bravo Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
-* AT Rifleman  
+* AT Rifleman
+
 **Bravo 2**
 * Fireteam Leader
 * Machine Gunner  
 * Asst. Machine Gunner
-* AT Rifleman  
+* AT Rifleman
+
 **Weapons Squad Lead**
-* Squad Leader  
+* Squad Leader
+
 **Medium Machine-gun 1**
 * Weapons Operator
-* Weapons Assistant  
+* Weapons Assistant
+
 **Medium Machine-gun 2**
 * Weapons Operator
 * Weapons Assistant  
 **Medium Anti-Tank 1**
 * Weapons Operator
-* Weapons Assistant  
+* Weapons Assistant
+
 **Medium Anti-Tank 2**
 * Weapons Operator
-* Weapons Assistant  
+* Weapons Assistant
 
 #For Mission Creators
