@@ -39,18 +39,19 @@ The breakdown of groups is as follows:
 * Squad Leader
 
 **Medium Machine-gun 1**
-* Weapons Operator
-* Weapons Assistant
+* MMG Operator
+* MMG Assistant
 
 **Medium Machine-gun 2**
-* Weapons Operator
-* Weapons Assistant  
+* MMG Operator
+* MMG Assistant  
+
 **Medium Anti-Tank 1**
-* Weapons Operator
-* Weapons Assistant
+* MAT Operator
+* MAT Assistant
 
 **Medium Anti-Tank 2**
-* Weapons Operator
-* Weapons Assistant
+* MAT Operator
+* MAT Assistant
 
 #For Mission Creators
