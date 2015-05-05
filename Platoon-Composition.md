@@ -11,46 +11,46 @@ The breakdown of groups is as follows:
 * Marksman
 * Medic
  
-**Alpha 1**  
+**Alpha 1 - (A1)**
 * Alpha Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
 
-**Alpha 2**
+**Alpha 2 - (A2)**
 * Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
 
-**Bravo 1**
+**Bravo 1 - (B1)**
 * Bravo Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
 
-**Bravo 2**
+**Bravo 2 - (B2)**
 * Fireteam Leader
 * Machine Gunner  
 * Asst. Machine Gunner
 * AT Rifleman
 
-**Weapons Squad Lead**
+**Weapons Squad Lead - (WSL)**
 * Squad Leader
 
-**Medium Machine-gun 1**
+**Medium Machine-gun 1 - (MMG1)**
 * MMG Operator
 * MMG Assistant
 
-**Medium Machine-gun 2**
+**Medium Machine-gun 2 - (MMG2)**
 * MMG Operator
 * MMG Assistant  
 
-**Medium Anti-Tank 1**
+**Medium Anti-Tank 1 - (MAT1)**
 * MAT Operator
 * MAT Assistant
 
-**Medium Anti-Tank 2**
+**Medium Anti-Tank 2 - (MAT2)**
 * MAT Operator
 * MAT Assistant
 
