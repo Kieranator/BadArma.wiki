@@ -6,42 +6,42 @@ The third squad is a weapons team, consisting of a Team Leader, two Medium Machi
 
 The breakdown of groups is as follows:
 
-**Platoon Lead**
+**Platoon Lead**  
 * Platoon Team Leader
 * Marksman
 * Medic
-**Alpha 1**
+**Alpha 1**  
 * Alpha Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-**Alpha 2**
+**Alpha 2**  
 * Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-**Bravo 1**
+**Bravo 1**  
 * Bravo Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-**Bravo 2**
+**Bravo 2**  
 * Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-**Weapons Squad Lead**
+**Weapons Squad Lead**  
 * Squad Leader
-**Medium Machine-gun 1**
+**Medium Machine-gun 1**  
 * Weapons Operator
 * Weapons Assistant
-**Medium Machine-gun 2**
+**Medium Machine-gun 2**  
 * Weapons Operator
 * Weapons Assistant
-**Medium Anti-Tank 1**
+**Medium Anti-Tank 1**  
 * Weapons Operator
 * Weapons Assistant
-**Medium Anti-Tank 2**
+**Medium Anti-Tank 2**  
 * Weapons Operator
 * Weapons Assistant
 
