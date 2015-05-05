@@ -1,35 +1,48 @@
 Platoon composition can get complicated in Arma. A simulator is never going to be the same as an actual military, nor do we want it to be. This is compounded by low/fluctuating player counts, as well as the multi-role nature of Arma missions, which goes outside the scope of a real military operation.
 
 #For Players
-Currently our platoon is separated into four-man fireteams, with the leader of Alpha 1 and Bravo 1 acting as both FTL and squad lead for Alpha and Bravo squad respectively. The leader of Alpha 2 and Bravo 2 will only be responsible for themselves and their fireteam members. The breakdown of groups is as follows:
+Currently our platoon is separated into four-man fireteams, with the leader of Alpha 1 and Bravo 1 acting as both FTL and squad lead for Alpha and Bravo squad respectively. The leader of Alpha 2 and Bravo 2 is only responsible for themselves and their fireteam members.  
+The third squad is a weapons team, consisting of a Team Leader, two Medium Machine-gun teams and two Medium Anti-Tank teams, each consisting of a weapons operator and an assistant for ranging and ammo.
+
+The breakdown of groups is as follows:
 
 **Platoon Lead**
 * Platoon Team Leader
 * Marksman
 * Medic
-
 **Alpha 1**
 * Alpha Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-
 **Alpha 2**
 * Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-
 **Bravo 1**
 * Bravo Squad Lead / Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
-
 **Bravo 2**
 * Fireteam Leader
 * Machine Gunner
 * Asst. Machine Gunner
 * AT Rifleman
+**Weapons Squad Lead**
+* Squad Leader
+**Medium Machine-gun 1**
+* Weapons Operator
+* Weapons Assistant
+**Medium Machine-gun 2**
+* Weapons Operator
+* Weapons Assistant
+**Medium Anti-Tank 1**
+* Weapons Operator
+* Weapons Assistant
+**Medium Anti-Tank 2**
+* Weapons Operator
+* Weapons Assistant
 
 #For Mission Creators
