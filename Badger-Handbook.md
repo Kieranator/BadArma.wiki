@@ -30,7 +30,21 @@ These are best practices, don't freak out about it. Get someone's attention and 
 -**Don't cross in front of people.** If you run in front of someone in combat or stand up into their line of fire, you'll likely be wounded or killed; you won't like it and neither will they. Move past people by going behind them or get their attention and tell them you have to cross.   
 -**Stay with your team.** This applies to your fireteam and 'buddy' team, leaders can assign colored buddy teams visible on the ST fireteam hud. Stick with your team and check for casualties frequently, don't leave unconscious teammates behind if at all possible.  
 
-Building these habits will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence.
+Building these habits will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence. More good shit follows:
+
+###Situational Awareness
+There are a million (at least like a dozen) arma videos wherein a squad of delta force operators tactically operate past a bush, and mere meters away some chucklefuck ak-wielding kebab is sitting in said bush/tree/grass. Delta takes multiple casualties from behind, from a single enemy, before they spin around and 360 mag dump him. They walked through an area and, because they'd been there, they assumed it was clear. If they'd had rear security they might have controlled or prevented the damage. If they were more aware they might have spotted and killed him easily. 
+
+Situational awareness is a broad topic, but it's always extremely important, maintaining high situational awareness and staying alert should be a top priority. Primarily you want to spot the enemy before they spot you.
+
+
+###Formations
+Like using the fireteam/squad/platoon structure, we also use formations for the same reasons: they help us kill things and not die. Formations you should know are wedge (top left), line (bottom left), and column (right).
+
+![wedge line column](http://i.imgur.com/4BijZBz.png)
+(someone please replace this, i made it on a fucking phone)
+
+Your fireteam leader will decide your team's formation based on the situation, use wedge by default. Using a formation is simple: when the leading element moves, everyone else moves to maintain the formation's general shape, matching the leader's pace and stopping when he stops. Formations are guides, they let one element control the movement of many others, useful for manuevering teams, squads, even platoons. They also let us control exposure and direct fire. Don't stress trying to maintain a perfect formation, deviate a few meters to take cover during a halt, etc.
 
 ###Enfilade and Defilade: the english weak against foreign cultural invasion since forever?
 The English started using specific military tactics with their archers to murder the French, then named the concepts with french words. I dont know if that's cool or not but it's too late now, we have to deal with this shit.
@@ -44,16 +58,6 @@ And here's defilade, sometimes called dead space when defending.
 ![deadspace](http://i.imgur.com/2TeB3Kv.png)
 
 Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just firing such that the rounds fall to impact an area the firer can't see.
-
-###Formations
-Like using the fireteam/squad/platoon structure, we also use formations for the same reasons: they help us kill things and not die. Formations you should know are wedge (top left), line (bottom left), and column (right).
-
-![wedge line column](http://i.imgur.com/4BijZBz.png)
-(someone please replace this, i made it on a fucking phone)
-
-Your fireteam leader will specify the formation they want, use wedge by default.
-
-Wedge offers a balance of firepower, safety, and control. Line maximizes firepower at the cost of safety and places everyone in  potential flanking enfilade. Column maximizes control but offers little firepower to the front and places everyone in frontal enfilade. Classically, team lead will be front and center, your automatic rifleman will be on one side, and the grenadier and rifleman will take the other side. 
 
 ###Casualties
 When a teammate goes down, first remember that you can't save them if you're dead. If they are downed in initial contact, take cover and start fighting. The best thing you can do to save a wounded friendly in combat is often killing the enemy. Determine if the downed friendly is incapacitated or dead, wounded players will lie on the ground face down in a particular way while dead players will be fully ragdolled and drop their weapon. If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. 
