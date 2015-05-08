@@ -14,8 +14,9 @@ As a fireteam member, please:
 -**Listen to your team leader.** Team leaders tend to be experienced, but have their hands full trying to keep you alive and accomplish the task given to them. They absolutely need your attention and cooperation.   
 -**Control your fire.** Firing accidentally or unnecessarily can spoil stealth, ruin an ambush, or cause friendly fire. In active combat you'll be weapons free, otherwise ask your team leader first. While holding fire, there are notable exceptions in which you may open fire immediately. If an identified enemy points his weapon at you or a teammate, especially in close range, open fire. Acting in self defense or to prevent a friendly casualty is acceptable, as is returning fire if the enemy engages you. If time allows, always ask first.   
 -**Watch your spacing/interval.** Do not bunch up with other players, keep several meters away from people whenever possible. Explosives and machineguns decimate clustered groups. Maintain a 10 meter interval in open terrain.   
--**Know where friendlies are.** This prevents friendly fire and will help you determine where to watch for enemy. Map markers show friendly positions, but limit your time spent with the map open, even while halted. More on situational awareness later.   
--**Pull security.** Everyone in your fireteam should be watching a different area. If you're on the left side of a moving formation, watch your left flank. If no one is covering the rear when halted, cover it. People naturally look inward and at each other when talking in a group, or all become focused on the main contact straight ahead. Keep eyes outward, if an enemy surprises you friendlies will be wounded or killed.   
+-**Know where friendlies are.** This prevents friendly fire and will help you determine where to watch for enemy. Map markers show friendly positions, and players often mark where they spotted enemies. Limit time spent with the map open, even while halted.   
+-**Pull security.** Everyone in your fireteam should be watching a different area. If you're on the left side of a moving formation, watch your left flank. When halting, crouch, take cover, and scan for enemy. If no one is covering the rear when halted, do it. Some areas are potentially more dangerous or threatening to your team, like a thick treeline that comes right up to your defenses or a dominant ridge friendlies have not yet secured. These areas might deserve more attention. Identify danger areas, pick one nobody is watching, and cover it. **Scanning includes listening**, listening is one of the most common ways to discover nearby vehicles. Listening carefully for footsteps and careless voices can alert you to immediate danger.    
+People naturally look inward and at each other when talking in a group, or become focused on the main contact straight ahead. Keep eyes outward, actively avoid tunnel vision. If an enemy surprises you, friendlies will be wounded or killed.   
 -**Call out contacts.** Actively look for enemy and use local comms to tell teammates when you spot any. Give direction, distance, type, size, activity, and other useful observations, e.g. you see soldiers carrying anti-tank launchers.    
 "Contact front, 200 meters, infantry squad, walking west."     
 "Contact, 110 degrees, 600 meters, 2 APCs with cannons, moving south on the road out of town."    
@@ -30,21 +31,41 @@ These are best practices, don't freak out about it. Get someone's attention and 
 -**Don't cross in front of people.** If you run in front of someone in combat or stand up into their line of fire, you'll likely be wounded or killed; you won't like it and neither will they. Move past people by going behind them or get their attention and tell them you have to cross.   
 -**Stay with your team.** This applies to your fireteam and 'buddy' team, leaders can assign colored buddy teams visible on the ST fireteam hud. Stick with your team and check for casualties frequently, don't leave unconscious teammates behind if at all possible.  
 
-Building these habits will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence. More good shit follows:
+Learning and applying these concepts will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence. More good shit follows.
 
-###Situational Awareness
-There are a million (at least like a dozen) arma videos wherein a squad of delta force operators tactically operate past a bush, and mere meters away some chucklefuck ak-wielding kebab is sitting in said bush/tree/grass. Delta takes multiple casualties from behind, from a single enemy, before they spin around and 360 mag dump him. They walked through an area and, because they'd been there, they assumed it was clear. If they'd had rear security they might have controlled or prevented the damage. If they were more aware they might have spotted and killed him easily. 
+##Situational Awareness
+There are a million (at least like a dozen) arma videos wherein a squad of delta force operators tactically operate past a bush, and mere meters away some chucklefuck ak-wielding kebab is sitting in said bush/tree/grass. Delta takes multiple casualties from behind, from a single enemy, before they 360 mag dump him. They walked through an area and, because they'd been there, they assumed it was clear. If they'd had rear security they might have controlled or prevented the damage. If they were more aware, and had cleared the area, they might have spotted and killed him easily. 
 
-Situational awareness is a broad topic, but it's always extremely important, maintaining high situational awareness and staying alert should be a top priority. Primarily you want to spot the enemy before they spot you.
+Situational awareness is a broad topic, but it's always incredibly important. Maintaining high situational awareness and staying alert is a top priority for everyone. Most basic concepts have already been mentioned or explained, like covering sectors and dangerous areas, scanning for enemy at all times, avoiding tunnel vision, and keeping track of friendly positions via the map. 
 
+Primarily, you want to spot the enemy before they spot you. Spot the one enemy sticking out from concealment that gives away an ambush. Keep scanning, never let your guard down. Pay attention to the bases of trees and bushes, any hard cover like rocks, walls, or structures, especially tall or dominating structures that would attract machinegunners or marksmen. Beware windows, doors, stairwells or other superstructures on rooftops, corners, and keep an eye out for flattened bushes and felled trees. They can indicate a vehicle's passage.
 
-###Formations
-Like using the fireteam/squad/platoon structure, we also use formations for the same reasons: they help us kill things and not die. Formations you should know are wedge (top left), line (bottom left), and column (right).
+##Formations
+Similar to our team structure, we use formations because they help us kill things and not die. You need to know wedge (top left), line (bottom left), and column (right).
 
 ![wedge line column](http://i.imgur.com/4BijZBz.png)
 (someone please replace this, i made it on a fucking phone)
 
-Your fireteam leader will decide your team's formation based on the situation, use wedge by default. Using a formation is simple: when the leading element moves, everyone else moves to maintain the formation's general shape, matching the leader's pace and stopping when he stops. Formations are guides, they let one element control the movement of many others, useful for manuevering teams, squads, even platoons. They also let us control exposure and direct fire. Don't stress trying to maintain a perfect formation, deviate a few meters to take cover during a halt, etc.
+Your fireteam leader will decide your team's formation based on the situation, use wedge by default. Using a formation is simple: when the leading element moves, everyone else moves to maintain the formation's general shape, matching the leader's pace and stopping when he stops. Formations are guides, they let one element control the movement of many others, useful for manuevering teams, squads, even platoons. They also let us control exposure and direct fire. Don't stress trying to maintain a perfect formation, deviate a few meters to take cover during a halt.
+
+##Medical System
+When you get injured, take cover if possible and diagnose yourself through self-interaction. If the wound resulted in light bleeding on a single limb, you have time before you need medical attention. More bleeding body parts or heavy bleeding requires more urgent attention. Keep fighting if needed, else stop the bleeding with bandages. If severely wounded you may not have enough bandages, let your leader know and ask for help from teammates or a medic. 
+
+If severely wounded, it's likely that you'll be incapacitated and fall face down, unable to move or speak. Whether you survive is up to your teammates and the situation. After some time there's a chance you will regain consciousness on your own, use this brief time to call out to friendlies or attempt to stop your bleeding. The more blood you lose, the more likely you will pass out even once your wounds are bandaged. Hopefully the medic will find you, stop your bleeding, and inject you with epinephrine, or epi. Epi forces you to regain consciousness, but if you've lost too much blood you'll fall unconscious again. Have a teammate give you blood with a bloodbag to resolve this.
+
+Once you're bandaged, awake, and have received blood if needed, you may notice your vision is affected and shaky or your weapon isn't held as steady. Pain causes this, inject morphine to reduce pain. Everyone should start with a single morphine injector, the medic carries more. It may take more than one injector to fix you, but never take more than 3 in a short period. You will fall down, do the kickin chicken, and die.
+
+In short:   
+-**Diagnose.** Don't forget what's broke or you'll have to diagnose again.   
+-**Bandage wounds.** Light/moderate wounds require one bandage, heavy needs 2.   
+-**Inject epi if unconscious.** Usually only medics carry epi.   
+-**Give bloodbag if needed.** Do this before epi if they're really low.   
+-**Inject morphine if needed.** Only need it if it's effecting your aim.   
+
+##Casualties
+When a teammate goes down, first remember that you can't save them if you're dead. If they are downed in initial contact, take cover and start fighting. The best thing you can do to save a wounded friendly in combat is often killing the enemy. Determine if the downed friendly is incapacitated or dead, wounded players will lie on the ground face down in a particular way while dead players will be fully ragdolled and drop their weapon. 
+
+If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Once you accomplish this or the fight has moved away, attempt to stop their bleeding and notify your team leader if they need a medic. Marking their location '[name of wounded] MEDIC' on the map can be helpful.
 
 ###Enfilade and Defilade: the english weak against foreign cultural invasion since forever?
 The English started using specific military tactics with their archers to murder the French, then named the concepts with french words. I dont know if that's cool or not but it's too late now, we have to deal with this shit.
@@ -57,12 +78,8 @@ And here's defilade, sometimes called dead space when defending.
 
 ![deadspace](http://i.imgur.com/2TeB3Kv.png)
 
-Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just firing such that the rounds fall to impact an area the firer can't see.
+Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just firing such that the rounds fall to impact an area the firer can't see. 
 
-###Casualties
-When a teammate goes down, first remember that you can't save them if you're dead. If they are downed in initial contact, take cover and start fighting. The best thing you can do to save a wounded friendly in combat is often killing the enemy. Determine if the downed friendly is incapacitated or dead, wounded players will lie on the ground face down in a particular way while dead players will be fully ragdolled and drop their weapon. If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. 
-
-Sit aware
 Sights + plus left lean
 Bore line 
 Tracers
@@ -73,7 +90,6 @@ Middle mouse safety
 Alt tab
 Mark map 
 compass
-When wounded
 Receiving ff
 
 More info at [TTP3 - Basic Infantry](http://ttp3.dslyecxi.com/2_basic_infantry.php)
