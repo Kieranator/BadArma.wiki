@@ -51,7 +51,7 @@ Your fireteam leader will decide your team's formation based on the situation, u
 ##Medical System
 When you get injured, take cover if possible and diagnose yourself through self-interaction. If the wound resulted in light bleeding on a single limb, you have time before you need medical attention. More bleeding body parts or heavy bleeding requires more urgent attention. Keep fighting if needed, else stop the bleeding with bandages. If severely wounded you may not have enough bandages, let your leader know and ask for help from teammates or a medic. 
 
-If severely wounded, it's likely that you'll be incapacitated and fall face down, unable to move or speak. Whether you survive is up to your teammates and the situation. After some time there's a chance you will regain consciousness on your own, use this brief time to call out to friendlies or attempt to stop your bleeding. The more blood you lose, the more likely you will pass out even once your wounds are bandaged. Hopefully the medic will find you, stop your bleeding, and inject you with epinephrine, or epi. Epi forces you to regain consciousness, but if you've lost too much blood you'll fall unconscious again. Have a teammate give you blood with a bloodbag to resolve this.
+If severely wounded, it's likely that you'll be incapacitated and fall face down, unable to move or speak. Whether you survive is up to your teammates and the situation. After some time there's a chance you will regain consciousness on your own, use this brief time to call out to friendlies or attempt to stop your bleeding. The more blood you lose, the more likely you will pass out even once your wounds are bandaged. Hopefully the medic will find you, stop your bleeding, and inject you with epinephrine. Epi forces you to regain consciousness, but if you've lost too much blood you'll fall unconscious again. Have a teammate give you blood with a bloodbag to resolve this.
 
 Once you're bandaged, awake, and have received blood if needed, you may notice your vision is affected and shaky or your weapon isn't held as steady. Pain causes this, inject morphine to reduce pain. Everyone should start with a single morphine injector, the medic carries more. It may take more than one injector to fix you, but never take more than 3 in a short period. You will fall down, do the kickin chicken, and die.
 
@@ -65,10 +65,10 @@ In short:
 ##Casualties
 When a teammate goes down, first remember that you can't save them if you're dead. If they are downed in initial contact, take cover and start fighting. The best thing you can do to save a wounded friendly in combat is often killing the enemy. Determine if the downed friendly is incapacitated or dead, wounded players will lie on the ground face down in a particular way while dead players will be fully ragdolled and drop their weapon. 
 
-If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Once you accomplish this or the fight has moved away, attempt to stop their bleeding and notify your team leader if they need a medic. Marking their location '[name of wounded] MEDIC' on the map can be helpful.
+If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Once you accomplish this or the fight has moved away, attempt to stop their bleeding and notify your team leader if they need a medic. Marking their location '[name of wounded] MEDIC' on the map is helpful.
 
-###Enfilade and Defilade: the english weak against foreign cultural invasion since forever?
-The English started using specific military tactics with their archers to murder the French, then named the concepts with french words. I dont know if that's cool or not but it's too late now, we have to deal with this shit.
+###Enfilade and Defilade: the english weak against cultural invasion since forever?
+The English started using specific military tactics with their archers to murder the French, then named the related concepts with french. now we have to deal with this shit.
 
 ![enfilade and flanking](http://i.imgur.com/TmWFwkV.png)
 
@@ -80,6 +80,8 @@ And here's defilade, sometimes called dead space when defending.
 
 Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just firing such that the rounds fall to impact an area the firer can't see. 
 
+tbc
+
 Sights + plus left lean
 Bore line 
 Tracers
@@ -89,7 +91,7 @@ Vehcles explod
 Middle mouse safety
 Alt tab
 Mark map 
-compass
+Compass
 Receiving ff
 
 More info at [TTP3 - Basic Infantry](http://ttp3.dslyecxi.com/2_basic_infantry.php)
