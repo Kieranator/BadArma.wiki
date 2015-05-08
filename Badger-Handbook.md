@@ -48,6 +48,24 @@ Similar to our team structure, we use formations because they help us kill thing
 
 Your fireteam leader will decide your team's formation based on the situation, use wedge by default. Using a formation is simple: when the leading element moves, everyone else moves to maintain the formation's general shape, matching the leader's pace and stopping when he stops. Formations are guides, they let one element control the movement of many others, useful for manuevering teams, squads, even platoons. They also let us control exposure and direct fire. Don't stress trying to maintain a perfect formation, deviate a few meters to take cover during a halt.
 
+##The Arma Rifle: Beyond Left Clicking
+Once you're familiar with basic infantry controls and get some trigger time, there are some additional things that may not be immediately apparent:
+
+###Bore Line and Zeroing
+You probably noticed you can change the zeroing distance of some weapons, displayed just below the ammo counter, with page up and page down. You may have also noted that bullets issue from the muzzle of your firearm, not the center of your screen or your point of aim / sight line.
+
+![bore line](http://i.imgur.com/0a7zWwP.png)
+
+The muzzle is usually below your sights or optics. One major implication is that objects in front of you might block your bullets even though you can see a target through your sights. Arma 3's crosshair can help you determine if your barrel is clear of objects very close to you. Another implication is that at short enough range your shots will impact lower than your point of aim / sight line.
+
+![zeroing](http://i.imgur.com/lkufXWK.png)
+
+While there are exceptions, normally your bullets intersect your sight line at 2 points. The farthest intersection is your actual zeroed distance. When you change zeroing you are adjusting your sights or optics. The ballistic trajectory stays the same but your sight line shifts such that the second intersection occurs closer or farther away.
+
+The diagram above is obviously highly exaggerated. In reality, and in Arma, the bullet will only rise above your sight line by a very small height, inches at most, I don't recall exactly. This refers to assault rifles at conventional distances, ballistics can vary drastically depending on caliber, type of ammo, and firearm.
+
+As a dude with a rifle, your rifle was designed so you don't have to do ballistics calculations. If they're in range, your bullets' trajectory will be flat enough that all you have to do is aim for center of mass. Center of mass is generally the center of the target visible to you, the torso being preferable to the limbs or head. Shooting people in the head tends to kill them really hard, or not, depending on the revive system, but is much harder at range. You're likely to waste time aiming more carefully, waste ammo missing, and let the enemy off unscathed rather than at least wounding him. Outside of cqc ninja tomfoolery, you're usually much better off aiming to maximize your chance to hit.
+
 ##Medical System
 When you get injured, take cover if possible and diagnose yourself through self-interaction. If the wound resulted in light bleeding on a single limb, you have time before you need medical attention. More bleeding body parts or heavy bleeding requires more urgent attention. Keep fighting if needed, else stop the bleeding with bandages. If severely wounded you may not have enough bandages, let your leader know and ask for help from teammates or a medic. 
 
@@ -67,6 +85,8 @@ When a teammate goes down, first remember that you can't save them if you're dea
 
 If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Once you accomplish this or the fight has moved away, attempt to stop their bleeding and notify your team leader if they need a medic. Marking their location '[name of wounded] MEDIC' on the map is helpful.
 
+
+
 ###Enfilade and Defilade: the english weak against cultural invasion since forever?
 The English started using specific military tactics with their archers to murder the French, then named the related concepts with french. now we have to deal with this shit.
 
@@ -83,7 +103,6 @@ Defilade commonly refers to terrain that protects you from observation and direc
 tbc
 
 Sights + plus left lean
-Bore line 
 Tracers
 Reload
 Windows
