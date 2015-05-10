@@ -2,6 +2,22 @@ A quick reference of need-to-know information if you don't wanna be a fuckerlord
 
 WIP
 
+#How to Not be A Fuckerlord:
+
+-Stay with your team and don't leave anyone behind.   
+-Never bunch up, if someone is following you too closely remind them.   
+-Identify directions/places enemies are likely to be.   
+-Always scan and listen for enemy, moving or halted.   
+-Check where your teammates are looking and cover a direction that complements them.  
+-Report contact through proper channels.   
+-Identify your target and ensure you are free to fire before firing.   
+-If you need to cross in front of someone, get their attention first.   
+-Study the map and ask questions before we move out. Once on mission, keep map viewing brief.   
+-Use comms appropriately. Flagrant radio abuse is griefing. (example webm coming soon?!?)  
+
+Research on the behavior of Fuckerlords is ongoing, don't forget to check in regularly for all the latest discoveries. Read on for more Good Shit.
+
+
 #Basics
 
 Learn the role of dude with a rifle. You play as a dude with a rifle in many other games, but this one is different. Killing is important, but awareness, communication, and coordination are equally important and can be much harder in Arma. Your conduct as a dude with a rifle, and the conduct of your fellow dudes, will determine whether your fireteam, squad, and platoon survives or is killed offhand. If you want to fly aircraft or drive armor you need to understand dude with a rifle life, as all vehicles' main focus is supporting dudes with rifles.
@@ -31,7 +47,7 @@ These are best practices, don't freak out about it. Get someone's attention and 
 -**Don't cross in front of people.** If you run in front of someone in combat or stand up into their line of fire, you'll likely be wounded or killed; you won't like it and neither will they. Move past people by going behind them or get their attention and tell them you have to cross.   
 -**Stay with your team.** This applies to your fireteam and 'buddy' team, leaders can assign colored buddy teams visible on the ST fireteam hud. Stick with your team and check for casualties frequently, don't leave unconscious teammates behind if at all possible.  
 
-Learning and applying these concepts will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence. More good shit follows.
+Learning and applying these concepts will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence.
 
 ##Situational Awareness
 There are a million (at least like a dozen) arma videos wherein a squad of delta force operators tactically operate past a bush, and mere meters away some chucklefuck ak-wielding kebab is sitting in said bush/tree/grass. Delta takes multiple casualties from behind, from a single enemy, before they 360 mag dump him. They walked through an area and, because they'd been there, they assumed it was clear. If they'd had rear security they might have controlled or prevented the damage. If they were more aware, and had cleared the area, they might have spotted and killed him easily. 
@@ -48,8 +64,21 @@ Similar to our team structure, we use formations because they help us kill thing
 
 Your fireteam leader will decide your team's formation based on the situation, use wedge by default. Using a formation is simple: when the leading element moves, everyone else moves to maintain the formation's general shape, matching the leader's pace and stopping when he stops. Formations are guides, they let one element control the movement of many others, useful for manuevering teams, squads, even platoons. They also let us control exposure and direct fire. Don't stress trying to maintain a perfect formation, deviate a few meters to take cover during a halt.
 
-##The Arma Rifle: Beyond Left Clicking
-Once you're familiar with basic infantry controls and get some trigger time, there are some additional things that may not be immediately apparent:
+##The Rifle: Beyond Left Clicking
+Once you're familiar with basic infantry controls and get some trigger time, there are some additional things that may not be immediately apparent. Some are apparent but worth a mention:
+
+###Well this's My Safety, sir.
+Firing accidentally, or negligent discharge, is bad. The best way to prevent negligent discharge - caused by bumping the mouse button, twitching, misclicking - is to keep your booger hook off the bang switch. Rest your index finger on the scroll wheel until you need to fire.
+
+If you alt-tab out of arma and click back in you'll probably ND. Please avoid this by pausing before tabbing out. Using alt-tab to switch back in should be safe, but pausing is a good idea in case you forget to tab in. Double tapping ctrl to lower your weapon is useful for safety. You also use slightly less stamina when running with your weapon fully lowered.
+
+###Reloading and Ammo
+No rounds are lost when performing a tactical reload in Arma. I encourage you to tactically reload when needed, before clearing a building always have a full magazine loaded. Reloading does two things:
+
+-If current magazine is empty, it disappears. If it's not empty, it goes into your inventory.   
+-Load the fullest magazine in your inventory.   
+
+You're going to see those partial mags again if you run out of full mags. If you're down to 3 mags, consider asking a teammate for a spare. If multiple team members are down to 3, it's time to redistribute ammo or head towards resupply if available. Looting enemies is normally a last resort.
 
 ###Bore Line and Zeroing
 You probably noticed you can change the zeroing distance of some weapons, displayed just below the ammo counter, with page up and page down. You may have also noted that bullets issue from the muzzle of your firearm, not the center of your screen or your point of aim / sight line.
@@ -65,6 +94,12 @@ While there are exceptions, normally your bullets intersect your sight line at 2
 The diagram above is obviously highly exaggerated. In reality, and in Arma, the bullet will only rise above your sight line by a very small height, inches at most, I don't recall exactly. This refers to assault rifles at conventional distances, ballistics can vary drastically depending on caliber, type of ammo, and firearm.
 
 As a dude with a rifle, your rifle was designed so you don't have to do ballistics calculations. If they're in range, your bullets' trajectory will be flat enough that all you have to do is aim for center of mass. Center of mass is generally the center of the target visible to you, the torso being preferable to the limbs or head. Shooting people in the head tends to kill them really hard, or not, depending on the revive system, but is much harder at range. You're likely to waste time aiming more carefully, waste ammo missing, and let the enemy off unscathed rather than at least wounding him. Outside of cqc ninja tomfoolery, you're usually much better off aiming to maximize your chance to hit.
+
+###ADS and Left Shouldering
+Looking through sights or optics in Arma moves your view, not your gun. So, aiming shifts your view to the right and usually down a bit. You can use this to minimize exposure when peeking around cover. When you use ctrl left leaning, you transition your weapon to your left shoulder. While moving you will stop leaning bodily, but your weapon stays left shouldered(!) and aiming will shift your view left accordingly. Take advantage of this in urban environments with many corners to clear.
+
+###Tracers
+Tracers give great feedback to shooters and look rad. They aren't always available, but it's common to see tracers for the last 3-5 rounds in a standard magazine. Leaders might have full tracer mags they can use like a laser pointer to direct fire. Machineguns are more likely to use tracers, they benefit tremendously from feedback. Expect one tracer every 3-5 rounds, for every tracer you see there are several rounds you don't.
 
 ##Medical System
 When you get injured, take cover if possible and diagnose yourself through self-interaction. If the wound resulted in light bleeding on a single limb, you have time before you need medical attention. More bleeding body parts or heavy bleeding requires more urgent attention. Keep fighting if needed, else stop the bleeding with bandages. If severely wounded you may not have enough bandages, let your leader know and ask for help from teammates or a medic. 
