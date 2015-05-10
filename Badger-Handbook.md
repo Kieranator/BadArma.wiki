@@ -2,20 +2,22 @@ A quick reference of need-to-know information if you don't wanna be a fuckerlord
 
 WIP
 
-#How to Not be A Fuckerlord:
+#How to Not be A Fuckerlord
 
+-Study the map and ask questions. Once we move out, keep map viewing brief.   
 -Stay with your team and don't leave anyone behind.   
 -Never bunch up, if someone is following you too closely remind them.   
--Identify directions/places enemies are likely to be.   
 -Always scan and listen for enemy, moving or halted.   
+-Identify directions/places enemies are likely to be.   
 -Check where your teammates are looking and cover a direction that complements them.  
 -Report contact through proper channels.   
 -Identify your target and ensure you are free to fire before firing.   
 -If you need to cross in front of someone, get their attention first.   
--Study the map and ask questions before we move out. Once on mission, keep map viewing brief.   
+-Never cluster around casualties, only one person should tend to them at a time.   
 -Use comms appropriately. Flagrant radio abuse is griefing. (example webm coming soon?!?)  
 
-Research on the behavior of Fuckerlords is ongoing, don't forget to check in regularly for all the latest discoveries. Read on for more Good Shit.
+Research on the behavior of Fuckerlords is ongoing, don't forget to check in regularly for all the latest discoveries. Read on for more detailed info and more Good Shit.
+
 
 
 #Basics
@@ -49,12 +51,14 @@ These are best practices, don't freak out about it. Get someone's attention and 
 
 Learning and applying these concepts will make you and the whole platoon more effective, which means more interesting missions, maybe less dying, and definitely more fun and post-mission discussion of sweet douj instead of boring arguments about who crashed the humvee, or whether people are fuckerlords because they're under the influence or because they're not under the influence.
 
+
 ##Situational Awareness
 There are a million (at least like a dozen) arma videos wherein a squad of delta force operators tactically operate past a bush, and mere meters away some chucklefuck ak-wielding kebab is sitting in said bush/tree/grass. Delta takes multiple casualties from behind, from a single enemy, before they 360 mag dump him. They walked through an area and, because they'd been there, they assumed it was clear. If they'd had rear security they might have controlled or prevented the damage. If they were more aware, and had cleared the area, they might have spotted and killed him easily. 
 
 Situational awareness is a broad topic, but it's always incredibly important. Maintaining high situational awareness and staying alert is a top priority for everyone. Most basic concepts have already been mentioned or explained, like covering sectors and dangerous areas, scanning for enemy at all times, avoiding tunnel vision, and keeping track of friendly positions via the map. 
 
 Primarily, you want to spot the enemy before they spot you. Spot the one enemy sticking out from concealment that gives away an ambush. Keep scanning, never let your guard down. Pay attention to the bases of trees and bushes, any hard cover like rocks, walls, or structures, especially tall or dominating structures that would attract machinegunners or marksmen. Beware windows, doors, stairwells or other superstructures on rooftops, corners, and keep an eye out for flattened bushes and felled trees. They can indicate a vehicle's passage.
+
 
 ##Formations
 Similar to our team structure, we use formations because they help us kill things and not die. You need to know wedge (top left), line (bottom left), and column (right).
@@ -64,28 +68,32 @@ Similar to our team structure, we use formations because they help us kill thing
 
 Your fireteam leader will decide your team's formation based on the situation, use wedge by default. Using a formation is simple: when the leading element moves, everyone else moves to maintain the formation's general shape, matching the leader's pace and stopping when he stops. Formations are guides, they let one element control the movement of many others, useful for manuevering teams, squads, even platoons. They also let us control exposure and direct fire. Don't stress trying to maintain a perfect formation, deviate a few meters to take cover during a halt.
 
+
 ##The Rifle: Beyond Left Clicking
 Once you're familiar with basic infantry controls and get some trigger time, there are some additional things that may not be immediately apparent. Some are apparent but worth a mention:
 
 ###Well this's My Safety, sir.
-Firing accidentally, or negligent discharge, is bad. The best way to prevent negligent discharge - caused by bumping the mouse button, twitching, misclicking - is to keep your booger hook off the bang switch. Rest your index finger on the scroll wheel until you need to fire.
+Firing accidentally, or negligent discharge, is bad. The best way to prevent negligent discharge - caused by bumping the mouse button, twitching, misclicking - is to keep your booger hook off the bang switch. Rest your index finger on the scroll wheel until you need to fire. Yes, this is real.
 
 If you alt-tab out of arma and click back in you'll probably ND. Please avoid this by pausing before tabbing out. Using alt-tab to switch back in should be safe, but pausing is a good idea in case you forget to tab in. Double tapping ctrl to lower your weapon is useful for safety. You also use slightly less stamina when running with your weapon fully lowered.
 
 ###Reloading and Ammo
 No rounds are lost when performing a tactical reload in Arma. I encourage you to tactically reload when needed, before clearing a building always have a full magazine loaded. Reloading does two things:
 
--If current magazine is empty, it disappears. If it's not empty, it goes into your inventory.   
+-If current magazine is empty, delete it. If it's not empty, put it in your inventory.   
 -Load the fullest magazine in your inventory.   
 
 You're going to see those partial mags again if you run out of full mags. If you're down to 3 mags, consider asking a teammate for a spare. If multiple team members are down to 3, it's time to redistribute ammo or head towards resupply if available. Looting enemies is normally a last resort.
 
+###Tracers
+Tracers give great feedback to shooters and look rad. They aren't always available, but it's common to see tracers for the last 3-5 rounds in a standard magazine. Leaders might have full tracer mags they can use like a laser pointer to direct fire. Machineguns are more likely to use tracers, they benefit tremendously from feedback. Expect one tracer every 3-5 rounds, for every tracer you see there are several rounds you don't.
+
 ###Bore Line and Zeroing
-You probably noticed you can change the zeroing distance of some weapons, displayed just below the ammo counter, with page up and page down. You may have also noted that bullets issue from the muzzle of your firearm, not the center of your screen or your point of aim / sight line.
+You probably noticed you can change the zeroing distance of some weapons, displayed just below the ammo counter, with page up and page down. You may have also noted that bullets issue from the muzzle of your firearm, not the center of your screen or your sight line.
 
 ![bore line](http://i.imgur.com/0a7zWwP.png)
 
-The muzzle is usually below your sights or optics. One major implication is that objects in front of you might block your bullets even though you can see a target through your sights. Arma 3's crosshair can help you determine if your barrel is clear of objects very close to you. Another implication is that at short enough range your shots will impact lower than your point of aim / sight line.
+The muzzle is usually below your sights or optics. One major implication is that objects in front of you might block your bullets even though you can see a target through your sights. Arma 3's crosshair can help you determine if your barrel is clear of objects very close to you. Another implication is that at short enough range your shots will impact lower than your point of aim.
 
 ![zeroing](http://i.imgur.com/lkufXWK.png)
 
@@ -96,15 +104,17 @@ The diagram above is obviously highly exaggerated. In reality, and in Arma, the 
 As a dude with a rifle, your rifle was designed so you don't have to do ballistics calculations. If they're in range, your bullets' trajectory will be flat enough that all you have to do is aim for center of mass. Center of mass is generally the center of the target visible to you, the torso being preferable to the limbs or head. Shooting people in the head tends to kill them really hard, or not, depending on the revive system, but is much harder at range. You're likely to waste time aiming more carefully, waste ammo missing, and let the enemy off unscathed rather than at least wounding him. Outside of cqc ninja tomfoolery, you're usually much better off aiming to maximize your chance to hit.
 
 ###ADS and Left Shouldering
-Looking through sights or optics in Arma moves your view, not your gun. So, aiming shifts your view to the right and usually down a bit. You can use this to minimize exposure when peeking around cover. When you use ctrl left leaning, you transition your weapon to your left shoulder. While moving you will stop leaning bodily, but your weapon stays left shouldered(!) and aiming will shift your view left accordingly. Take advantage of this in urban environments with many corners to clear.
+Looking through sights or optics in Arma moves your view, not your gun. So, aiming shifts your view to the right and usually down a bit. You can use this to minimize exposure when peeking around cover, simply aim down sights and base your cover positioning from that view. 
 
-###Tracers
-Tracers give great feedback to shooters and look rad. They aren't always available, but it's common to see tracers for the last 3-5 rounds in a standard magazine. Leaders might have full tracer mags they can use like a laser pointer to direct fire. Machineguns are more likely to use tracers, they benefit tremendously from feedback. Expect one tracer every 3-5 rounds, for every tracer you see there are several rounds you don't.
+What if you need to peek around the left side of cover? With your rifle on your right shoulder, you won't be able to shoot unless you fully expose yourself, both while taking cover and clearing.
+
+When you use ctrl-left leaning, you lean left bodily and transition your weapon to your left shoulder. While moving you will stop leaning bodily, but your weapon stays left shouldered(!). Take advantage of this in urban environments with many corners to clear. Note that this works significantly different when prone, definitely try it outside of combat first.
+
 
 ##Medical System
 When you get injured, take cover if possible and diagnose yourself through self-interaction. If the wound resulted in light bleeding on a single limb, you have time before you need medical attention. More bleeding body parts or heavy bleeding requires more urgent attention. Keep fighting if needed, else stop the bleeding with bandages. If severely wounded you may not have enough bandages, let your leader know and ask for help from teammates or a medic. 
 
-If severely wounded, it's likely that you'll be incapacitated and fall face down, unable to move or speak. Whether you survive is up to your teammates and the situation. After some time there's a chance you will regain consciousness on your own, use this brief time to call out to friendlies or attempt to stop your bleeding. The more blood you lose, the more likely you will pass out even once your wounds are bandaged. Hopefully the medic will find you, stop your bleeding, and inject you with epinephrine. Epi forces you to regain consciousness, but if you've lost too much blood you'll fall unconscious again. Have a teammate give you blood with a bloodbag to resolve this.
+If severely wounded, it's likely that you'll be incapacitated and fall face down, unable to move or speak. Whether you survive is up to your teammates and the situation. After some time there's a chance you will regain consciousness on your own, use this brief time to call out to friendlies and attempt to stop your bleeding. The more blood you lose, the more likely you will pass out even once your wounds are bandaged. Hopefully the medic will find you, stop your bleeding, and inject you with epinephrine. Epi forces you to regain consciousness, but if you've lost too much blood you'll fall unconscious again. Have a teammate give you blood with a bloodbag to resolve this.
 
 Once you're bandaged, awake, and have received blood if needed, you may notice your vision is affected and shaky or your weapon isn't held as steady. Pain causes this, inject morphine to reduce pain. Everyone should start with a single morphine injector, the medic carries more. It may take more than one injector to fix you, but never take more than 3 in a short period. You will fall down, do the kickin chicken, and die.
 
@@ -115,12 +125,22 @@ In short:
 -**Give bloodbag if needed.** Do this before epi if they're really low.   
 -**Inject morphine if needed.** Only need it if it's effecting your aim.   
 
+
 ##Casualties
 When a teammate goes down, first remember that you can't save them if you're dead. If they are downed in initial contact, take cover and start fighting. The best thing you can do to save a wounded friendly in combat is often killing the enemy. Determine if the downed friendly is incapacitated or dead, wounded players will lie on the ground face down in a particular way while dead players will be fully ragdolled and drop their weapon. 
 
-If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Once you accomplish this or the fight has moved away, attempt to stop their bleeding and notify your team leader if they need a medic. Marking their location '[name of wounded] MEDIC' on the map is helpful.
+If they are still alive and the engagement lasts, coordinate suppressing fire, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Once you accomplish this or the fight has moved away, attempt to stop their bleeding and notify your team leader if they need a medic. Marking their location '[name of wounded] MEDIC' on the map is helpful. 
 
+Once you've either stopped their bleeding, used all their bandages, or the medic arrives, reestablish interval and either rejoin the fight or pull security. Medics perform medical actions much, much more quickly than everyone else. If you're with the casualty when the medic arrives and can remember exactly what's left to fix, tell them, they'll appreciate it. Then leave them to it.
 
+###The fatal and cosmically ironic "Medic Huddle"
+Huddling up to check on your friend, and watch the tragically maimed thrash about while 3 people bandage their left arm, will make you an explosives magnet. Please don't do this and if you see it happening start yelling at people.
+
+When someone is treating a casualty please don't gather around them or walk over to investigate. Pull security or supress the enemy. Keep your interval and let them handle it, or ask them if they need help. If they run out of supplies, they'll be vocal about it and someone can replace them if practical. When a casualty is severely wounded but in good cover, it's possible for two coordinated, communicative players to fix them up more quickly. This is rarely necessary or smart.
+
+##Miscellany
+
+For use in the upcoming handbook 'leader tailor badger spy'?
 
 ###Enfilade and Defilade: the english weak against cultural invasion since forever?
 The English started using specific military tactics with their archers to murder the French, then named the related concepts with french. now we have to deal with this shit.
@@ -133,17 +153,12 @@ And here's defilade, sometimes called dead space when defending.
 
 ![deadspace](http://i.imgur.com/2TeB3Kv.png)
 
-Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just firing such that the rounds fall to impact an area the firer can't see. 
+Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just arcing bullets in volleys at long range. 
 
 tbc
 
-Sights + plus left lean
-Tracers
-Reload
 Windows
-Vehcles explod
-Middle mouse safety
-Alt tab
+Vehcles ex
 Mark map 
 Compass
 Receiving ff
