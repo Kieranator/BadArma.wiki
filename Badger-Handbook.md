@@ -5,6 +5,7 @@ WIP
 #How to Not be A Fuckerlord
 
 -Study the map and ask questions. Once we move out, keep map viewing brief.   
+-Verify your chat channel before placing a marker.   
 -Stay with your team and don't leave anyone behind.   
 -Never bunch up, if someone is following you too closely remind them.   
 -Always scan and listen for enemy, moving or halted.   
