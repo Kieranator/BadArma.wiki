@@ -2,20 +2,30 @@ A quick reference of need-to-know information if you don't wanna be a fuckerlord
 
 WIP
 
-#How to Not be A Fuckerlord
+#The Essentials
+If you're not going to read this entire guide then at least do the following:  
+-**Rebind grenades from the default of 'G'.** It's way too easy to accidentally kill your teammates at the press of a button so please rebind to something else like Shift + G.  
+-**Familiarize yourself with AGM interaction keys.** These are the keys to use if you want to do things like healing, repairing, attaching items, repacking magazines, joining groups, etc. The default key for interact (with others) is _Right Windows_ and self-interact is _Application Key_. Typically, they are on the right side of the keyboard between the Right Alt and Ctrl keys. If you have some weird keyboard that does not have these keys (e.g European) then rebind (self-)interact in the AGM menu. To access the AGM menu, press ESC while in-game and click on the yellow AGM settings button somewhere in the upper-left region of the screen.  
+Non-essential but good quality-of-life tips:  
+-**Rebind the hold breath action from holding the right-mouse button.** By default, holding the right-mouse button zooms in your view and also holds your breath. However, there will be circumstances where you do not want to do both at once. Putting each action into their separate binds will help a lot!
 
--Study the map and ask questions. Once we move out, keep map viewing brief.   
--Verify your chat channel before placing a marker.   
--Stay with your team and don't leave anyone behind.   
--Never bunch up, if someone is following you too closely remind them.   
--Always scan and listen for enemy, moving or halted.   
--Identify directions/places enemies are likely to be.   
--Check where your teammates are looking and cover a direction that complements them.  
--Report contact through proper channels.   
--Identify your target and ensure you are free to fire before firing.   
--If you need to cross in front of someone, get their attention first.   
--Never cluster around casualties, only one person should tend to them at a time.   
--Use comms appropriately. Flagrant radio abuse is griefing. (example webm coming soon?!?)  
+#How to Not be A Fuckerlord
+tl;dr, but at least keep these game tips in mind:  
+-**Use common sense!** This is the most crucial tip. Think about where you fit in with the other members of the team. Think about what they are doing and would do and what would happen if you did what you are thinking of doing. Do the same for the enemy. Think before you act.  
+-**Study the map and ask questions. Once we move out, keep map viewing brief.** We don't expect you to be able to memorize everything, but have a general idea of what our goals are. Time spent looking at the map is time away from spotting threats. If you must have the map out for an extended period of time (e.g. driving), consider using the folded map (default: Right Ctrl + M) to place a little map on your view.  
+-**Verify your chat channel before placing a marker.** Chat channels determine who can see the markers. At least set your channel to Side (default: , or .) before placing a marker so everyone on your side can see it.   
+-**Stay with your team and don't leave anyone behind.** United we stand, divided we fall. Make sure that everyone in your team is accounted for. Even if you're not a bigwig team leader, you will help everyone if, for example, you remind that member who's left behind to catch up with the team. Maybe he was not paying attention or got knocked unconscious or killed. Lack of information and unity will only harm the team.  
+-**Never bunch up, if someone is following you too closely remind them.** It can take one grenade to kill everyone all at once. Minimize this by spreading out.   
+-**Always scan and listen for enemy, moving or halted.** Lack of information will harm you and your team. If no one spots an enemy sneaking up onto your team, then the enemy will be able to flank your team and cause a lot of damage. Keep eyes out in all directions. If no one on your team is looking in a particular direction, then take it upon yourself to look that way.   
+-**Identify directions/places enemies are likely to be.** Think about where the enemy would be given their known locations or information from the briefing. Be wary of specific landmarks that you would hide in if you were the enemy, such as houses or trees or bushes.   
+-**Check where your teammates are looking and cover a direction that complements them.**  If no one is looking that way, then that provides the enemy a way to flank your team. Fill in this hole and prevent that from happen.  
+-**Report contact through proper channels.** If you see an enemy, then it is important for people on your team to know this too. Not reporting spotted enemies will only hurt your team. It really helps to be able to mark enemy locations on the map. Usually a good marker name to use is EI. A tip for marking enemies is to Shift + Left Click onto the map and see in-game if that marks where the enemy is.  
+-**Do not go lone wolf / Rambo.** It is tempting to go off by yourself to fight the enemy if you see them just like any other video game, but don't do this! You will only get yourself killed and end up hurting your team instead. United we stand, divided we fall. 
+-**Identify your target and ensure you are free to fire before firing.** Make sure that your target is not a friendly. It is better to be cautious than hasty. Check the positions of all fireteams and communicate over the radio (or through your team leader if you do not have a squad-level radio). Stealth is also important. Use stealth to get into an advantageous position. If you alert the enemy prematurely, then this opportunity will be ruined.  
+-**If you need to cross in front of someone, get their attention first.** Your teammates cannot read your intentions. If you suddenly cross in front of them, they might end up shooting you as they were busy shooting at something else.  
+-**Never cluster around casualties, only one person should tend to them at a time.** The more people looking at fallen teammates means less people keeping eyes out for enemies. Clustering also gives a good opportunity for a grenade to do nasty damage.  
+-**Use comms appropriately. Flagrant radio abuse is griefing. (example webm coming soon?!?)** Only one person can be talking on the radio at a time. This restriction means that radio communication must be as brief and concise as possible. Do not talk about irrelevant nonsense on the radio and reserve that kind of talk off the radio.  
+ 
 
 Research on the behavior of Fuckerlords is ongoing, don't forget to check in regularly for all the latest discoveries. Read on for more detailed info and more Good Shit.
 
