@@ -1,4 +1,4 @@
-The purpose of this guide is to get new players up and running in-game so they can get to playing with badgers.
+The purpose of this guide is to get new players up and running in-game so they can get to playing with badgers. The other guides are for army man stuff. This is so you know how to tie your shoelaces.
 
 #The Essentials
 If you're not going to read this entire guide then at least do the following:  
