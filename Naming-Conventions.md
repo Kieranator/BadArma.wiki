@@ -25,3 +25,5 @@ Other example mission names:
 A playable unit's "Description" determines the name you see when you are slotting up for a mission. By default, this is the name of the unit's 'type' such as "Team Leader," or "Rifleman."  
 The main reason this is problematic is because you can't change group names on the lobby screen. That means they always say Alpha 1-1, Alpha 1-2, Alpha 2-1, etc., even though they change once in-game.  
 To help alleviate confusion, we use the unit's description to better describe their role. For example, instead of "Team Leader," use "Team Leader - Bravo" so that players seeing that group know it's bravo squad.
+
+WIP
