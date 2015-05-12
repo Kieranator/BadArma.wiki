@@ -56,3 +56,5 @@ The breakdown of groups is as follows:
 #For Mission Creators
 That's cool, how the hell do I get my mission lobby to look like that? Holy shit this is impossible. Don't worry, we're here to help. However it's not going to get any less painful, because _the order you create units determines the order the groups appear in the lobby._  
 This sucks, and is awful, but there are some ways you can make it easier on yourself.
+
+WIP
