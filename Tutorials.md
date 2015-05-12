@@ -11,3 +11,9 @@ Jester814 has a collection of video tutorials that are really useful to beginner
 ##[Killzone Kid](http://killzonekid.com/)
 
 Killzone Kid has a whole range of tutorials on sqf scripting and GUI work. Very interesting.
+
+#Text Tutorials
+
+These exist, somewhere.
+
+WIP
