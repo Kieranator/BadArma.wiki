@@ -182,8 +182,9 @@ What roles are available and their composition depends on the mission, but you w
 -**Seal Delivery Vehicle** Baby submarine that can carry up to 4 units.  
   
 #Next  
-If you want to take a baby step into Arma 3, then try the following:  
+Don't sweat if you can't memorize all this stuff because we don't expect you to. Feel free to ask questions.  
+Anyways, if you want to take a baby step into Arma 3, then try the following:  
 -**Virtual Arsenal** Try out any gun or vehicle or armor or item in the game.  
 -**Virtual Training** Lessons for the various parts of Arma. This breaks if you have mods on. Play this without any mods enabled.  
 -**Bootcamp** Go through a short tutorial and introduction missions. This breaks if you have mods on. Play this without any mods enabled.  
--http://ttp3.dslyecxi.com/ For army man tactics. It's a good read if you want to be a good player.
+-http://ttp3.dslyecxi.com/ For army man tactics. It's a good read if you want to be a good player.  
