@@ -105,7 +105,7 @@ The muzzle is usually below your sight line. Objects in front of you might block
 
 ![zeroing](http://i.imgur.com/lkufXWK.png)
 
-While there are exceptions, normally your bullets intersect your sight line at 2 points. The farthest intersection is your actual zeroed distance. When you change zeroing, you are adjusting your sight line to intersect the bullet trajectory closer ot farther away.
+While there are exceptions, normally your bullets intersect your sight line at 2 points. The farthest intersection is your actual zeroed distance. When you change zeroing, you are adjusting your sight line to intersect the bullet trajectory closer or farther away.
 
 For common assault rifles, the bullet will only rise above your sight line by a very small height. If in range, your bullets' trajectory is flat enough that you can just aim for center of mass. Shooting people in the head tends to kill them really hard, depending on the revive system, but is much harder at range. Outside of cqc ninja tomfoolery, you're usually better off maximizing your chance to hit.
 
