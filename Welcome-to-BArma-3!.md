@@ -4,10 +4,10 @@ The purpose of this guide is to get new players up and running in-game so they c
 If you're not going to read this entire guide then at least do the following:  
 -**Rebind grenades from the default of 'G'.** It's way too easy to accidentally kill your teammates at the press of a button so please rebind to something else like Shift + G.  
 -**Familiarize yourself with AGM interaction keys.** These are the keys to use if you want to do things like healing, repairing, attaching items, repacking magazines, joining groups, etc. The default key for interact (with others) is _Right Windows_ and self-interact is _Application Key_. Typically, they are on the right side of the keyboard between the Right Alt and Ctrl keys. If you have some weird keyboard that does not have these keys (e.g European) then rebind (self-)interact in the AGM menu. To access the AGM menu, press ESC while in-game and click on the yellow AGM settings button somewhere in the upper-left region of the screen.  
+-**Pause before tabbing out.** If you alt-tab out of Arma and *click* back in, you'll probably fire. Using alt-tab to switch back in should be safe, but pausing first is a good idea in case you forget. Double tapping ctrl to lower your weapon is also useful for safety. Running uses less stamina with your weapon lowered like this.
 
 Non-essential but good quality-of-life tips:  
 -**Rebind the hold breath action from holding the right-mouse button.** By default, holding the right-mouse button zooms in your view and also holds your breath. However, there will be circumstances where you do not want to do both at once. Putting each action into their separate binds will help a lot!  
--**Pause before tabbing out.** If you alt-tab out of Arma and *click* back in, you'll probably fire. Using alt-tab to switch back in should be safe, but pausing first is a good idea in case you forget. Double tapping ctrl to lower your weapon is also useful for safety. Running uses less stamina with your weapon lowered like this.
 
 #WTF is... Arma 3?
 -**Arma 3 mostly plays like any other FPS on the market.** If you have played any "realistic" shooter (e.g. Red Orchestra, Insurgency) then that's a good mindset to approach this game.  
