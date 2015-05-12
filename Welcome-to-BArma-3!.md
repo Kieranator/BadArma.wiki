@@ -73,7 +73,7 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 -**Press V to dismount.** You can double tap this to eject, but this is generally a bad idea since bad Arma physics will usually get you killed.  
 -**WSAD is used, but there's also mouse turning.** If you don't like this then double tap Alt to enable freelook with mouse.  
 -**Go fast by holding Shift.** You can go 100+KM/h with this but be careful about going fast!  
--**Remember to how to use handbrakes (X)!** If you need to break fast, then use handbrakes! Very helpful if you don't want to explode in a fiery mess!  
+-**Break fast with handbrakes (X)!** Very helpful if you don't want to explode in a fiery mess!  
 -**You can deploy countermeasures with C.** Land vehicles may have smoke grenades to shoot out. Air vehicles have flares.
 
 ##Misc.
@@ -109,9 +109,9 @@ The bigger and heavier the gun, the more sway you will have. Sway only really ma
 --Tracers help you see where your bullets are landing or coordinate with your teammates.  
 --Subsonic rounds do not produce supersonic cracks, but they are weaker and have a greater bullet drop.   
 -**There are weapon attachments.** You can add or remove...  
---optics -You may be able to switch between ironsights and optics with Ctrl+Right Click.  
+--optics -You may switch between ironsights and optics with Ctrl+Right Click. You may zoom in with Numpad + and -.  
 --lasers/flashlights -Turn them on by pressing L.  
---bipods  
+--bipods (some weapons have them permanently attached)  
 --silencers/flash suppressors  
 You can't do the same for grenade launchers for some reason.  
 -**Grenade type matters.** Use the right grenade for the right job. You get a choice between...  
@@ -169,14 +169,14 @@ What roles are available and their composition depends on the mission, but you w
 -**Autorifleman/Medium machinegunner**  
 --Autorifleman uses lighter, weaker rounds  
 --Machinegunner uses heavier, stronger rounds.  
--**Anti-tank**  
+-**Anti-tank specialist**  
 --AT Rifleman usually carries a disposable launcher.  
 --Medium AT carries a reusable one. May have lock-on capabilities depending on the weapon.  
--**Anti-air** Carries a missile launcher that can lock onto vehicles.  
--**Heavy machinegunner** Deployed weapon. Requires an assistant to set up the weapon.  
--**Heavy anti-tank/air** Deployed weapon. Requires an assistant to set up the weapon.  
--**Mortar** Requires an assistant to set up the weapon. They can deploy HE/smoke shells or flares. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
--**Assistants** They accompany the above roles by carrying extra ammo and by helping them adjust their aim. As a newbie, you may also end up in this role.  
+-**Anti-air specialist** Carries a missile launcher that can lock onto vehicles.  
+-**Heavy machinegunner** Uses a deployed crew weapon. Requires an assistant to set up the weapon.  
+-**Heavy anti-tank/air gunner** Uses a deployed crew weapon. Requires an assistant to set up the weapon.  
+-**Mortar gunner** Uses a deployed crew weapon. Requires an assistant to set up the weapon. They can fire HE/smoke shells or flares. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
+-**Assistant** They accompany the above roles by carrying extra ammo and by helping them adjust their aim. As a newbie, you may also end up in this role.  
 -**Marksman/Sniper**  
 --Marksman operates at the squad level and sticks with the squad, attacking anything that's long-distance. They wear the same uniforms as the rest of their squad.  
 --Snipers are the glorified types that operate by themselves, usually with the help of a spotter. They wear camouflage Ghillie suits.  
