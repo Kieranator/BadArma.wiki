@@ -20,7 +20,7 @@ tl;dr, but at least keep these game tips in mind:
 -**Identify directions/places enemies are likely to be.** Think about where the enemy would be given their known locations or information from the briefing. Be wary of specific landmarks that you would hide in if you were the enemy, such as houses or trees or bushes.   
 -**Check where your teammates are looking and cover a direction that complements them.**  If no one is looking that way, then that provides the enemy a way to flank your team. Fill in this hole and prevent that from happen.  
 -**Report contact through proper channels.** If you see an enemy, then it is important for people on your team to know this too. Not reporting spotted enemies will only hurt your team. It really helps to be able to mark enemy locations on the map. Usually a good marker name to use is EI. A tip for marking enemies is to Shift + Left Click onto the map and see in-game if that marks where the enemy is.  
--**Do not go lone wolf / Rambo.** It is tempting to go off by yourself to fight the enemy if you see them just like any other video game, but don't do this! You will only get yourself killed and end up hurting your team instead. United we stand, divided we fall. 
+-**Do not go lone wolf / Rambo.** It is tempting to go off by yourself to fight the enemy if you see them just like any other video game, but don't do this! You will only get yourself killed and end up hurting your team instead. United we stand, divided we fall.   
 -**Identify your target and ensure you are free to fire before firing.** Make sure that your target is not a friendly. It is better to be cautious than hasty. Check the positions of all fireteams and communicate over the radio (or through your team leader if you do not have a squad-level radio). Stealth is also important. Use stealth to get into an advantageous position. If you alert the enemy prematurely, then this opportunity will be ruined.  
 -**If you need to cross in front of someone, get their attention first.** Your teammates cannot read your intentions. If you suddenly cross in front of them, they might end up shooting you as they were busy shooting at something else.  
 -**Never cluster around casualties, only one person should tend to them at a time.** The more people looking at fallen teammates means less people keeping eyes out for enemies. Clustering also gives a good opportunity for a grenade to do nasty damage.  
@@ -31,7 +31,10 @@ Research on the behavior of Fuckerlords is ongoing, don't forget to check in reg
 
 
 
-#Basics
+#TL;DR
+soon to be severely pruned or deleted, thanks for the feedback.
+
+More info at [TTP3 - Basic Infantry](http://ttp3.dslyecxi.com/2_basic_infantry.php)
 
 Learn the role of dude with a rifle. You play as a dude with a rifle in many other games, but this one is different. Killing is important, but awareness, communication, and coordination are equally important and can be much harder in Arma. Your conduct as a dude with a rifle, and the conduct of your fellow dudes, will determine whether your fireteam, squad, and platoon survives or is killed offhand. If you want to fly aircraft or drive armor you need to understand dude with a rifle life, as all vehicles' main focus is supporting dudes with rifles.
 
@@ -166,12 +169,6 @@ And here's defilade, sometimes called dead space when defending.
 
 Defilade commonly refers to terrain that protects you from observation and direct fire, aka bullets. Units in defilade are still vulnerable to indirect fire: hand or rifle grenades, air support, artillery, even just arcing bullets in volleys at long range. 
 
-tbc
 
-Windows
-Vehcles ex
-Mark map 
-Compass
-Receiving ff
 
 More info at [TTP3 - Basic Infantry](http://ttp3.dslyecxi.com/2_basic_infantry.php)
