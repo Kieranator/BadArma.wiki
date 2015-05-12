@@ -7,6 +7,7 @@ If you're not going to read this entire guide then at least do the following:
 
 Non-essential but good quality-of-life tips:  
 -**Rebind the hold breath action from holding the right-mouse button.** By default, holding the right-mouse button zooms in your view and also holds your breath. However, there will be circumstances where you do not want to do both at once. Putting each action into their separate binds will help a lot!
+-**Pause before tabbing out.** If you alt-tab out of Arma and *click* back in, you'll probably fire. Using alt-tab to switch back in should be safe, but pausing first is a good idea in case you forget. Double tapping ctrl to lower your weapon is also useful for safety. Running uses less stamina with your weapon lowered like this.
 
 #WTF is... Arma 3?
 -**Arma 3 mostly plays like any other FPS on the market.** If you have played any "realistic" shooter (e.g. Red Orchestra, Insurgency) then that's a good mindset to approach this game.  
