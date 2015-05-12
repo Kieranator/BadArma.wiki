@@ -154,6 +154,8 @@ They all have varying weight and load amounts and whatever.
 -**Score List (P)** Brings up the score list to see how many kills people have gotten.  
 
 ##Unconsciousness & Death  
+-**Unconscious units prone face down with their weapons attached to their hand.**  
+-**Dead units are ragdolls with their weapons released from their hand.**  
 -**You become unconscious when you would have died.** In vanilla Arma, you would have died by now, but fortunately, AGM gives you a second chance. Now you have to pray that someone finds your body and treats you in time. Sometimes you might wake up from unconscious on your own, in that case, quickly get to a safe spot and treat yourself or get someone to do so.  
 -**You Only Live Once** We usually don't play with respawns. You only have one life.  
 -**Suicide by pressing the Respawn button.** If you are knocked unconscious and press ESC, then the respawn option comes up. What this does is that it kills you for your next respawn. We usually don't play with respawns so this ends up killing you for real.  
