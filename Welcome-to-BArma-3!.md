@@ -56,7 +56,8 @@ Note that talking into your radio also makes you talk locally. You can adjust yo
 --offensive grenades (lighter, smaller AOE)  
 --defensive grenades (heavier, bigger AOE)  
 --smoke grenades  
---stun grenades (added by mods)
+--stun grenades (added by mods)  
+-**You can suppress enemy AI.** If you shoot close enough to enemy AI, then they will suffer reduced accuracy and whatnot. There is no "hard" suppression system for players like in Red Orchestra 2 or Battlefield 3/4. However, your view does twitch a bit when a bullet flies too close for comfort.  
 
 ##Medical System
 Added by AGM. Access this through the interaction menus. Typically, healing looks like the following. Follow the orders in step. The typical soldier has access to the first three steps while a medic has access to all of them.  
