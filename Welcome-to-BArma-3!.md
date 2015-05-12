@@ -18,7 +18,7 @@ Non-essential but good quality-of-life tips:
 --You can also adjust yourself left and right with Ctrl+W or Ctrl+D.  
 --You can lean left and right on top of all this too with Q and E.  
 -**There's no jump, but you can vault over obstacles with V.** If there's something like a little fence or stone ridge in front of you, you can vault over it.  
--**There is a fatigue system.** You get tired depending on how intense your movement is. Walking is light, while sprinting is quickly tiring. Stances also affect this. Moving while crouched makes you tired faster as opposed to while standing and sprinting while prone is very tiring. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
+-**There is a fatigue system.** You get tired depending on how intense your movement is. Walking is light, while sprinting is quickly tiring. Stances also affect this. Moving while crouched makes you tired faster as opposed to while standing and sprinting while prone is very tiring. Resting while prone is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
 -**There is a combat pace mode.** Running around forces you to lower your gun, but walking around allows you to move around with your gun raised. Combat pace fills in the gap between running and walking. You can move faster than walking (but slower than running) while having your gun raised. You can switch into and out of combat pace.  
 
 ##Interaction
