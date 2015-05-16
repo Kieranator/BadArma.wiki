@@ -17,7 +17,19 @@ A quick reference of need-to-know information if you don't wanna be a fuckerlord
 Research on the behavior of Fuckerlords is ongoing, don't forget to check in regularly for all the latest discoveries.  
 
 #Oh, word?
-Good Shit, relevant TTP3 info condensed, + details behind the non-fuckerlord list.
+Good Shit, relevant TTP3 info condensed, details behind the non-fuckerlord list.
+
+General knowledge:
+
+[[How to use the RPG-7V2 scope|how-to-rpg7]]
+
+Sections below make a good read for new players, they cover:
+- How to Do Good as a Fireteam Member  
+- Situational Awareness  
+- Formations  
+- Practical Rifle Stuff  
+- When you get Shot
+- When a Friend gets Shot
 
 ##The Fireteam
 To avoid dying and do more damage, we structure ourselves into teams that work together.  
@@ -103,7 +115,7 @@ When you use ctrl-left leaning, you transition your weapon to your left shoulder
 Use interact or self interact and select "Treat" to open the medical menu. Using the system, in short:   
 -**Diagnose.** Don't forget what's broke or you'll have to diagnose again.   
 -**Bandage wounds.** Light/moderate wounds require one bandage, heavy needs 2.   
--**Inject epi if unconscious.** Usually only medics carry epi.   
+-**Inject epinephrine if unconscious.** Usually only medics carry epi.   
 -**Give bloodbag if needed.** Do this before epi if they're really low.   
 -**Inject morphine if needed.** Only need it if pain is effecting your aim.   
 
