@@ -1,10 +1,12 @@
 ##Basics
-Use interact or self interact and select "Treat" to open the medical menu. Using the system, in short:   
--**Diagnose.** Don't forget what's broke or you'll have to diagnose again.   
--**Bandage wounds.** Light/moderate wounds require one bandage, heavy needs 2.   
--**Inject epinephrine if unconscious.** Usually only medics carry epi.   
--**Give bloodbag if needed.** Do this before epi if they're really low.   
--**Inject morphine if needed.** Only need it if pain is effecting your aim.   
+Use interact or self interact and select "Treat" to open the medical menu.  
+Using the system, in short:  
+
+- **Diagnose.** Don't forget what's broke or you'll have to diagnose again.   
+- **Bandage wounds.** Light/moderate wounds require one bandage, heavy needs 2.   
+- **Inject epinephrine if unconscious.** Usually only medics carry epi.   
+- **Give bloodbag if needed.** Do this before epi if they're really low.   
+- **Inject morphine if needed.** Only need it if pain is effecting your aim.   
 
 **More than 3 morphine in succession will kill you.**
 
