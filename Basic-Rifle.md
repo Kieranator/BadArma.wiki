@@ -9,8 +9,8 @@ Firing accidentally, or negligent discharge, is bad. The best way to prevent neg
 ###Reloading and Ammo
 No rounds are lost when performing a tactical reload in Arma. Don't hesitate to tactically reload when needed, always load a full magazine before clearing a building. Reloading does two things:
 
--If current magazine is empty, delete it. If it's not empty, put it in your inventory.   
--Load the fullest magazine in your inventory.   
+1. If current magazine is empty, delete it. If it's not empty, put it in your inventory.   
+2. Load the fullest magazine in your inventory.   
 
 You'll see those partial mags again if you run out of full ones. If team members are down to 3 mags, it's time to redistribute ammo or head towards resupply. Looting enemies is normally a last resort.
 
@@ -32,6 +32,8 @@ For common assault rifles, the bullet will only rise above your sight line by a 
 
 ###ADS and Left Shouldering
 Looking through sights or optics in Arma moves your view, not your gun. Use this to minimize exposure when peeking around cover, aim down sights and position yourself from that view. 
+
+![cover peeking](http://i.imgur.com/ZXt7rqO.png)
 
 What if you need to peek around the left side of cover? With your rifle on your right shoulder, your muzzle is blocked unless you fully expose yourself, both while taking cover and clearing.
 
