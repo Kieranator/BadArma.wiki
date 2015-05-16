@@ -1,4 +1,4 @@
-**A quick reference of need-to-know information if you don't wanna be a fuckerlord.
+A quick reference of need-to-know information if you don't wanna be a fuckerlord.
 
 #How to Not be A Fuckerlord    
 * Study the map and ask questions before we move out.   
