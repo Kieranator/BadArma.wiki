@@ -6,7 +6,7 @@ A quick reference of need-to-know information if you don't wanna be a fuckerlord
 * Stay with your team and don't leave anyone behind.   
 * Spread out, if someone is following you too closely remind them.   
 * Always scan and listen for enemy, moving or halted.   
-* Check where teammates are looking and cover a direction that complements them.   
+* Check where teammates are looking, cover a direction that complements them.   
 * Report contact through proper channels.   
 * Identify your target and ensure you are weapons free before firing.   
 * If you need to cross in front of someone get their attention first.   
