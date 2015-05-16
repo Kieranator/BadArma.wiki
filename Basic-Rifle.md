@@ -4,6 +4,8 @@ Once you're familiar with the controls, there are some things that may not be im
 ###Well this's My Safety, sir.
 Firing accidentally, or negligent discharge, is bad. The best way to prevent negligent discharge - caused by bumping the mouse button, twitching, misclicking - is to keep your index finger on the scroll wheel until you're ready to fire.
 
+![booger hook off the bang switch](http://i.imgur.com/zuRF91M.jpg)
+
 ###Reloading and Ammo
 No rounds are lost when performing a tactical reload in Arma. Don't hesitate to tactically reload when needed, always load a full magazine before clearing a building. Reloading does two things:
 
