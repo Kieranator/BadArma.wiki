@@ -10,11 +10,11 @@ Wiki pages with useful information for players and mission makers. Badger Need-t
 ###[Newbie's Guide to BArma 3](Welcome-to-BArma-3!)
 If you are a complete noob to Arma 3 and the Badger modset, then click here for an introduction.
 
-###[Editor Quick-Start Guide](Editor-Quick-Start)
-Go here if you're new to making Arma missions and want to get up and running as fast as possible.
-
 ###[Badger Handbook](Badger-Handbook)
 Need-to-know information for not being a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for yourself and others.
+
+###[Editor Quick-Start Guide](Editor-Quick-Start)
+Go here if you're new to making Arma missions and want to get up and running as fast as possible.
 
 ###[Tutorials](Tutorials)
 Text and video tutorials that cover almost everything you need to know, from making your first mission to complex triggers and AI interaction.
