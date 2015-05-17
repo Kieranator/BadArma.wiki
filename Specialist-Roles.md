@@ -10,6 +10,7 @@ http://ttp3.dslyecxi.com/4_attachments.php
 [[AT/AA Specialist|Specialist-Roles#at-aa-specialist]]  
 [[Mortar Gunner|Specialist-Roles#mortar-gunner]]  
 [[UAV Operator|Specialist-Roles#uav-operator]]  
+[[Vehicle Crewman/Pilot|Specialist-Roles#Vehicle-Crewman/Pilot]]  
 
 #Autorifleman/Machinegunner  
 Can you deploy a bipod? Congratulations, you can operate a machinegun! Your main duties are overwatch and suppression by volume.  
