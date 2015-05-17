@@ -27,6 +27,7 @@ Good Shit, relevant TTP3 info condensed, details behind the non-fuckerlord list.
 
 **General knowledge:**
 - [[How to use the RPG-7V2 scope|how-to-rpg7]]
+- [[Important / Mod Keybinds|keybind-cheat-sheet]]
 
 ***
 This wiki uses images made by dslyecxi, if it looks nice chances are he made it and I cropped it.  
