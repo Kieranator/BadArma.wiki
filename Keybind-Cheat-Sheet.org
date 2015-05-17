@@ -1,5 +1,6 @@
 WIP
 
-|**Key**|**Function**|
+|Default Key|Function|
 |---+--------|
-|'Left Windows' or 'Application'|Self-interact|
+|=Left Windows= or =Application=|Self-interact|
+|=Right Windows=|Interact (with other / object)|
