@@ -38,3 +38,6 @@ Looking through sights or optics in Arma moves your view, not your gun. Use this
 What if you need to peek around the left side of cover? With your rifle on your right shoulder, your muzzle is blocked unless you fully expose yourself, both while taking cover and clearing.
 
 When you use ctrl-left leaning, you transition your weapon to your left shoulder. While moving you will stop leaning, but your weapon will stay left shouldered. Take advantage of this in urban environments with many corners to clear. This works significantly different when prone, try it outside of combat first.
+
+###What A3's reactive crosshair actually means re: bore line
+coming soon
