@@ -3,13 +3,13 @@ So you want to start branching out from being a basic rifleman? This guide will 
 If you want to know good army man tactics, then please read the following:  
 http://ttp3.dslyecxi.com/4_attachments.php  
 
-[[Autorifleman/Machinegunner|Specialist-Roles#autorifleman/machinegunner]]  
-[[Marksman/Sniper|Specialist-Roles#marksman/sniper]]  
+[[Autorifleman/Machinegunner|Specialist-Roles#autorifleman-machinegunner]]  
+[[Marksman/Sniper|Specialist-Roles#marksman-sniper]]  
 [[Medic|Medical-System]]  
 [[Engineer|Specialist-Roles#engineer]]  
-[[AT/AA Specialist|Specialist-Roles#at/aa-specialist]]  
-[[Mortar Gunner|Specialist-Roles#at/mortar-gunner]]  
-[[UAV Operator|Specialist-Roles#at/uav-operator]]  
+[[AT/AA Specialist|Specialist-Roles#at-aa-specialist]]  
+[[Mortar Gunner|Specialist-Roles#mortar-gunner]]  
+[[UAV Operator|Specialist-Roles#uav-operator]]  
 
 #Autorifleman/Machinegunner  
 Can you deploy a bipod? Congratulations, you can operate a machinegun! Your main duties are overwatch and suppression by volume.  
