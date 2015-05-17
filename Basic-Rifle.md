@@ -15,7 +15,7 @@ No rounds are lost when performing a tactical reload in Arma. Don't hesitate to 
 You'll see those partial mags again if you run out of full ones. If team members are down to 3 mags, it's time to redistribute ammo or head towards resupply. Looting enemies is normally a last resort.
 
 ###Tracers
-Tracers give great feedback to shooters and look rad. It's common to see tracers for the last 3-5 rounds in a standard magazine. Leaders might have tracer mags they can use to direct fire. Machineguns are more likely to use tracers, expect one tracer every 3-5 rounds.
+Tracers give great feedback to shooters, be aware that they burn out after 500-700m. It's common to see tracers for the last 3-5 rounds in a standard magazine, while leaders might have tracer-only mags to direct fire. Standard machinegun belts are likely to contain tracers, expect one tracer every 3-5 rounds.
 
 ###Bore Line and Zeroing
 Bullets issue from the muzzle of your firearm, not the center of your screen or your sight line.
@@ -28,7 +28,7 @@ The muzzle is usually below your sight line, so objects in front of you might bl
 
 While there are exceptions, normally your bullets intersect your sight line at 2 points. The farthest intersection is your actual zeroed distance. When you change zeroing, you are adjusting your sight line to intersect the bullet trajectory closer or farther away.
 
-For common assault rifles, the bullet will only rise above your sight line by a very small height. If in range, your bullets' trajectory is flat enough that you can just aim for center of mass. Shooting people in the head tends to kill them really hard, depending on the revive system, but is much harder at range. Outside of cqc ninja tomfoolery, you're usually better off aiming center of mass, maximizing your chance to hit.
+For common assault rifles, the bullet will only rise above your sight line by a very small height. If in range, your bullets' trajectory is flat enough that you can just aim for center of mass. Shooting people in the head tends to kill them really hard, depending on the revive system, but outside of CQC you're better off aiming center of mass, maximizing your chance to hit.
 
 ###ADS and Left Shouldering
 Looking through sights or optics in Arma moves your view, not your gun. Use this to minimize exposure when peeking around cover, aim down sights and position yourself from that view. 
@@ -37,7 +37,7 @@ Looking through sights or optics in Arma moves your view, not your gun. Use this
 
 What if you need to peek around the left side of cover? With your rifle on your right shoulder, your muzzle is blocked unless you fully expose yourself, both while taking cover and clearing.
 
-When you use ctrl-left leaning, you transition your weapon to your left shoulder. While moving you will stop leaning, but your weapon will stay left shouldered. Take advantage of this in urban environments with many corners to clear. This works significantly different when prone, try it outside of combat first.
+When you use ctrl-left leaning, you transition your weapon to your left shoulder. While moving you will stop leaning, but your weapon will stay left shouldered. Take advantage of this in urban environments with many corners to clear.
 
 ###What A3's reactive crosshair actually means re: bore line
 coming soon
