@@ -88,6 +88,7 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 ##Vehicle Basics
 - **Use the addaction menu to mount.** You can choose which slot (driver, gunner, commander, passenger depending on vehicle) to get into.  
 - **Press V to dismount.** You can double tap this to eject, but this is generally a bad idea since bad Arma physics will usually get you killed.  
+- **As a passenger, you might be able to fire from vehicle.** Some vehicles allow the passenger to FFV. Use the same controls as infantry to raise and lower your gun. (Double tap Ctrl)
 - **WSAD is used, but there's also mouse turning.** If you don't like this then double tap Alt to enable freelook with mouse.  
 - **Go fast by holding Shift.** You can go 100+KM/h with this but be careful about going fast!  
 - **Break fast with handbrakes (X)!** Very helpful if you don't want to explode in a fiery mess!  
