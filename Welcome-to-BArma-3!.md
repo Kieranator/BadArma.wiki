@@ -113,7 +113,7 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 - **Right-click to equip items or switch items between the ground/crate and your inventory.**  
 - **There is a tab to switch between the ground and the crate.** Click it. You can also drag and drop items onto those tabs.  
 
-###Gun's, Ammo, and Armor
+###Guns, Ammo, and Armor
 - **Gun type matters.** Use the right gun for the right job. Usually what guns you get is determined by the mission and role.  
 -Submachineguns are good for close quarters.  
 -Assault rifles are bread and butter.  
