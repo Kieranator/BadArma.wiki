@@ -25,4 +25,4 @@ If the engagement lasts and they are alive, coordinate suppression, throw smoke 
 Once you stop their bleeding, use all their bandages, or the medic arrives, rejoin the fight or pull security. Medics perform medical actions much more quickly than everyone else. If you're with the casualty when the medic arrives and can remember exactly what's left to fix, tell them. Then leave them to it.
 
 ###The fatal and cosmically ironic "Medic Huddle"
-When someone is treating a casualty, please don't gather around them. Keep your interval and let them handle it, or ask them if they need help. If they run out of supplies, they'll be vocal about it and someone can replace them. When a casualty is severely wounded but in good cover, it's possible for two coordinated players to fix them more quickly. This is rarely necessary or smart.
+When someone is treating a casualty, please don't gather around them. Keep your interval and let them handle it, or ask them if they need help. If they run out of supplies, they'll be vocal about it and someone can replace them.
