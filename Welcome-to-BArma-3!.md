@@ -24,7 +24,7 @@ If you're not going to read this entire guide then at least do the following:
 Non-essential but good quality-of-life tips:  
 - **Rebind the hold breath action from holding the right-mouse button.** By default, holding the right-mouse button zooms in your view and also holds your breath. However, there will be circumstances where you do not want to do both at once. Putting each action into their separate binds will help a lot!  
 - **Separate the binds for combat pace from deploy bipod.** The two being together can just end up confusing things.  
-- **Rebind inventory to G.** If throw grenade isn't going to be there, then put in a helpful command instead. It doesn't have to exactly be bound to G, but I prefer G as opposed to its default of I. (Plus, G was inventory in Arma 2.) You will appreciate having an easy to reach key during the heat of battle, especially that the Arma 3 inventory system can be really finicky about picking up objects from the ground.  
+- **Rebind inventory to G.** If throw grenade isn't going to be there, then put in a helpful command instead. It doesn't have to exactly be bound to G, but I prefer G as opposed to its default of I. (Plus, G was inventory in Arma 2.) You will appreciate having an easy to reach key during the heat of battle, especially since the Arma 3 inventory system can be really finicky about picking up objects from the ground.  
 - http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some other good tips. I personally use the Walking & Running, Tactical Pace, Sprinting / "Turbo" tips under Movement Speeds.  
 
 #WTF is... Arma 3?
@@ -34,11 +34,11 @@ Non-essential but good quality-of-life tips:
 - **Crouch and prone is different!** There is no hold crouch / prone in this game! Think of crouch and prone as part of a **stance system**.  
 -Crouch with X, and prone with Z.  
 -You can adjust your stances to intermediate states between standing, crouched, and prone with Ctrl+W or Ctrl+S.  
--You can also adjust yourself left and right with Ctrl+W or Ctrl+D.  
+-You can also adjust yourself left and right with Ctrl+A or Ctrl+D.  
 -You can lean left and right on top of all this too with Q and E.  
 - **There's no jump, but you can vault over obstacles with V.** If there's something like a little fence or stone ridge in front of you, you can vault over it.  
-- **There is a fatigue system.** You get tired depending on how intense your movement is. Walking is light, while sprinting is quickly tiring. Stances also affect this. Moving while crouched makes you tired faster as opposed to while standing and sprinting while prone is very tiring. Resting while prone is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
-- **There is a combat pace mode.** By default the key to enter this mode is C. Running around forces you to lower your gun, but walking around allows you to move around with your gun raised. Combat pace fills in the gap between running and walking. You can move faster than walking (but slower than running) while having your gun raised. You can switch into and out of combat pace.  
+- **There is a fatigue system.** You get tired depending on how intense your movement is. Walking is light, while sprinting is quickly tiring. Stances also affect this. Moving while crouched makes you tired faster as opposed to while standing and sprinting while prone is very tiring. Resting while prone or crouched is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
+- **There is a combat pace mode.** By default the key to toggle this mode is C. Running around forces you to lower your gun, but walking around allows you to move around with your gun raised. Combat pace fills in the gap between running and walking. You can move faster than walking (but slower than running) while having your gun raised. You can switch into and out of combat pace.  
 
 ##Interaction
 - **Instead of a use key, there is an addaction menu!** Use mouse scroll to access this menu. For example, if you want to open a door, then go up to it and open the addaction menu. Middle click to do the selected action.  
@@ -65,9 +65,9 @@ Non-essential but good quality-of-life tips:
 Note that talking into your radio also makes you talk locally. You can adjust your speech volume to reduce how loud you are locally.
 
 ##Combat
-- **You can zoom in by holding right-click.** This is to simulate peripheral vision.  
+- **You can zoom in by holding right-click.** It gives you a chance at spotting pixel men.  
 - **Hold breath to reduce sway for a little while.** You can't do this forever! Remember to breathe! If you do it for too long then it can have the opposite effect!  
-- **Adjust your sights with Page Up/Down!** Bullet drops. There are ballistics in this game. Adjust your sights for the range you are trying to hit.  
+- **Adjust your sights with Page Up/Down!** Bullets drop. There are ballistics in this game. Adjust your sights for the range you are trying to hit.  
 - **There is wall penetration.** You can shoot through walls. The stronger your ammo, the more it can punch through.  
 - **There is weapon resting.** If you have played Red Orchestra, then you are familiar with this. If you get close to something you can rest on, then you will automatically rest your gun and get less swaying/recoil. There is an indicator in the upper-right that this is active.  
 - **You can deploy your gun.** By default this is bound to C, but combat pace is also bound to that so I suggest separating the two binds. You can deploy your gun onto something whether you have a bipod or not. There isn't much of a benefit without a bipod as the only advantage is being able to shoot at weird angles. (Any benefits gained while deployed without bipod are from weapon resting, so generally just use that instead.) Deploying with a bipod DOES add benefits against swaying/recoil, so generally you should only deploy if you have a bipod.  
@@ -77,7 +77,7 @@ Note that talking into your radio also makes you talk locally. You can adjust yo
 - **You can suppress enemy AI.** If you shoot close enough to enemy AI, then they will suffer reduced accuracy and whatnot. There is no "hard" suppression system for players like in Red Orchestra 2 or Battlefield 3/4. However, your view does twitch a bit when a bullet flies too close for comfort.  
 
 ##Medical System
-Added by AGM. Access this through the interaction menus. Typically, healing looks like the following. Follow the orders in step. The typical soldier has access to the first three steps while a medic has access to all of them.  
+Added by AGM. Access this through the interaction menus. Typically, healing looks like the following. Follow the orders in step. The typical soldier starts with items for the first three steps while a medic has the items to perform all of them.  
 
 1. **Diagnosing.** You first need to figure out what's wrong.
 2. **Bandaging wounds.** If you are bleeding, then you may get strawberry jam on your screen. Light wounds only needs to be bandaged once. Heavy wounds twice. You need to bandage each body part separately.
@@ -87,24 +87,24 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 
 ##Vehicle Basics
 - **Use the addaction menu to mount.** You can choose which slot (driver, gunner, commander, passenger depending on vehicle) to get into.  
-- **Press V to dismount.** You can double tap this to eject, but this is generally a bad idea since bad Arma physics will usually get you killed.  
+- **Press V to dismount.** You can double tap this to eject when the vehicle is moving, but this is generally a bad idea since bad Arma physics will usually kill you.  
 - **As a passenger, you might be able to fire from vehicle.** Some vehicles allow the passenger to FFV. Use the same controls as infantry to raise and lower your gun. (Double tap Ctrl)
-- **WSAD is used, but there's also mouse turning.** If you don't like this then double tap Alt to enable freelook with mouse.  
+- **WSAD is used to steer, but there's also mouse turning.** If you don't like this then double tap Alt to enable freelook with mouse, or permanently enable vehicle freelook in options.  
 - **Go fast by holding Shift.** You can go 100+KM/h with this but be careful about going fast!  
 - **Break fast with handbrakes (X)!** Very helpful if you don't want to explode in a fiery mess!  
 - **You can deploy countermeasures with C.** Land vehicles may have smoke grenades to shoot out. Air vehicles have flares.
 
 ##Misc.
-- **You can look around by holding Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or in a vehicle. Double tap Alt to lock yourself into freelook.  
-- **You can raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered is slightly slower than it is with it raised, but it fatigues less. It's also a good thing to do before you Alt+Tab out of the game because clicking back in may cause an accidental discharge and end up killing a teammate or ruining the element of surprise.  
+- **You can look around by holding Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or are in a vehicle. Double tap Alt to toggle freelook.  
+- **You can raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered has no speed penalty and fatigues less. It's also a good thing to do before you Alt+Tab out of the game because clicking back in may cause negligent discharge. If you're lowered, you'll just raise your weapon instead of firing.  
 - **Switch guns by pressing number keys like your typical FPS.** You may think no shit, but in Arma, things are different. The number keys originally were for team management and commanding AI units. AGM changes the number keys to be something more conventional and it's cool as the mod also takes over the team management functions that we use and we usually don't play with commandable friendly AI units. You don't have to worry about what I just written here at all unless you're a leader in some mission that calls for Custom Radio or Support functions. In that case, you would have to disable AGM's disable command menu function and use some other bindings to switch weapons.  
 - **Holster guns by pressing 0** Also added by AGM. Makes you really fast and barely fatigue. The only problem is that taking out a gun takes a while and that's no good if you get jumped by the enemy.  
 - **Salute with \**  
 - **Sit down with '** These gestures aren't necessary but they're great for goofing about.  
 
 ##Inventory
-- **Press I to open your inventory.** This is also how you open crates.  
--Rebinding this to G is a good idea. You might run out of ammo in the heat of battle and end up having to loot corpses for them, so it's nice to have it bound to an easy to reach key.  
+- **Press I to open your inventory.** This is also how you access crates.  
+-Rebinding this to G is a good idea. You might run out of ammo in the heat of battle and end up looting corpses, so it's nice to have it bound to an easy to reach key.  
 - **You have three places to store items.**  
 -Clothing  
 -Vest  
@@ -119,11 +119,11 @@ Added by AGM. Access this through the interaction menus. Typically, healing look
 -Submachineguns are good for close quarters.  
 -Assault rifles are bread and butter.  
 -Marksman / Sniper rifles are good for longer distances.   
--Machineguns are heavy and bulky and great for spraying and praying.  
+-Machineguns are heavy and bulky and great for long distance mass murder.  
 -Anti-tank/air launchers to take down vehicles.  
-The bigger and heavier the gun, the more sway you will have. Sway only really matters in close combat.  
+The bigger and heavier the gun, the more weapon inertia you will have. Weapon inertia only really matters in close combat.  
 - **Ammo type matters.** Use the right ammo for the right job.  
--Balls are the bread and butter.  
+-Ball is bread and butter.  
 -Tracers help you see where your bullets are landing or coordinate with your teammates.  
 -Subsonic rounds do not produce supersonic cracks, but they are weaker and have a greater bullet drop.   
 - **There are weapon attachments.** You can add or remove...  
@@ -139,16 +139,12 @@ You can't do the same for grenade launchers for some reason.
 -stun grenades (added by mods)  
 -flares (by grenade launchers)  
 -IR grenades (only shows up on NVGs)  
-- **There are varying body armor types.** Usually what armor you get is determined by the mission. Generally, there's three classes of body armor:  
--unarmored  
--light armor  
--heavy armor  
-They all have varying weight and load amounts and whatever.  
+- **There are varying body armor types.** Usually what armor you get is determined by the mission. All vests have differing armor and passthrough values and vary in their effectiveness against bullets and explosions. Vest weight depends mostly on armor value. Load determines the amount of stuff you can fit in a vest's inventory. Don't expect significant, if any, protection from webgear or light vests. You can expect some protection if wearing a "carrier rig" or something similar. Helmets do matter.   
 
 ###Items
-- **Compass (K)** This is an important tool. Not only will it help you know where North is, but it will also tell you what bearing (numbers) you're looking at. Use compass bearings to communicate where the enemy is.  
+- **Compass (K)** This is an important tool. Not only will it help you know where North is, but it will also tell you what bearing (numbers) you're looking at. Use compass bearings, or azimuth, to communicate where the enemy is.  
 - **Map (M)** If you don't have a map, then you can't look at it. If you do, then you can see it along with any markers people have placed on it.  
-- **"Folded Map" (Right Ctrl+M)** This is an added function by a mod. If you have a map, then you can pull out a folded map while in-game so you don't have to keep on going back and forth to the map view.  
+- **"Folded Map" (Shift+M)** This is an added function by a mod. If you have a map, then you can pull out a folded map while in-game so you don't have to keep on going back and forth to the map view. If you have a GPS, Right Ctrl + M will toggle a mini-map. 
 - **Watch (O)** We should use this for once.  
 - **Binoculars (B)** Generally leaders and assistant roles get this.  
 - **Rangefindger (B)** Like binoculars, but they tell you how far away things are. Use Numpad + and - to zoom in and out.  
@@ -159,7 +155,7 @@ They all have varying weight and load amounts and whatever.
 -148 is for the broader platoon level.  
 - **Mine Detector** As long as it is in your inventory, it automatically detects mines as a red triangle.  
 - **Medical**  
--First Aid Kit -Basic Arma 3 item that converts into a few bandages when picked up.  
+-First Aid Kit - Basic Arma 3 item that converts into bandages and morphine when picked up.  
 -Bandages  
 -Morphine  
 -Epinephrine  
@@ -175,7 +171,7 @@ They all have varying weight and load amounts and whatever.
 - **Dead units are ragdolls with their weapons released from their hand.**  
 - **You become unconscious when you would have died.** In vanilla Arma, you would have died by now, but fortunately, AGM gives you a second chance. Now you have to pray that someone finds your body and treats you in time. Sometimes you might wake up from unconscious on your own, in that case, quickly get to a safe spot and treat yourself or get someone to do so.  
 - **You Only Live Once** We usually don't play with respawns. You only have one life.  
-- **Suicide by pressing the Respawn button.** If you are knocked unconscious and press ESC, then the respawn option comes up. What this does is that it kills you for your next respawn. We usually don't play with respawns so this ends up killing you for real.  
+- **Suicide by pressing the Respawn button.** If you are knocked unconscious and press ESC, then the respawn option comes up. We usually don't play with respawns, so this ends up killing you permanently.  
 - **After dying, you become a spectator.** This is added by a mod. You can select which unit to follow around. You can adjust vision modes with N.  
 - **If your spectator camera keeps on following bullets, then turn off Missile Camera in the upper-left menu.**  
 - **If you press ESC while in spectator, you become a butterfly.** You can use helicopter controls to move about. To go back to spectator mode, hold Z until you touch the ground.  
@@ -183,23 +179,23 @@ They all have varying weight and load amounts and whatever.
 ##Roles
 What roles are available and their composition depends on the mission, but you will see the following:  
 - **Rifleman** The most basic role. As a newbie, this is where you will most likely end up.  
-- **Medic** Carries medical equipment and has access to better medical functions, such as faster healing and reviving.  
+- **Medic** Carries medical equipment and performs all medical actions more quickly.  
 
 ###Weapon Roles
-- **Autorifleman/Medium machinegunner**  
+- **Autorifleman/Machinegunner**  
 -Autorifleman uses lighter, weaker rounds  
 -Machinegunner uses heavier, stronger rounds.  
 - **Anti-tank specialist**  
 -AT Rifleman usually carries a disposable launcher.  
 -Medium AT carries a reusable one. May have lock-on capabilities depending on the weapon.  
 - **Anti-air specialist** Carries a missile launcher that can lock onto vehicles.  
-- **Heavy machinegunner** Uses a deployed crew weapon. Requires an assistant to set up the weapon.  
-- **Heavy anti-tank/air gunner** Uses a deployed crew weapon. Requires an assistant to set up the weapon.  
-- **Mortar gunner** Uses a deployed crew weapon. Requires an assistant to set up the weapon. They can fire HE/smoke shells or flares. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
-- **Assistant** They accompany the above roles by carrying extra ammo and by helping them adjust their aim. As a newbie, you may also end up in this role.  
+- **Heavy machinegunner** Uses a crew-served weapon. Requires an assistant to carry the weapon's base / ammo.  
+- **Heavy anti-tank/air gunner** Uses a crew-served weapon. Requires an assistant to carry the weapon's base / ammo.  
+- **Mortar gunner** Uses a crew-served weapon. Requires an assistant / team to carry the weapon's base and ammo. They can fire HE, smoke shells, or flares. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
+- **Assistant** They accompany the above roles, carrying extra ammo and helping them adjust fire. A good role for newbies.  
 - **Marksman/Sniper**  
--Marksman operates at the squad level and sticks with the squad, attacking anything that's long-distance. They wear the same uniforms as the rest of their squad.  
--Snipers are the glorified types that operate by themselves, usually with the help of a spotter. They wear camouflage Ghillie suits.  
+-Marksman operates at the squad level and sticks with the squad, attacking long-distance or priority targets. They wear the same uniforms as the rest of their squad.  
+-Snipers are the glorified types that operate by themselves, usually with the help of a spotter. They wear camouflage Ghillie suits. Snipers are lame and we don't normally use them.  
 
 ###Specialized Roles  
 - **Engineer** Carries a toolkit and mine detector. Can repair vehicles and disarm mines. Comes in other variants:  
@@ -210,15 +206,15 @@ What roles are available and their composition depends on the mission, but you w
 - **Pilots/Co-pilots/Crew Chief** We don't usually have the numbers to necessitate anything more than a pilot, but the roles can be there.  
 
 ###Leadership Roles
-- **Leaders** Either at the fireteam level or at the platoon level. They carry grenade launchers and squad-level radios. Listen to what they have to say!  
-- **Platoon Sargeant** They act as the second-in-command for the platoon leader, advising him and his officer training what life is really like on the battlefield. They also help do the micromanaging of the platoon while the platoon leader can worry about the higher-level tactics. This role is being phased out as we do not have the numbers to make him necessary.  
-- **Forward Air Controller/Joint Terminal Attack Controller** This role rarely shows up at our relatively low numbers, but they coordinate close air support.  
+- **Fireteam / Squad / Platoon Leaders** Either at the fireteam level or at the platoon level. They carry grenade launchers and squad-level radios. Listen to what they have to say!  
+- **Platoon Sergeant** They act as the second-in-command for the platoon leader, advising him and his officer training what life is really like on the battlefield. They can manage the platoon while the platoon leader decides higher-level tactics. Platoon Sergeant is often attached to important or specialized teams to guide them directly per the commander's intent. This role is currently retired due to low player count.  
+- **Forward Air Controller/Joint Terminal Attack Controller** Coordinates close air support, maintaining direct radio contact with the aircrew. This role rarely shows up at our relatively low numbers. 
 
 ##Vehicle Types
-- **Car/Truck** Basic infantry transport. As a passenger, you might be able to fire from vehicle.  
+- **Car/Truck** Unarmored transport. As a passenger, you might be able to fire from vehicle.  
 - **Technical** Toyota Hiluxes with heavy machineguns in the back. They may have anti-tank weapons instead.  
-- **Armoured Personnel Carrier**  
-- **Tank**  
+- **Armoured Personnel Carrier** Basic infantry transport and fire support.  
+- **Tank** Kills other armor, needs infantry support for everything else.  
 - **Helicopter** Comes in transport or attack flavors. Can sling-load and transport other vehicles. As a passenger, you might be able to fire from vehicle.  
 - **Boat** Either baby inflatable assault boats or machinegun boats.  
 - **Seal Delivery Vehicle** Baby submarine that can carry up to 4 units.  
