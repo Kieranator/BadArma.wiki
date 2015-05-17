@@ -12,6 +12,7 @@ WIP
 
 |Shift + M|Toggle folding map|
 
+Hard-bound weapons:  
 |Key|Weapon|
 |+|
 |1|Primary|
