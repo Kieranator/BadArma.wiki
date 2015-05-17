@@ -24,7 +24,7 @@ If you're not going to read this entire guide then at least do the following:
 Non-essential but good quality-of-life tips:  
 - **Rebind the hold breath action from holding the right-mouse button.** By default, holding the right-mouse button zooms in your view and also holds your breath. However, there will be circumstances where you do not want to do both at once. Putting each action into their separate binds will help a lot!  
 - **Separate the binds for combat pace from deploy bipod.** The two being together can just end up confusing things.  
-- **Rebind inventory to G.** If throw grenade isn't going to be there, then put in a helpful command instead. It doesn't have to exactly be bound to G, but I prefer G as opposed to its default of I. (Plus, G was inventory in Arma 2.) You will appreciate having an easy to reach key during the heat of battle, especially since the Arma 3 inventory system can be really finicky about picking up objects from the ground.  
+- **Rebind inventory to G.** If throw grenade isn't going to be there, then put in a helpful command instead. It doesn't have to exactly be bound to G, but I prefer G as opposed to its default of I. (Plus, G was inventory in Arma 2.) You will appreciate having an easy to reach key during the heat of battle, the Arma 3 inventory system can be really finicky about picking up objects from the ground.  
 - http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some other good tips. I personally use the Walking & Running, Tactical Pace, Sprinting / "Turbo" tips under Movement Speeds.  
 
 #WTF is... Arma 3?
