@@ -20,7 +20,8 @@ Do not bunch up with other players, keep several meters away from people wheneve
 This prevents friendly fire and will help you determine where to watch for enemy. Map markers show friendly positions, and players often mark where they spotted enemies. Limit time spent with the map open, even while halted.   
 
 * **Pull security.**    
-Everyone in your fireteam should be watching a different area. Some areas are potentially more dangerous or threatening to your team, like a thick treeline that comes right up to your defenses or a dominant ridge not yet cleared. Identify danger areas, pick one nobody is watching, and cover it. **Scanning includes listening**, listening is the most common way to discover nearby vehicles. Listen carefully for footsteps and careless voices. If an enemy surprises you, friendlies will be wounded or killed.   
+Everyone in your fireteam should be watching a different area. Some areas are potentially more dangerous or threatening to your team, like a thick treeline that comes right up to your defenses or a dominant ridge not yet cleared. Identify danger areas, pick one nobody is watching, and cover it.  
+**Scanning includes listening**, listening is the most common way to discover nearby vehicles. Listen carefully for footsteps and careless voices. If an enemy surprises you, friendlies will be wounded or killed.   
 
 * **Call out contacts.**    
 Use local comms to tell teammates when you spot contact. Give direction, distance, type, size, activity, and other useful observations, e.g. you see soldiers carrying anti-tank launchers.    
