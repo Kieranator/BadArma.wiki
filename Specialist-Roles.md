@@ -1,7 +1,7 @@
 So you want to start branching out from being a basic rifleman? This guide will give you an overview of how to do the basic duties of the various specialist roles in the game.  
 
 If you want to know good army man tactics, then please read the following:  
-[http://ttp3.dslyecxi.com/4_attachments.php](TT3 - Attachments & Crew Served Weapons)
+http://ttp3.dslyecxi.com/4_attachments.php  
 
 [[Autorifleman/Machinegunner|Specialist-Roles#autorifleman/machinegunner]]  
 [[Marksman/Sniper|Specialist-Roles#marksman/sniper]]  
@@ -96,5 +96,5 @@ Can you point and click on a map? Congratulations, you can operate a mortar! You
 - Can you drive a car and/or operate a turret? Congratulations, you can be a vehicle crewman!  
 - Though to become a pilot, you must be sure as hell you know what you are doing. You don't have to be a top gun, just know how to take-off and land for transport duties and how to shoot gun for combat duties.  
 - Please read the following for good army man tactics:  
-[http://ttp3.dslyecxi.com/9_ground_vehicles.php](TTP3 - Ground Vehicles)  
-[http://ttp3.dslyecxi.com/11_combined_arms.php](TTP3 - Combined Arms)  
+http://ttp3.dslyecxi.com/9_ground_vehicles.php  
+http://ttp3.dslyecxi.com/11_combined_arms.php  
