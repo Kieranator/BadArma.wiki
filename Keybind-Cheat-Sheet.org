@@ -1,6 +1,6 @@
 WIP
 
-|Default Key|Function|
+|Default Key|Mod Function|
 |+|
 |Left Windows or Application|Self-interact|
 |Right Windows|Interact (with other / object)|
@@ -11,7 +11,6 @@ WIP
 |Tab + Scroll Wheel|Adjust speech volume (whisper-shout)|
 
 |Shift + M|Toggle folding map|
-|Right Ctrl + M|Toggle GPS minimap|
 
 |Key|Weapon|
 |+|
