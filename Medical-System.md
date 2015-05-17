@@ -18,11 +18,11 @@ When severely wounded, you'll pass out and fall face down, unable to move or spe
 Once you're bandaged, awake, and have received blood if needed, your vision might be affected and shaky, or your weapon unsteady. Morphine will fix this, it may take 2 doses. Everyone usually starts with one morphine injector, medics carry more.
 
 ##Casualties
-When a teammate goes down, remember you can't save them if you're dead. Take cover and start fighting. Determine whether they are alive: unconscious players will lie face down in a particular way, dead players will ragdoll and drop their weapon. The best way to save a casualty in combat is often killing the enemy. 
+When a teammate goes down, remember you can't save them if you're dead. Take cover and start fighting, the best way to save a casualty in combat is often killing the enemy. Determine whether they are alive: unconscious players will lie face down in a particular way, dead players will ragdoll and drop their weapon.
 
 If the engagement lasts and they are alive, coordinate suppression, throw smoke grenades, and, only if possible, drag or carry the casualty to cover. Decide where you'll take them before you run out. If you secure them or the fight moves away, try to stop their bleeding and notify your team leader if they need a medic for treatment or epi. Marking their location '[name of wounded] MEDIC' on the map is helpful. 
 
 Once you stop their bleeding, use all their bandages, or the medic arrives, rejoin the fight or pull security. Medics perform medical actions much more quickly than everyone else. If you're with the casualty when the medic arrives and can remember exactly what's left to fix, tell them. Then leave them to it.
 
 ###The fatal and cosmically ironic "Medic Huddle"
-When someone is treating a casualty, please don't gather around them. Keep your interval and let them handle it, or ask them if they need help. If they run out of supplies, they'll be vocal about it and someone can replace them.
+When someone is treating a casualty, please don't gather around them. Keep your interval and let them handle it, or ask from afar if they need help. If they run out of supplies, they'll be vocal about it and someone can replace them.
