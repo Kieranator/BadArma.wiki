@@ -1,0 +1,5 @@
+WIP
+
+|**Key**|**Function**|
+|---+--------|
+|'Left Windows' or 'Application'|Self-interact|
