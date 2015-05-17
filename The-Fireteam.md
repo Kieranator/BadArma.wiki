@@ -12,7 +12,9 @@ Team leaders tend to be experienced, but have their hands full trying to keep yo
 Firing accidentally or unnecessarily can spoil stealth, ruin an ambush, or cause friendly fire. If an enemy points his weapon at you or a teammate, especially in close range, open fire. Act in self-defense or to prevent a friendly casualty, and return fire if the enemy engages you. But if time allows, always ask your team leader first.   
 
 * **Watch your spacing/interval.**    
-Do not bunch up with other players, keep several meters away from people whenever possible. Explosives and machineguns decimate clustered groups. Maintain a 10 meter interval in open terrain.   
+Do not bunch up with other players, keep several meters away from people whenever possible. Explosives and machineguns decimate clustered groups. Maintain a 10 meter interval in open terrain.
+
+![interval](http://i.imgur.com/jt0bOqW.png)   
 
 * **Know where friendlies are.**    
 This prevents friendly fire and will help you determine where to watch for enemy. Map markers show friendly positions, and players often mark where they spotted enemies. Limit time spent with the map open, even while halted.   
@@ -25,7 +27,7 @@ Use local comms to tell teammates when you spot contact. Give direction, distanc
 *"Contact front, 200 meters, infantry squad, walking west."*     
 *"Contact, 110 degrees, 600 meters, 2 APCs with cannons, moving south on the road out of town."*    
 *"Contact north, EI close."* (EI, enemy infantry)     
-Communicating the information you have is vital for your team's immediate survival.   
+Communicating the information you have is vital for your team's immediate survival. Good info is very valuable to higher leadership.   
 
 * **Identify your target.**    
 Friendly fire takes players out of the game and leaves their teammmates vulnerable and less effective. When in doubt, don't shoot. Ask a teammate about the contact, check the map for friendly markers in the area, or ask your team leader.  
@@ -41,6 +43,6 @@ These are best practices, don't freak out. Get their attention and convey the im
 If you run in front of someone in combat or stand up into their line of fire, you'll likely be shot. Pass behind them or get their attention and tell them you have to cross.   
 
 * **Stay with your team.**    
-This applies to your fireteam and 'buddy' team, leaders can assign colored buddy teams visible on the ST fireteam hud. Stick with your team and check for casualties frequently, don't leave unconscious teammates behind if at all possible.  
+This applies to your fireteam and 'buddy' team, leaders can assign colored buddy teams visible on the [[ST Fireteam HUD|hud-elements]]. Stick with your team and check for casualties frequently, don't leave unconscious teammates behind if at all possible.  
 
 Applying these concepts will make everyone more effective, which means more interesting missions and maybe less dying.
