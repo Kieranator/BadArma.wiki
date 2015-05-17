@@ -1,0 +1,1 @@
+Explain mod hud elements / changes: fireteam hud, stamina bar, reload mod, 
