@@ -31,5 +31,5 @@ Template missions to quickly set up different scenarios. Adversarial missions, B
 Collection of miscellaneous scripts to automate tedious tasks that missions commonly require. Examples include setting up radios, adding group markers to the map, and "game on" scripts.
 
 ###[deployUnit.sqf](https://github.com/Kieranator/BadArma/blob/master/scripts/deployUnit.sqf)
-* Helper script for creating missions with in-game briefing (Also see mission template 
+* Sends unit(s) to given destination, handling different destination types. Helper script for creating missions with in-game briefing (Also see mission template 
 [here](TODO)).
