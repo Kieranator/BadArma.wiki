@@ -1,21 +1,19 @@
-Posted by buff:
-
-If you find yourself in the position of needing to fire the RPG-7V2 with its weird ass Russian sight in order to save the mission, here is the quick and dirty guide.  Thanks Kerc for explaining this shit because holy shit lol if you try to find this information on the internet, you will not find anything useful, but you WILL find yourself on a government watch list!!!
+Originally posted by buff, edited for length:
 
 ###BASIC STUFF
 
-There are four different rockets you can place in the RPG-7V2.  They are:
+The RPG-7V2 fires 4 rocket types:
 
-- **PG-7VL** - HEAT rocket for destroying shit armor and stuff
-- **PV-7VR** - Tandem HEAT rocket for destroying more modern armor.  R FOR RUSSIA.  Strong like Putin.
-- **OG-7V** - Frag rocket for murdering idiot Yankee cowboys
-- **TBG-7V** - Thermobaric Murder Rocket for taking out Fortified positions full of Yankee cowboys.
+- **PG-7VL** HEAT rocket for destroying shit/light armor
+- **PV-7VR** Tandem HEAT rocket for destroying more modern armor. R FOR RUSSIA. Strong like Putin.
+- **OG-7V** Frag rocket for murdering idiot Yankee cowboys
+- **TBG-7V** Thermobaric Murder Rocket for taking out Fortified positions full of Yankee cowboys.
 
 The sight looks like this:
 
 ![rpg scope annotated](http://i.imgur.com/xVvshq2l.jpg)
 
-Really easy.  If you're firing the frag rocket, you use the range indicators on the left to determine where you're going to aim the rocket.  If firing the standard HEAT, use the range indicators on the right.  If firing the PUTIN rocket or the Thermobaric Murder missile, use the center indicator.
+If you're firing the frag rocket, you use the range indicators on the left. If firing standard HEAT, use the range indicators on the right. If firing the PUTIN rocket or Thermobaric Murder missile, use the center indicator.
 
 ###RANGEFINDING
 
@@ -28,8 +26,6 @@ This here is about 200 meters:
 And this is about 500 meters:
 
 ![rpg scope 500m tgt](http://i.imgur.com/o0dr2qSl.jpg)
-
-So yes, there is a HUGE degree of difference on where you should aim the various rockets.
 
 ###EXAMPLES
 
