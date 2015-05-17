@@ -1,3 +1,5 @@
+Posted by buff:
+
 If you find yourself in the position of needing to fire the RPG-7V2 with its weird ass Russian sight in order to save the mission, here is the quick and dirty guide.  Thanks Kerc for explaining this shit because holy shit lol if you try to find this information on the internet, you will not find anything useful, but you WILL find yourself on a government watch list!!!
 
 ###BASIC STUFF
