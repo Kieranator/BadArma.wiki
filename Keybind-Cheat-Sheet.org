@@ -2,7 +2,13 @@ WIP
 
 |Default Key|Function|
 |+|
-|||
 |Left Windows or Application|Self-interact|
 |Right Windows|Interact (with other / object)|
-|||
+
+|Caps Lock (hold)|Transmit on selected radio|
+|Ctrl + Alt + Caps Lock|Configure current radio|
+|Shift + Alt + Caps Lock|Cycle through radios|
+|Tab + Scroll Wheel|Adjust speech volume (whisper-shout)|
+
+|Shift + M|Toggle folding map|
+|Right Ctrl + M|Toggle GPS minimap|
