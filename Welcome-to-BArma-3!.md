@@ -91,30 +91,23 @@ Talking into your radio is also audible locally per your voice volume setting.
 - **Freelook with Alt.** Useful when you're moving, have a weapon deployed, or are in a vehicle. Like many default keybinds, double tap to toggle.  
 - **Raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered has no speed penalty and fatigues less. Try to lower before you Alt+Tab out, clicking back in may cause negligent discharge. If you're lowered, you'll just raise your weapon instead of firing.  
 - **Switch switch weapons with number keys.** You may think no shit, but in Arma, the number keys were originally for team management and commanding. AGM/ACE replaces these bindings, as we rarely play with subordinate AI. 
-- **Holster guns with 0.** Makes you really fast and barely fatigue. Taking out a gun takes a while and that's no good if you get jumped by the enemy.  
-- **Salute with \**  
-- **Sit down with '** These gestures aren't necessary but they're great for goofing about.  
+- **Holster guns with 0.** Makes you run faster and use less stamina. Use sparingly, if you run into contacts it'll take time to ready your weapon.  
+- **Salute with \ and sit with '**  
 
 ##Inventory
-- **Press I to open your inventory.** This is also how you access crates.  
--Rebinding this to G is a good idea. You might run out of ammo in the heat of battle and end up looting corpses, so it's nice to have it bound to an easy to reach key.  
-- **You have three places to store items.**  
--Clothing  
--Vest  
--Backpack  
---Anyone can open your backpack and take or place items. To open someone's backpack, use the addaction menu on it.  
-- **You can hold left-click and drag items around.**  
+- **Look at a container / pile and open your inventory to access it.** Rebinding this to G will make it easier to reach.  
+- **You have three places / containers to store items.** Your uniform, vest, and backpack. Anyone can open your backpack with the scroll menu and take or place items. ACE lets you lock your backpack.  
+- **You can left-click and drag items between containers.**  
 - **Right-click to equip items or switch items between the ground/crate and your inventory.**  
-- **There is a tab to switch between the ground and the crate.** Click it. You can also drag and drop items onto those tabs.  
+- **There is a tab to switch between the ground and a container.** Upper left of inventory window. You can also drag and drop items onto those tabs.  
 
 ###Guns, Ammo, and Armor
-- **Gun type matters.** Use the right gun for the right job. Usually what guns you get is determined by the mission and role.  
--Submachineguns are good for close quarters.  
--Assault rifles are bread and butter.  
--Marksman / Sniper rifles are good for longer distances.   
--Machineguns are heavy and bulky and great for long distance mass murder.  
--Anti-tank/air launchers to take down vehicles.  
-The bigger and heavier the gun, the more weapon inertia you will have. Weapon inertia only really matters in close combat.  
+- **Use the right gun for the right job.** Weapons are designed to fulfill a role or specific need. Note that bigger and heavier guns have more weapon inertia. Weapon inertia influences the weapon's behavior when you move or turn, and is most relevant in close quarters.  
+-Submachineguns perform best in close quarters, they have low weapon inertia and recoil but inferior ballistics at range.  
+-Assault rifles are effective at short and medium range, can be used mid-long range with high volume of fire or optics.  
+-Marksman / Sniper rifles are for long range.   
+-Machineguns and their ammo are heavy, but highly effective at many ranges when employed correctly.  
+-Anti-tank/air launchers destroy vehicles. 
 - **Ammo type matters.** Use the right ammo for the right job.  
 -Ball is bread and butter.  
 -Tracers help you see where your bullets are landing or coordinate with your teammates.  
