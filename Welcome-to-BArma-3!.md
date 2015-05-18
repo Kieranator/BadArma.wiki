@@ -88,7 +88,7 @@ Talking into your radio is also audible locally per your voice volume setting.
 - **You can deploy countermeasures with C.** Land vehicles may launch a smoke screen, air vehicles have flares.
 
 ##Misc.
-- **Freelook with Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or are in a vehicle. Double tap Alt to toggle freelook.  
+- **Freelook with Alt.** Useful when you're moving, have a weapon deployed, or are in a vehicle. Like many default keybinds, double tap to toggle.  
 - **You can raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered has no speed penalty and fatigues less. It's also a good thing to do before you Alt+Tab out of the game because clicking back in may cause negligent discharge. If you're lowered, you'll just raise your weapon instead of firing.  
 - **Switch guns by pressing number keys like your typical FPS.** You may think no shit, but in Arma, things are different. The number keys originally were for team management and commanding AI units. AGM changes the number keys to be something more conventional and it's cool as the mod also takes over the team management functions that we use and we usually don't play with commandable friendly AI units. You don't have to worry about what I just written here at all unless you're a leader in some mission that calls for Custom Radio or Support functions. In that case, you would have to disable AGM's disable command menu function and use some other bindings to switch weapons.  
 - **Holster guns by pressing 0** Also added by AGM. Makes you really fast and barely fatigue. The only problem is that taking out a gun takes a while and that's no good if you get jumped by the enemy.  
