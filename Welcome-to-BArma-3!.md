@@ -37,9 +37,9 @@ If you have played Red Orchestra, Insurgency, or Project Reality, that's a good 
 -Adjust stance left and right wih Ctrl+A and Ctrl+D.  
 -Conventional upper body leaning is Q and E.  
 - **Vault over obstacles with V.** Vaulting will traverse waist-high obstacles. Can't jump.  
-- **Stamina effects run speed and weapon stability.** Stamina is effected by movement and holding your breath. Walking while standing takes very little stamina, while crouched or prone sprinting is quickly tiring. Resting while prone or crouched is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
+- **Stamina effects run speed and weapon stability.** Stamina is effected by movement and holding your breath. Walking while standing takes very little stamina, while crouched or prone sprinting is quickly tiring. Resting while prone or crouched is the quickest way to recover fatigue. A stamina meter will appear in the lower-left corner of your screen when you're using stamina.  
 - **Toggle Walk/Run with default W + S** 
-- **Tactical pace lets you jog / shuffle with your weapon raised.** Default is C to toggle. Tactical pace is faster than walking and slower than running. Your weapon will be unstable, but up ready to fire.  
+- **Tactical pace lets you jog / shuffle with your weapon raised.** Default is C to toggle. Tactical pace is faster than walking and slower than running. Your weapon will be unstable, but up and ready to fire.  
 
 ##Interaction
 - **Vanilla scroll menu, a.k.a. addactions.** Scrolling will display a list of available actions, such as Get in Vehicle or Close Door, middle click to select. Middle clicking alone can activate the highest priority action currently available.
@@ -57,11 +57,11 @@ If you have played Red Orchestra, Insurgency, or Project Reality, that's a good 
 -Visibility of the marker is determined by current chat channel.  
 -Shift + Left Click to place a waypoint visible in-game.  
 - **Use the Teamspeak Push-to-Talk key to talk locally.** With ACRE, anyone close enough can hear you, friend or foe.  
-- **Hold Tab and scroll to adjust your voice volume.** This determines how far your voice carries in-game, from whisper to shout.  
-- **Transmit over radio with Caps Lock.** Added by ACRE mod.  
--Configure your radio with Ctrl+Alt+Caps Lock.  
--Switch current radio with Alt+Shift+Caps Lock.  
--Talk into specific radios with Shift/Alt/Ctrl+Caps Lock.  
+- **Hold Tab, then scroll to adjust your voice volume.** This determines how far your voice carries in-game, from whisper to shout.  
+- **Transmit over radio with Caps Lock.** Added by ACRE.  
+-Configure current radio with Ctrl+Alt+Caps Lock.  
+-Cycle through radios with Alt+Shift+Caps Lock.  
+-Hotkeys for specific radios are Shift/Alt/Ctrl+Caps Lock.  
 Talking into your radio is also audible locally per your voice volume setting.
 
 ##Combat
