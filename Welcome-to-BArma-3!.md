@@ -1,4 +1,4 @@
-This guide will familiarize new players with Arma 3 + badgame modset systems/controls so they can get to playing with badgers.
+This guide will familiarize new players with Arma 3 + badgame modset systems/controls so they can play with badgers.
 
 [[Essentials|Welcome-to-BArma-3!#the-essentials]]  
 [[Movement|Welcome-to-BArma-3!#movement]]  
