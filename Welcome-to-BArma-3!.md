@@ -108,23 +108,23 @@ Talking into your radio is also audible locally per your voice volume setting.
 -Marksman / Sniper rifles are for long range.   
 -Machineguns and their ammo are heavy, but highly effective at many ranges when employed correctly.  
 -Anti-tank/air launchers destroy vehicles. 
-- **Ammo type matters.** Use the right ammo for the right job.  
--Ball is bread and butter.  
--Tracers help you see where your bullets are landing or coordinate with your teammates.  
--Subsonic rounds do not produce supersonic cracks, but they are weaker and have a greater bullet drop.   
-- **There are weapon attachments.** You can add or remove...  
--optics (You may switch between ironsights and optics with Ctrl+Right Click. You may zoom in with Numpad + and -)  
--lasers/flashlights (Turn them on by pressing L.)  
--bipods (some weapons have them permanently attached)  
--silencers/flash suppressors  
-You can't do the same for grenade launchers for some reason.  
-- **Grenade type matters.** Use the right grenade for the right job. You get a choice between...  
--offensive grenades (lighter, smaller AOE)  
--defensive grenades (heavier, bigger AOE)  
--smoke grenades (comes in all sorts of colors)  
--stun grenades (added by mods)  
--flares (by grenade launchers)  
--IR grenades (only shows up on NVGs)  
+- **Ammo type can effect ballistics, damage, appearance, and sound.**   
+-Armor piercing rounds, FMJ, etc. effect terminal ballistics.  
+-Use tracers for feedback or to coordinate with your teammates.  
+-Subsonic ammo doesn't produce a supersonic crack, but does less damage and is more dramatically effected by gravity.   
+- **Weapon Attachments.** You can add or remove attachments in-game.  
+-Optics - Cycle through sights/optics with Ctrl+Right Click. Zoom with Numpad + and -.  
+-Lasers / Flashlights toggle with default L.  
+-Bipods - some are permanently attached.  
+-Silencers / Flash hiders.
+-Underbarrel grenade launchers are permanently attached.  
+- **Different grenades can have significantly different effects.**  
+-Offensive grenades are lighter, thrown farther, and have a smaller AOE.  
+-Defensive grenades are heavier but have a larger AOE. 
+-Smoke grenades mask friendly movement or block enemy vision.  
+-Stun grenades and flashbangs are slightly different but similar.  
+-Flares  
+-IR grenades are emit light visible only through NVGs.  
 - **There are varying body armor types.** Usually what armor you get is determined by the mission. All vests have differing armor and passthrough values and vary in their effectiveness against bullets and explosions. Vest weight depends mostly on armor value. Load determines the amount of stuff you can fit in a vest's inventory. Don't expect significant, if any, protection from webgear or light vests. You can expect some protection if wearing a "carrier rig" or something similar. Helmets do matter.   
 
 ###Items
