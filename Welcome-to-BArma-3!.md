@@ -36,7 +36,7 @@ If you have played Red Orchestra, Insurgency, or Project Reality, that's a good 
 -You can adjust your stance to intermediate states, Ctrl+W adjusts up, Ctrl+S adjusts down.  
 -Adjust stance left and right wih Ctrl+A and Ctrl+D.  
 -Conventional upper body leaning is Q and E.  
-- **Vault over obstacles with V.** Vaulting with get you over waist high obstacles. Can't jump.  
+- **Vault over obstacles with V.** Vaulting will traverse waist-high obstacles. Can't jump.  
 - **Stamina effects run speed and weapon stability.** Stamina is effected by movement and holding your breath. Walking while standing takes very little stamina, while crouched or prone sprinting is quickly tiring. Resting while prone or crouched is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
 - **Toggle Walk/Run with default W + S** 
 - **Tactical pace lets you jog / shuffle with your weapon raised.** Default is C to toggle. Tactical pace is faster than walking and slower than running. Your weapon will be unstable, but up ready to fire.  
