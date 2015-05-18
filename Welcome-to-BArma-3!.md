@@ -1,4 +1,4 @@
-This guide will familiarize new players with Arma 3 + modset systems/controls so they can get to playing with badgers.
+This guide will familiarize new players with Arma 3 + badgame modset systems/controls so they can get to playing with badgers.
 
 [[Essentials|Welcome-to-BArma-3!#the-essentials]]  
 [[Movement|Welcome-to-BArma-3!#movement]]  
@@ -16,86 +16,79 @@ This guide will familiarize new players with Arma 3 + modset systems/controls so
 [[Next|Welcome-to-BArma-3!#next]]  
 
 #The Essentials
-If you're not going to read this entire guide then at least do the following:  
-- **Rebind 'Throw Grenade' from default 'G'.** You will fatfinger this binding and instantly throw a grenade at your feet, wounding your entire team. Please rebind to something else, like Shift + G.  
+If you're not going to read this entire guide, at least do the following:  
+- **Rebind Throw Grenade from default G.** You will fatfinger this binding and instantly throw a grenade at your feet, wounding your entire team. Please rebind to something else, like Shift + G.  
 - **Familiarize yourself with AGM/ACE interaction keys.** Use these to access mod actions. Interact (with others / object) is _Right Windows_ and self-interact is _Application Key_ or _Left Windows_. If you have some weird keyboard then rebind them in the AGM menu. To access the AGM menu, press ESC while in-game and click the AGM settings button in the upper-left.  
 - **Pause before tabbing out.** If you Alt+Tab out of Arma and *click* back in, you'll fire. Using Alt+Tab to switch back in should be safe, but pausing first is a good idea in case you forget. Double tapping Ctrl to lower your weapon is also useful for safety.  
 
-Non-essential but good quality-of-life tips:  
-- **Rebind the hold breath action from holding the right-mouse button.** By default, holding the right-mouse button zooms in your view and also holds your breath. However, there will be circumstances where you do not want to do both at once. Putting each action into their separate binds will help a lot!  
-- **Separate the binds for combat pace from deploy bipod.** The two being together can just end up confusing things.  
-- **Rebind inventory to G.** If throw grenade isn't going to be there, then put in a helpful command instead. It doesn't have to exactly be bound to G, but I prefer G as opposed to its default of I. (Plus, G was inventory in Arma 2.) You will appreciate having an easy to reach key during the heat of battle, the Arma 3 inventory system can be really finicky about picking up objects from the ground.  
-- http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some other good tips. I personally use the Walking & Running, Tactical Pace, Sprinting / "Turbo" tips under Movement Speeds.  
+Quality-of-life tips:  
+- **Separate Zoom In and Hold Breath bindings.** By default, holding the right mouse button zooms in and holds your breath. You will use zooming often, and holding your breath unnecessarily will fatigue you and make your aim unsteady.  
+- **Separate Combat Pace and Deploy Weapon bindings.** They're unrelated toggles on one key.  
+- **Rebind Inventory to G.** If throw grenade is gone, use G for something else. It's much easier to reach than I when you need to act fast.
+- http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some interesting tips re: keybinds.  
 
 #WTF is... Arma 3?
-**Arma 3 mostly plays like any other FPS on the market.** If you have played any "realistic" shooter (e.g. Red Orchestra, Insurgency) then that's a good mindset to approach this game.  
+If you have played Red Orchestra, Insurgency, or Project Reality, that's a good mindset to start with. Arma is life-sized terrain and authentic ballistics, everything else follows.  
 
 ##Movement
-- **Crouch and prone is different!** There is no hold crouch / prone in this game! Think of crouch and prone as part of a **stance system**.  
--Crouch with X, and prone with Z.  
--You can adjust your stances to intermediate states between standing, crouched, and prone with Ctrl+W or Ctrl+S.  
--You can also adjust yourself left and right with Ctrl+A or Ctrl+D.  
--You can lean left and right on top of all this too with Q and E.  
-- **There's no jump, but you can vault over obstacles with V.** If there's something like a little fence or stone ridge in front of you, you can vault over it.  
-- **There is a fatigue system.** You get tired depending on how intense your movement is. Walking is light, while sprinting is quickly tiring. Stances also affect this. Moving while crouched makes you tired faster as opposed to while standing and sprinting while prone is very tiring. Resting while prone or crouched is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
-- **There is a combat pace mode.** By default the key to toggle this mode is C. Running around forces you to lower your gun, but walking around allows you to move around with your gun raised. Combat pace fills in the gap between running and walking. You can move faster than walking (but slower than running) while having your gun raised. You can switch into and out of combat pace.  
+- **Stances and stance adjustment.**  
+-X is crouch, Z is prone.  
+-You can adjust your stance to intermediate states, Ctrl+W adjusts up, Ctrl+S adjusts down.  
+-Adjust stance left and right wih Ctrl+A and Ctrl+D.  
+-Conventional upper body leaning is Q and E.  
+- **Vault over obstacles with V.** Vaulting with get you over waist high obstacles. Can't jump.  
+- **Stamina effects run speed and weapon stability.** Stamina is effected by movement and holding your breath. Walking while standing takes very little stamina, while crouched or prone sprinting is quickly tiring. Resting while prone or crouched is the quickest way to recover fatigue. A mod adds a fatigue meter to the lower-left corner of your screen that shows up when you're being fatigued.  
+- **Toggle Walk/Run with default W + S** 
+- **Tactical pace lets you jog / shuffle with your weapon raised.** Default is C to toggle. Tactical pace is faster than walking and slower than running. Your weapon will be unstable, but up ready to fire.  
 
 ##Interaction
-- **Instead of a use key, there is an addaction menu!** Use mouse scroll to access this menu. For example, if you want to open a door, then go up to it and open the addaction menu. Middle click to do the selected action.  
-- **There are also the AGM interaction menus.** Badgers use a mod called AGM to expand upon the basic Arma 3 gameplay. To use AGM interactions, press Right Windows or the Application Key. These buttons will open up the AGM interaction menus. Left-click what you want to do. Typical functions are:  
--Medical healing (explained in further detail later on)  
--Dragging or carrying unconscious units  
--Replacing car tires  
--Repacking magazines  
--Joining other groups  
--Setting unit color in group  
--Gestures
+- **Vanilla scroll menu, a.k.a. addactions.** Scrolling will display a list of available actions, such as Get in Vehicle or Close Door, middle click to select. Middle clicking alone can activate the highest priority action currently available.
+- **AGM/ACE interaction menus.** Press your Windows or Application Key for the interact or self-interact menu. Then Left-click the UI to navigate sub-menus. Functions include:  
+-Medical Treatment  
+-Drag, carry, load, or unload unconscious units  
+-Replace tires, repair tracks, refuel  
+-Ziptie, disarm, search, escort  
+-Join groups or color teams  
 
 ##Communication
-- **Select chat channels with , or . and chat with /**  
-- **You can place markers on the map.**  
--While in the map, double click to create a marker. Visibility of the marker is affected by which chat channel you are in.  
--You can also Shift+Left Click to place a marker that shows up in-game.  
-- **Use the Teamspeak Push-to-Talk key to talk locally.** With the power of ACRE, everyone in your immediate area can hear you, even enemy AI!  
-- **Hold Tab to open your speech volume setting.** Use mouse wheel to adjust it.  
-- **Talk into the radio with Caps Lock.** Added by ACRE mod.  
+- **Cycle chat channels with , or . and chat with /**  
+- **Double click the map to make a marker.**
+-Type to add text, arrow keys change icon, enter to finalize.  
+-Visibility of the marker is determined by current chat channel.  
+-Shift + Left Click to place a waypoint visible in-game.  
+- **Use the Teamspeak Push-to-Talk key to talk locally.** With ACRE, anyone close enough can hear you, friend or foe.  
+- **Hold Tab and scroll to adjust your voice volume.** This determines how far your voice carries in-game, from whisper to shout.  
+- **Transmit over radio with Caps Lock.** Added by ACRE mod.  
 -Configure your radio with Ctrl+Alt+Caps Lock.  
 -Switch current radio with Alt+Shift+Caps Lock.  
 -Talk into specific radios with Shift/Alt/Ctrl+Caps Lock.  
-Note that talking into your radio also makes you talk locally. You can adjust your speech volume to reduce how loud you are locally.
+Talking into your radio is also audible locally per your voice volume setting.
 
 ##Combat
-- **You can zoom in by holding right-click.** It gives you a chance at spotting pixel men.  
-- **Hold breath to reduce sway for a little while.** You can't do this forever! Remember to breathe! If you do it for too long then it can have the opposite effect!  
-- **Adjust your sights with Page Up/Down!** Bullets drop. There are ballistics in this game. Adjust your sights for the range you are trying to hit.  
-- **There is wall penetration.** You can shoot through walls. The stronger your ammo, the more it can punch through.  
-- **There is weapon resting.** If you have played Red Orchestra, then you are familiar with this. If you get close to something you can rest on, then you will automatically rest your gun and get less swaying/recoil. There is an indicator in the upper-right that this is active.  
-- **You can deploy your gun.** By default this is bound to C, but combat pace is also bound to that so I suggest separating the two binds. You can deploy your gun onto something whether you have a bipod or not. There isn't much of a benefit without a bipod as the only advantage is being able to shoot at weird angles. (Any benefits gained while deployed without bipod are from weapon resting, so generally just use that instead.) Deploying with a bipod DOES add benefits against swaying/recoil, so generally you should only deploy if you have a bipod.  
-- **Switch firing modes with F.** Depending on the gun, you can switch between single-shot, burst, and full-auto. If your gun has a grenade launcher, you can switch into that too. With grenade launchers, you can shoot grenades, smoke grenades, and flares.  
-- **Switch ammo type with addaction menu.** If you have multiple ammo types for your current weapon, then the other types will show up in the addaction menu.  
-- **You can throw grenades at any time.** You don't have to switch into a grenade "weapon" to use them. Just use the throw grenade button. You can also switch which grenade you want to use.  
-- **You can suppress enemy AI.** If you shoot close enough to enemy AI, then they will suffer reduced accuracy and whatnot. There is no "hard" suppression system for players like in Red Orchestra 2 or Battlefield 3/4. However, your view does twitch a bit when a bullet flies too close for comfort.  
+- **Hold right-click to zoom in.** It gives you a chance at spotting pixel men.  
+- **Hold breath to momentarily reduce weapon sway.** Holding too long can have the opposite effect!  
+- **Adjust zeroing with Page Up/Down.** Bullets have a parabolic trajectory. Adjust your sights for the range you are trying to hit.  
+- **Cover penetration.** You can shoot through objects and walls. The stronger your ammo, the more it can punch through while maintaining lethality.  
+- **Weapon Resting.** If you have played Red Orchestra, then you are familiar with this. Position your weapon close to something you could conceivably rest on and you will receive reduced sway and recoil. There is an indicator in the upper-right when this is active.  
+- **Weapon Deployment, default C.** You can deploy your gun whether you have a bipod or not. Deploying without a bipod does not reduce sway or recoil any more than resting, the only added function is being able to anchor to / pivot around an object.  Deploying with a bipod significantly reduces sway and recoil beyond resting.   
+- **Switch firing modes with F.** Depending on the gun, you can switch between single-shot, burst, and full-auto. An Underbarrel grenade launcher (UGL) counts as a firing mode.  
+- **Switch ammo type with scroll menu.** If you have multiple magazine types for your current weapon, other types will show up as load actions in the scroll menu. This is how you switch between grenades, smoke shells, and flares with a UGL.  
+- **You can throw grenades at any time.** Just press the Throw Grenade button. Cycle through grenade types with 6 cycling non-lethal, 7 cycling lethal.  
+- **Suppress enemy AI.** If you shoot close enough to AI, they will suffer reduced accuracy and other effects. There is no "hard" suppression system for players like in Red Orchestra 2 or Battlefield 3/4. Suppressing players works as it does in real life: make them believe moving or peeking is fatal, and they won't risk it.  
 
-##Medical System
-Added by AGM. Access this through the interaction menus. Typically, healing looks like the following. Follow the orders in step. The typical soldier starts with items for the first three steps while a medic has the items to perform all of them.  
-
-1. **Diagnosing.** You first need to figure out what's wrong.
-2. **Bandaging wounds.** If you are bleeding, then you may get strawberry jam on your screen. Light wounds only needs to be bandaged once. Heavy wounds twice. You need to bandage each body part separately.
-3. **Injecting morphine to relieve pain.** If you are in pain, then everything might look blurry. Light pain needs one shot. Heavy needs two.
-4. **Injecting epinephrine to wake up from unconsciousness.** This is something a medic can only do.
-5. **Injecting blood for blood loss.** If you lost too much blood, then everything will look greyed out. A medic starts out with a couple blood bags.
+##[[Medical System|medical-system]]
 
 ##Vehicle Basics
-- **Use the addaction menu to mount.** You can choose which slot (driver, gunner, commander, passenger depending on vehicle) to get into.  
-- **Press V to dismount.** You can double tap this to eject when the vehicle is moving, but this is generally a bad idea since bad Arma physics will usually kill you.  
-- **As a passenger, you might be able to fire from vehicle.** Some vehicles allow the passenger to FFV. Use the same controls as infantry to raise and lower your gun. (Double tap Ctrl)
-- **WSAD is used to steer, but there's also mouse turning.** If you don't like this then double tap Alt to enable freelook with mouse, or permanently enable vehicle freelook in options.  
-- **Go fast by holding Shift.** You can go 100+KM/h with this but be careful about going fast!  
-- **Break fast with handbrakes (X)!** Very helpful if you don't want to explode in a fiery mess!  
-- **You can deploy countermeasures with C.** Land vehicles may have smoke grenades to shoot out. Air vehicles have flares.
+- **Use the scroll menu to mount.** Select which slot (driver, gunner, commander, passenger depending on vehicle) to get into.  
+- **Press V to dismount.** You can double tap to eject while the vehicle is moving, but this is generally a bad idea.  
+- **Firing from vehicles.** Some vehicles allow the passenger to FFV, use the same controls as infantry to raise and lower your gun. (Double tap Ctrl)
+- **Steer with A and D.** If you don't like mouse turning, double tap Alt to enable freelook. Permanently enable vehicle freelook in options (recommended).  
+- **Press Q for low throttle, W normal, E high, go fast by holding Shift.** You can go quite fast with E/Shift, use caution. S is reverse.  
+- **Break fast with handbrakes (X).**   
+- **You can deploy countermeasures with C.** Land vehicles may launch a smoke screen, air vehicles have flares.
 
 ##Misc.
-- **You can look around by holding Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or are in a vehicle. Double tap Alt to toggle freelook.  
+- **Freelook with Alt.** You may think what's the point, but it's helpful when you're moving in a direction, have a weapon deployed, or are in a vehicle. Double tap Alt to toggle freelook.  
 - **You can raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered has no speed penalty and fatigues less. It's also a good thing to do before you Alt+Tab out of the game because clicking back in may cause negligent discharge. If you're lowered, you'll just raise your weapon instead of firing.  
 - **Switch guns by pressing number keys like your typical FPS.** You may think no shit, but in Arma, things are different. The number keys originally were for team management and commanding AI units. AGM changes the number keys to be something more conventional and it's cool as the mod also takes over the team management functions that we use and we usually don't play with commandable friendly AI units. You don't have to worry about what I just written here at all unless you're a leader in some mission that calls for Custom Radio or Support functions. In that case, you would have to disable AGM's disable command menu function and use some other bindings to switch weapons.  
 - **Holster guns by pressing 0** Also added by AGM. Makes you really fast and barely fatigue. The only problem is that taking out a gun takes a while and that's no good if you get jumped by the enemy.  
