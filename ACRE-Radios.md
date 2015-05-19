@@ -1,1 +1,3 @@
-Labelled screencaps of acre radios, radio specific functions like adjustibg 148 power
+Left or Right click to turn knobs.
+
+need clean screencaps of radio config ui
