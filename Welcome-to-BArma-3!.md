@@ -4,27 +4,27 @@ This guide will familiarize new players with Arma 3's controls and mechanics, as
 [[Movement|Welcome-to-BArma-3!#movement]]  
 [[Interaction|Welcome-to-BArma-3!#interaction]]  
 [[Communication|Welcome-to-BArma-3!#communication]]  
-[[Combat|Welcome-to-BArma-3!#combat]]  
-[[Medical System|Welcome-to-BArma-3!#medical-system]]  
-[[Vehicle Basics|Welcome-to-BArma-3!#vehicle-basics]]  
-[[Miscellany|Welcome-to-BArma-3!#misc]]  
 [[Inventory|Welcome-to-BArma-3!#inventory]]  
-[[Roles|Welcome-to-BArma-3!#roles]]  
-[[Vehicles|Welcome-to-BArma-3!#vehicle-types]]  
+[[Combat|Welcome-to-BArma-3!#combat]]  
+[[Vehicles|Welcome-to-BArma-3!#vehicles]]  
+[[Miscellany|Welcome-to-BArma-3!#misc]]  
+[[Medical System|Welcome-to-BArma-3!#medical-system]]  
+[[Death and Spectating|Welcome-to-BArma-3!#death-and-spectating]]  
+[[Roles|Welcome-to-BArma-3!#roles]]    
 [[Joining the Server|Welcome-to-BArma-3!#joining-the-server]]  
 [[Next|Welcome-to-BArma-3!#next]]  
 
 #The Essentials
 If you won't read the entire guide, at least do the following:  
 - **Rebind Throw Grenade from default G.** You will fatfinger this binding and instantly throw a grenade at your feet, wounding your entire team. Please rebind to something else, like Shift + G.  
-- **Familiarize yourself with AGM/ACE interaction keys.** Use these to access mod actions. Interact (with others / object) is _Right Windows_ and self-interact is _Application Key_ or _Left Windows_. If you have some weird keyboard then rebind them in the AGM menu. To access the AGM menu, press ESC while in-game and click the AGM settings button in the upper-left.  
+- **Familiarize yourself with AGM/ACE interaction keys.** Use these to access mod actions. Interact (with others / object) is _Right Windows_ and self-interact is _Application Key_ or _Left Windows_. If you have a weird keyboard, rebind them in the AGM menu: Press ESC while in-game and click the AGM settings button in the upper-left.  
 - **Pause before tabbing out.** If you Alt+Tab out of Arma and *click* back in, you'll fire. Using Alt+Tab to switch back in should be safe, but pausing first is a good idea in case you forget. Double tapping Ctrl to lower your weapon is also useful for safety.  
 
 Quality-of-life tips:  
 - **Separate Zoom In and Hold Breath bindings.** By default, holding the right mouse button zooms in and holds your breath. You will use zooming often, and holding your breath unnecessarily will fatigue you and make your aim unsteady.  
 - **Separate Combat Pace and Deploy Weapon bindings.** They're unrelated toggles on one key.  
 - **Rebind Inventory to G.** If throw grenade is gone, use G for something else. It's much easier to reach than I when you need to act fast.
-- http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some interesting tips re: keybinds.  
+- http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some interesting tips regarding keybinds.  
 
 #What is Arma 3?
 If you have played Red Orchestra, Insurgency, or Project Reality, that's a good mindset to start with. Arma is life-sized terrain and authentic ballistics, everything else follows.  
@@ -32,11 +32,11 @@ If you have played Red Orchestra, Insurgency, or Project Reality, that's a good 
 ##Movement
 - **Stances and stance adjustment.**  
 -X is crouch, Z is prone.  
--You can adjust your stance to intermediate states, Ctrl+W adjusts up, Ctrl+S adjusts down.  
+-Adjust your stance to intermediate states, Ctrl+W adjusts up, Ctrl+S adjusts down.  
 -Adjust stance left and right wih Ctrl+A and Ctrl+D.  
 -Conventional upper body leaning is Q and E.  
 - **Vault over obstacles with V.** Vaulting will traverse waist-high obstacles. Can't jump.  
-- **Stamina affects run speed and weapon stability.** Stamina is depleted by movement and holding your breath. Walking while standing takes very little stamina, while crouched or prone sprinting is quickly tiring. A fatigue bar will appear in the lower-left corner of your screen when you use stamina, resting while crouched or prone is the quickest way to recover.  
+- **Stamina affects run speed and weapon stability.** Stamina is depleted by movement and holding your breath. Walking while standing takes very little stamina, while crouched or prone sprinting is quickly tiring. Carrying a heavy load will also fatigue you quickly. A fatigue bar will appear in the lower-left corner of your screen when you use stamina, resting while crouched or prone is the quickest way to recover.  
 - **Toggle Walk/Run with default W + S** 
 - **Tactical pace lets you jog / shuffle with your weapon raised.** Default is C to toggle. Tactical pace is faster than walking and slower than running. Your weapon will be unstable, but up and ready to fire.  
 
@@ -51,10 +51,7 @@ If you have played Red Orchestra, Insurgency, or Project Reality, that's a good 
 
 ##Communication
 - **Cycle chat channels with , or . and chat with /**  
-- **Double click the map to make a marker.**  
--Type to add text, arrow keys change icon, enter to finalize.  
--Visibility of the marker is determined by current chat channel. Unless you have a specific reason, always place markers in Side chat.  
--Shift + Left Click to place a waypoint visible in-game.  
+- **Double click the map to make a marker.** Type to add text, arrow keys change icon, enter to finalize. Visibility of the marker is determined by current chat channel. Unless you have a specific reason, always place markers in Side chat.  
 - **Use the Teamspeak Push-to-Talk key to talk locally.** With ACRE, anyone close enough can hear you, friend or foe.  
 - **Hold Tab, then scroll to adjust your voice volume.** This determines how far your voice carries in-game, from whisper to shout.  
 - **Transmit over radio with Caps Lock.** Added by ACRE.  
@@ -62,36 +59,6 @@ If you have played Red Orchestra, Insurgency, or Project Reality, that's a good 
 -Cycle through radios with Alt+Shift+Caps Lock.  
 -Hotkeys for specific radios are Shift/Alt/Ctrl+Caps Lock.  
 Talking into your radio is also audible locally per your voice volume setting.
-
-##Combat
-- **Hold right-click to zoom in.**   
-- **Hold breath to momentarily reduce weapon sway.** Holding too long can have the opposite effect.  
-- **Adjust zeroing with Page Up/Down.** Bullets have a parabolic trajectory. Adjust your sights for the range you are trying to hit.  
-- **Cover penetration.** You can shoot through objects and walls. The stronger your ammo, the more it can punch through while maintaining lethality.  
-- **Weapon Resting.** If you have played Red Orchestra, then you are familiar with this. Position your weapon close to something you could conceivably rest on and you will receive reduced sway and recoil. There is an indicator in the upper-right when this is active.  
-- **Weapon Deployment, default C.** You can deploy your gun whether you have a bipod or not. Deploying without a bipod does not reduce sway or recoil any more than resting, the only added function is being able to anchor to / pivot around an object.  Deploying with a bipod significantly reduces sway and recoil beyond resting.   
-- **Switch firing modes with F.** Depending on the gun, you can switch between single-shot, burst, and full-auto. An Underbarrel grenade launcher (UGL) counts as a firing mode.  
-- **Switch ammo type with scroll menu.** If you have multiple magazine types for your current weapon, other types will show up as load actions in the scroll menu. This is how you switch between grenades, smoke shells, and flares with a UGL.  
-- **You can throw grenades at any time.** Just press the Throw Grenade button. Cycle through grenade types with 6 cycling non-lethal, 7 cycling lethal.  
-- **Suppress enemy AI.** If you shoot close enough to AI, they will suffer reduced accuracy and other effects. There is no "hard" suppression system for players like in Red Orchestra 2 or Battlefield 3/4. Suppressing players works as it does in real life: make them believe moving or peeking is fatal, and they won't risk it.  
-
-##[[Medical System|medical-system]]
-
-##Vehicle Basics
-- **Use the scroll menu to mount.** The action will indicate position, e.g. Get in [vehicle] as Driver.  
-- **Press V to dismount.** You can double tap to eject while the vehicle is moving, this is generally a bad idea.  
-- **Firing from vehicles.** Some vehicles allow passengers to FFV, double tap Ctrl to raise or lower your gun.  
-- **Steer with A and D.** If you don't like mouse turning, double tap Alt to enable freelook. Permanently enable vehicle freelook in options (recommended).  
-- **Q for low throttle, W normal, E full.** Full throttle isn't always a good idea. S is reverse.  
-- **Brake more quickly with handbrakes (X).**   
-- **Deploy countermeasures with C.** Land vehicles may launch a smoke screen, air vehicles have flares.
-
-##Misc.
-- **Freelook with Alt.** Useful when you're moving, have a weapon deployed, or are in a vehicle. Like many default keybinds, double tap to toggle.  
-- **Raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered has no speed penalty and fatigues less. Try to lower before you Alt+Tab out, clicking back in may cause negligent discharge. When lowered, trying to fire will raise your weapon.  
-- **Switch weapons with number keys.** You may think no shit, but in Arma the number keys were originally for team management and commanding. AGM/ACE replaces these bindings, as we rarely play with subordinate AI. 
-- **Holster guns with 0.** Makes you run faster and use less stamina. Beware, if you run into contacts it'll take time to switch to a weapon.  
-- **Salute with \ and sit with '**  
 
 ##Inventory
 - **Look at a container / pile and open your inventory to access it.** Rebinding this to G will make it easier to reach.  
@@ -110,7 +77,7 @@ Talking into your radio is also audible locally per your voice volume setting.
 - **Ammo type affects ballistics, damage, appearance, and sound.**   
 -Armor piercing rounds, FMJ, etc. effect terminal ballistics.  
 -Use tracers for feedback or to coordinate with your teammates.  
--Subsonic ammo doesn't produce a supersonic crack, but does less damage and is more dramatically effected by gravity.   
+-Subsonic ammo doesn't produce a supersonic crack, but does less damage and is more dramatically affected by gravity.   
 - **Weapon Attachments.** You can add or remove attachments in-game in the inventory window.  
 -Optics - Cycle through attached sights/optics with Ctrl+Right Click. Zoom with Numpad + and -.  
 -Lasers / Flashlights toggle with default L.  
@@ -145,6 +112,49 @@ Talking into your radio is also audible locally per your voice volume setting.
 -Epinephrine Autoinjector  
 -Blood bag  
 
+##Combat
+- **Hold right-click to zoom in.**   
+- **Hold breath to momentarily reduce weapon sway.** Holding too long can have the opposite effect.  
+- **Adjust zeroing with Page Up/Down.** Bullets have a parabolic trajectory. Adjust your sights for the range you are trying to hit. [[More info.|basic-rifle#bore-line-and-zeroing]]  
+- **Cover penetration.** You can shoot through objects and walls. The stronger your ammo, the more it can punch through while maintaining lethality.  
+- **Weapon Resting.** Position your weapon close to something you could conceivably rest on and you will receive reduced sway and recoil. There is an indicator in the upper-right when this is active.  
+- **Weapon Deployment, default C.** You can deploy your gun whether you have a bipod or not. Deploying without a bipod does not reduce sway or recoil any more than resting.  Deploying with a bipod significantly reduces sway and recoil beyond resting.   
+- **Switch firing modes with F.** Depending on the gun, you can switch between single-shot, burst, and full-auto. An underbarrel grenade launcher (UGL) counts as a firing mode.  
+- **Switch ammo type with scroll menu.** If you have multiple magazine types for your current weapon, other types will add load actions to the scroll menu. This is how you switch between grenades, smoke shells, and flares with a UGL.  
+- **The Throw Grenade button throws it instantly.** Cycle through grenade types with 6 cycling non-lethal, 7 cycling lethal.  
+- **Suppress enemy AI.** If you shoot close enough to AI, they will suffer reduced accuracy and other effects. Suppressing players works as it does in real life: make them believe moving or peeking is fatal, and they won't risk it.  
+
+##Vehicles
+###Types
+- **Car/Truck.** Unarmored transport. Passengers might be able to FFV.  
+- **Technical.** Truck with a heavy machinegun or anti-tank weapon mounted on it.  
+- **Armored Personnel Carrier.** Basic infantry transport and fire support.  
+- **Tank.** Kills other armor, needs infantry support to survive for long.  
+- **Helicopter.** Comes in transport or attack flavors. Can sling-load and transport other vehicles. Passengers might be able to FFV.  
+- **Fixed-wing.** Biplanes, airliners, jets.  
+- **Boat.** From inflatables to patrol boats with grenade launchers and machineguns.  
+- **Seal Delivery Vehicle.** Submarine that can carry up to 4 units.  
+- **Mech.** Yes, we have them. Unfortunately, they are buggy and unbalanced.
+
+###Basics
+- **Use the scroll menu to mount.** The action will indicate position, e.g. Get in [vehicle] as Driver.  
+- **Press V to dismount.** You can double tap to eject while the vehicle is moving, this is generally a bad idea.  
+- **Firing from vehicles.** Some vehicles allow passengers to FFV, double tap Ctrl to raise or lower your gun.  
+- **Steer with A and D.** If you don't like mouse turning, double tap Alt to enable freelook. Permanently enable vehicle freelook in options (recommended).  
+- **Q for low throttle, W normal, E full.** Full throttle isn't always a good idea. S is reverse.  
+- **Brake more quickly with handbrakes (X).**   
+- **Deploy countermeasures with C.** Land vehicles may launch a smoke screen, air vehicles have flares.
+
+
+##Misc.
+- **Freelook with Alt.** Useful when you're moving, have a weapon deployed, or are in a vehicle. Like many default keybinds, double tap to toggle.  
+- **Raise and lower your gun by double tapping Ctrl.** Moving around with your gun lowered has no speed penalty and fatigues less. Try to lower before you Alt+Tab out, clicking back in may cause negligent discharge. When lowered, trying to fire will raise your weapon.  
+- **Switch weapons with number keys.** You may think no shit, but in Arma the number keys were originally for team management and commanding. AGM/ACE replaces these bindings, as we rarely play with subordinate AI. 
+- **Holster guns with 0.** Makes you run faster and use less stamina. Beware, if you run into contacts it'll take time to switch to a weapon.  
+- **Salute with \ and sit with '**  
+
+##[[Medical System|medical-system]]
+
 ##Death and Spectating
 - **You Only Live Once.** We rarely play with respawns.  
 - **The Respawn button kills you.** If you are knocked unconscious and press Esc, the respawn option will be available. Please refrain unless it's utterly certain you will never be revived. Give your teammates a chance to save you, it's an important part of the experience.  
@@ -154,8 +164,8 @@ Talking into your radio is also audible locally per your voice volume setting.
 
 ##Roles
 What roles are available depends on the mission.
-- **Rifleman** The most basic role, a good slot for new players.  
-- **Medic** Carries medical equipment and performs all medical actions more quickly.  
+- **Rifleman.** The most basic role, a good slot for new players.  
+- **Medic.** Carries medical equipment and performs all medical actions more quickly.  
 
 ###Weapon Roles
 - **Machinegunners**  
@@ -185,16 +195,6 @@ What roles are available depends on the mission.
 - **Platoon Leader / Commander.** Directs the squad leaders and any other attachments with the 148. Ultimately responsible for overall mission success and fun-maximizing.    
 - **Platoon Sergeant.** Second-in-command of the platoon and advisor to the commander. They can manage the platoon if the platoon leader needs to plan briefly. Platoon Sergeant is often attached to important elements or specialized teams to guide them directly per the commander's intent. This role is currently retired due to low player count.  
 - **Forward Air Controller (FAC) / Joint Terminal Attack Controller (JTAC).** Coordinates close air support, maintaining direct radio contact with the aircrew. Rarely necessary at low player count. 
-
-##Vehicle Types
-- **Car/Truck** Unarmored transport. Passengers might be able to FFV.  
-- **Technical** Truck with a heavy machinegun or anti-tank weapon mounted on it.  
-- **Armored Personnel Carrier** Basic infantry transport and fire support.  
-- **Tank** Kills other armor, needs infantry support to survive for long.  
-- **Helicopter** Comes in transport or attack flavors. Can sling-load and transport other vehicles. Passengers might be able to FFV.  
-- **Boat** From inflatables to patrol boats with grenade launchers and machineguns.  
-- **Seal Delivery Vehicle** Submarine that can carry up to 4 units.  
-- **Mech** Yes, we have them. Unfortunately, they are buggy and unbalanced.  
 
 ##Joining the Server
 1. **When you join the server and no misson is loaded, you'll see the mission select screen.** Players can vote on which mission they want, just wait until an admin selects a mission. If you want to play a particular mission, suggest it in Teamspeak.
