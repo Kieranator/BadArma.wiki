@@ -43,7 +43,7 @@ If you get wounded, or an ally is, you can begin treatment by using the proper i
 
 ![interact3](http://i.imgur.com/I4l4jWzl.jpg)
 
-The medical process itself is very simple - hitting diagnose will take a couple seconds and then spit out some information about how badly wounded the person is, whether they are in pain, and whether they are unconscious. Simply apply bandages to the wounded spots until they are no longer bleeding, inject morphine if they are in pain, inject epinephrine if they are unconscious. This will use up medical resources you or your target is keeping in their gear.
+[[The medical process|medical-system]] itself is very simple - hitting diagnose will take a couple seconds and then spit out some information about how badly wounded the person is, whether they are in pain, and whether they are unconscious. Simply apply bandages to the wounded spots until they are no longer bleeding, inject morphine if they are in pain, inject epinephrine if they are unconscious. This will use up medical resources you or your target is keeping in their gear.
 
 ##Switching channels on a 343 radio
 One of the last bits of knowledge you will need as a newbie is how to switch channels on a 343 radio (the only radio you're likely to get your hands on in a non-leader role). Simply hit the "open radio" key/s and you will be visited by this friendly, interactive jpeg of a radio:
