@@ -121,7 +121,7 @@ Talking into your radio is also audible locally per your voice volume setting.
 - **Weapon Deployment, default C.** You can deploy your gun whether you have a bipod or not. Deploying without a bipod does not reduce sway or recoil any more than resting.  Deploying with a bipod significantly reduces sway and recoil beyond resting.   
 - **Switch firing modes with F.** Depending on the gun, you can switch between single-shot, burst, and full-auto. An underbarrel grenade launcher (UGL) counts as a firing mode.  
 - **Switch ammo type with scroll menu.** If you have multiple magazine types for your current weapon, other types will add load actions to the scroll menu. This is how you switch between grenades, smoke shells, and flares with a UGL.  
-- **The Throw Grenade button throws it instantly.** Cycle through grenade types with 6 cycling non-lethal, 7 cycling lethal.  
+- **The Throw Grenade button throws it instantly.** Cycle through grenade types with 6 cycling lethal, 7 cycling non-lethal.  
 - **Suppress enemy AI.** If you shoot close enough to AI, they will suffer reduced accuracy and other effects. Suppressing players works as it does in real life: make them believe moving or peeking is fatal, and they won't risk it.  
 
 ##Vehicles
