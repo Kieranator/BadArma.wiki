@@ -1,4 +1,4 @@
-This guide will familiarize new players with Arma 3 and the badgame modset's systems/controls.
+This guide will familiarize new players with Arma 3's controls and mechanics, as well as our modset's systems.
 
 [[Essentials|Welcome-to-BArma-3!#the-essentials]]  
 [[Movement|Welcome-to-BArma-3!#movement]]  
@@ -26,7 +26,7 @@ Quality-of-life tips:
 - **Rebind Inventory to G.** If throw grenade is gone, use G for something else. It's much easier to reach than I when you need to act fast.
 - http://dslyecxi.com/arma-3/arma3-alpha-controls/ has some interesting tips re: keybinds.  
 
-#WTF is... Arma 3?
+#What is Arma 3?
 If you have played Red Orchestra, Insurgency, or Project Reality, that's a good mindset to start with. Arma is life-sized terrain and authentic ballistics, everything else follows.  
 
 ##Movement
@@ -121,7 +121,7 @@ Talking into your radio is also audible locally per your voice volume setting.
 -Offensive grenades are lighter, thrown farther, and have a smaller AOE.  
 -Defensive grenades are heavier but have a larger AOE.  
 -Smoke grenades mask friendly movement or block enemy vision.  
--Stun grenades and flashbangs differ only slightly.
+-Stun grenades and flashbangs differ only slightly.  
 -Flares are short-lived, used for night illumination and signalling  
 -IR grenades/beacons emit light visible only through NVGs.  
 - **Vests may or may not be armored. Helmets are functional.** Vests have differing armor values and some vests have more inventory space than others. Don't expect significant, if any, protection from webgear or light/tac vests. You can expect some protection if wearing a "carrier rig" or something similar.   
@@ -146,7 +146,7 @@ Talking into your radio is also audible locally per your voice volume setting.
 -Blood bag  
 
 ##Death and Spectating
-- **You Only Live Once** We rarely play with respawns.  
+- **You Only Live Once.** We rarely play with respawns.  
 - **The Respawn button kills you.** If you are knocked unconscious and press Esc, the respawn option will be available. Please refrain unless it's utterly certain you will never be revived. Give your teammates a chance to save you, it's an important part of the experience.  
 - **After dying, you become a spectator.** You can select which unit to follow and change your camera mode. You can adjust vision modes with N.  
 - **If your spectator camera keeps following bullets, turn off Missile Camera in the upper-left menu.**  
@@ -166,25 +166,25 @@ What roles are available depends on the mission.
 -AT Rifleman is a Rifleman with a disposable launcher.  
 -Medium AT (MAT) carries a reusable launcher. May have guided munitions capability.  
 -Heavy AT (HAT) uses a crew-served weapon. Requires an assistant to carry the weapon's base / ammo.  
-- **Anti-air Specialist** Carries a missile launcher designed to disable / destroy aircraft.  
-- **Assistant** They accompany the above roles, carrying extra ammo and helping them adjust fire. Another good role for new players if the weapon system they're assisting is simple.  
-- **Mortar Crew** Mortars require a team to carry the weapon's base, tube, and ammo. They can fire HE, smoke shells, flares, and specialty modded rounds. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
+- **Anti-air Specialist** carries a missile launcher designed to disable / destroy aircraft.  
+- **Assistant** accompanies the above roles, carrying extra ammo and helping them adjust fire. Another good role for new players if the weapon system they're assisting is simple.  
+- **Mortars** require a team to carry the weapon's base, tube, and ammo. They can fire HE, smoke shells, flares, and specialty modded rounds. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
 - **Marksman/Sniper**  
 -Marksman operates at the squad level and sticks with the squad, engaging long-range or priority targets.  
 -Snipers are the glorified types that operate by themselves, usually with the help of a spotter. They wear camouflage ghillie suits. Snipers are lame and boring easymode even more than conventional rifles with optics, we don't normally use them.  
 
 ###Specialized Roles  
-- **Engineer** Can repair vehicles quickly and set / disarm explosives without a chance of critical failure, a.k.a. Repair and Explosive Specialists.  
-- **UAV Operator** Start with a small UAV quadcopter and UAV terminal. They can control other UAVs should the mission provide them.   
-- **Vehicle Crewman (Commander/Gunner/Driver)** The most experienced player goes into the commander role with the least experienced in the driver role. The commander role is often discarded with low player counts.  
+- **Engineer** can repair vehicles quickly and set / disarm explosives without a chance of critical failure, a.k.a. Repair and Explosive Specialist.  
+- **UAV Operator** starts with a small UAV quadcopter and UAV terminal. They can control other UAVs should the mission provide them.   
+- **Vehicle Crewman.** The commander is the most senior crewmember followed by the gunner, driver is the most subordinate. The commander role is often discarded with low player counts.  
 - **Pilot/Co-pilot/Crew Chief** We rarely have the numbers to justify more than just a pilot.  
 
 ###Leadership Roles
-- **Fireteam Leader** Lead 3-5 players, use a 343 radio to work with your fellow team leader under your squad leader's direction. The cutting edge in combat.  
-- **Squad Leader** Direct 2 team leaders over 343, or lead a fireteam and direct another. Use a 148 to work directly with other squad leaders under the direction of the platoon leader.  
-- **Platoon Leader / Commander** Direct the squad leaders and any other attachments with the 148. You are ultimately responsible for overall mission success and fun-maximizing. Don't let that intimidate you too much.  
-- **Platoon Sergeant** Second-in-command of the platoon and advisor to the commander. They can manage the platoon if the platoon leader needs to plan briefly. Platoon Sergeant is often attached to important elements or specialized teams to guide them directly per the commander's intent. This role is currently retired due to low player count.  
-- **Forward Air Controller/Joint Terminal Attack Controller** Coordinates close air support, maintaining direct radio contact with the aircrew. Rarely necessary at low player count. 
+- **Fireteam Leader.** Leads 3-5 players, using a 343 radio to work with their fellow team leader under the squad leader's direction. The cutting edge in combat.  
+- **Squad Leader.** Directs 2 team leaders over 343, or leads a fireteam and directs the other. Uses a 148 to work directly with other squad leaders under the direction of the platoon leader.  
+- **Platoon Leader / Commander.** Directs the squad leaders and any other attachments with the 148. Ultimately responsible for overall mission success and fun-maximizing.    
+- **Platoon Sergeant.** Second-in-command of the platoon and advisor to the commander. They can manage the platoon if the platoon leader needs to plan briefly. Platoon Sergeant is often attached to important elements or specialized teams to guide them directly per the commander's intent. This role is currently retired due to low player count.  
+- **Forward Air Controller (FAC) / Joint Terminal Attack Controller (JTAC).** Coordinates close air support, maintaining direct radio contact with the aircrew. Rarely necessary at low player count. 
 
 ##Vehicle Types
 - **Car/Truck** Unarmored transport. Passengers might be able to FFV.  
@@ -208,5 +208,5 @@ Get your feet wet:
 * **Virtual Arsenal** Try out any weapon, vehicle, item, etc. in the game.  
 * **Virtual Training** Various exercises in vanilla Arma mechanics. Play without mods.  
 * **Bootcamp** A short tutorial and introduction missions. Play without mods.  
-* **[Dslyecxi's Tactics, Techniques, and Procedures for Arma 3](http://ttp3.dslyecxi.com/)** for army man tactics. It's a good read if you want to be a good player.    
-It's also huge. We're condensing relevant info in the **[[Badger Handbook|badger-handbook]]**.
+* **[Dslyecxi's Tactics, Techniques, and Procedures for Arma 3](http://ttp3.dslyecxi.com/)** is a good read if you want to be a good player.    
+**It's also huge**. We're condensing relevant info in the **[[Badger Handbook|badger-handbook]]**.
