@@ -164,8 +164,8 @@ Talking into your radio is also audible locally per your voice volume setting.
 
 ##Roles
 What roles are available depends on the mission.
-- **Rifleman.** The most basic role, a good slot for new players.  
-- **Medic.** Carries medical equipment and performs all medical actions more quickly.  
+
+- **Rifleman.** The most fundamental role. A good slot for new players.  
 
 ###Weapon Roles
 - **Machinegunners**  
@@ -181,9 +181,10 @@ What roles are available depends on the mission.
 - **Mortars** require a team to carry the weapon's base, tube, and ammo. They can fire HE, smoke shells, flares, and specialty modded rounds. They can use an artillery computer to make their job as simple as it is in Battlefield 3/4.  
 - **Marksman/Sniper**  
 -Marksman operates at the squad level and sticks with the squad, engaging long-range or priority targets.  
--Snipers are the glorified types that operate by themselves, usually with the help of a spotter. They wear camouflage ghillie suits. Snipers are lame and boring easymode even more than conventional rifles with optics, we don't normally use them.  
+-Snipers are the glorified ghillie types that operate by themselves or with a spotter. They are lame and boring easymode even more than conventional rifles with optics.  
 
-###Specialized Roles  
+###Specialized Roles
+- **Medic** carries medical equipment and performs all medical actions more quickly.  
 - **Engineer** can repair vehicles quickly and set / disarm explosives without a chance of critical failure, a.k.a. Repair and Explosive Specialist.  
 - **UAV Operator** starts with a small UAV quadcopter and UAV terminal. They can control other UAVs should the mission provide them.   
 - **Vehicle Crewman.** The commander is the most senior crewmember followed by the gunner, driver is the most subordinate. The commander role is often discarded with low player counts.  
