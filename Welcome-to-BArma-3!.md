@@ -189,13 +189,13 @@ What roles are available depends on the mission.
 - **UAV Operator** starts with a small UAV quadcopter and UAV terminal. They can control other UAVs should the mission provide them.   
 - **Vehicle Crewman.** The commander is the most senior crewmember followed by the gunner, driver is the most subordinate. The commander role is often discarded with low player counts.  
 - **Pilot/Co-pilot/Crew Chief** We rarely have the numbers to justify more than just a pilot.  
+- **Forward Air Controller (FAC) / Joint Terminal Attack Controller (JTAC).** Coordinates close air support, maintaining direct radio contact with the aircrew. Rarely necessary at low player count. 
 
 ###Leadership Roles
 - **Fireteam Leader.** Leads 3-5 players, using a 343 radio to work with their fellow team leader under the squad leader's direction. The cutting edge in combat.  
 - **Squad Leader.** Directs 2 team leaders over 343, or leads a fireteam and directs the other. Uses a 148 to work directly with other squad leaders under the direction of the platoon leader.  
 - **Platoon Leader / Commander.** Directs the squad leaders and any other attachments with the 148. Ultimately responsible for overall mission success and fun-maximizing.    
 - **Platoon Sergeant.** Second-in-command of the platoon and advisor to the commander. They can manage the platoon if the platoon leader needs to plan briefly. Platoon Sergeant is often attached to important elements or specialized teams to guide them directly per the commander's intent. This role is currently retired due to low player count.  
-- **Forward Air Controller (FAC) / Joint Terminal Attack Controller (JTAC).** Coordinates close air support, maintaining direct radio contact with the aircrew. Rarely necessary at low player count. 
 
 ##Joining the Server
 1. **When you join the server and no misson is loaded, you'll see the mission select screen.** Players can vote on which mission they want, just wait until an admin selects a mission. If you want to play a particular mission, suggest it in Teamspeak.
