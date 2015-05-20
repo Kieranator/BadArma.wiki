@@ -2,12 +2,12 @@
 
 ![intredasting](http://iforce.co.nz/i/m22s0s3l.t2b.png)
 
-Although reading is for nerds, the nature of this MILSIM sadly requires you to have a small amount of foreknowledge to avoid getting frustrated or causing frustration for your leader. Since ARMA is at its heart a COOP/PVP FPS game the actual shooting mechanics are the most easily transferred skills, and hence need the least explanation to new players - just staying alive will leave you with opportunities to practice your marksmanship, which is why this short primer will contain a list of keybinds you should take the time to configure, basic features such as the medical system you want to be aware of, as well as a short explanation of how the badger squad operates.
+Although reading is for nerds, the nature of this MILSIM sadly requires you to have a small amount of foreknowledge to avoid getting frustrated or causing frustration for your leader. Since ARMA is at its heart a COOP/PVP FPS game the actual shooting mechanics are the most easily transferred skills, and hence need the least explanation to new players - just staying alive will leave you with opportunities to practice your marksmanship, which is why this short primer will contain a list of keybinds you should take the time to configure, basic features such as the [[medical system|medical-system]] you want to be aware of, as well as a short explanation of [[how the badger squad operates|the-fireteam]].
 
 Don't be put off by the seeming size of this post - it's actually just a very brief explanation of things with the bulk of this page being example pictures to help you orient yourself.
 
 ##Keybinds 
-The first thing you want to do is go to your settings and access your keybinds. You will see this screen (the basic controls are not going to be covered by this primer, although I highly recommend switching the grenade button away from "G" to avoid friendly fire incidents):
+The first thing you want to do is go to your settings and access your keybinds. You will see this screen (the [[basic controls|welcome-to-barma-3!]] are not going to be covered by this primer, although I highly recommend [[switching the grenade button away from "G"|Welcome-to-BArma-3!#the-essentials]] to avoid friendly fire incidents):
 ![controls](http://iforce.co.nz/i/k10s2gbq.op0.jpg)
 
 The 'Configure Addons' button will let you access the control schemes for the "TAO folding map" mod (which is basically a quality of life mod) and the "ACRE2" mod, which is perhaps the most important one in our entire modset.
@@ -16,7 +16,7 @@ The 'Configure Addons' button will let you access the control schemes for the "T
 Use the drop down box on the top of the screen, next to "ADDON:", to select ACRE2. 
 ![acre2](http://iforce.co.nz/i/1ts04fws.hro.jpg)
 
-This screen is daunting at first but you dont need every key listed here. The important ones are:
+This screen is daunting at first but you dont need every key listed here. [[The important ones|Welcome-to-BArma-3!#communication]] are:
 - Volume Control: Pressing this key will bring up a bar you can move with the mousewheel - this will adjust the volume of your voice ingame. Good for when you want to "Shout" at squadmates, or "Whisper" in a PVP scenario.
 - Default Radio Key: Pressing this key will turn your currently equipped radio on. You do not need to press your push to talk button while holding the radio button to talk. PLEASE keep proper radio etiquette in mind!
 - Cycle Radio: This will switch between all radios you keep on your person. Although you will mostly only have to worry about juggling 2 radios as a leader, its a good idea to have this button bound in advance.
@@ -53,10 +53,11 @@ One of the last bits of knowledge you will need as a newbie is how to switch cha
 Now all you have to do is [right or left] click the marked knob until the number in the foreground (or the dot, for channel 2, 4, 6 etc.) corresponds to the desired radio channel.
 
 ##Proper Gaming Etiquette
-The last subject to be aware of as a newbie is the gaming etiquette of the badger squad. Though such a thing may seem strange at first - our sessions are drawing 20-30 players every week, as such it is necessary that we enforce some standard of teamwork and effort. Having just one player be disruptive can add a lot of work to the already stressed fireteam and squadleaders, cause people to get wounded or killed and generally ruin the mood for everyone.
-Naturally we don't have strict rules or spergy military regulations like most ARMA groups, but we would like every player to give an effort to be cooperative - not only will it make the game less stressful for fireteam leaders, it will also let us get through missions more smoothly - which in turn will mean you are less likely to meet an unfortunate end midmission and end up staring at the spectator screen for half an hour. So it's in your best interest too!
+The last subject to be aware of as a newbie is the [[gaming etiquette of the badger squad|badger-handbook]]. Though such a thing may seem strange at first - our sessions are drawing 20-30 players every week, as such it is necessary that we enforce some standard of teamwork and effort. Having just one player be disruptive can add a lot of work to the already stressed fireteam and squadleaders, cause people to get wounded or killed and generally ruin the mood for everyone.
 
-All I will cover here falls under very basic stuff so I'll compile the list of deadly gamer sins under "Don't", all of which should be avoided like the plague from day one on, while I will point out good practice you should try to adopt as you get more experienced within the game under "Do". 
+Naturally we don't have strict rules or spergy military regulations like most ARMA groups, but we would like every player to [[give an effort to be cooperative|the-fireteam]] - not only will it make the game less stressful for fireteam leaders, it will also let us get through missions more smoothly - which in turn will mean you are less likely to meet an unfortunate end midmission and end up staring at the spectator screen for half an hour. So it's in your best interest too!
+
+[[All I will cover here|badger-handbook]] falls under very basic stuff so I'll compile the list of deadly gamer sins under "Don't", all of which should be avoided like the plague from day one on, while I will point out good practice you should try to adopt as you get more experienced within the game under "Do". 
 
 Don't:
 - Needlessly talk on the radio. Use your 343s only to communicate very urgent issues such as approaching enemies, casualties and so on. The way radios work makes every unnecessary information a risk, as you can drown out important info by other people. As an extension, do NOT interrupt people on the radio unless you have something magnitudes more important to say. Radios are NOT for socializing, use your normal ingame voice for that.
