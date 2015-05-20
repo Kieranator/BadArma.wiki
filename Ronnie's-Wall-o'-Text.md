@@ -66,20 +66,20 @@ Don't:
 
 - Pick up enemy weapons needlessly. Your issued weapon should suffice for the most part - should you run out of ammo, or have a good reason to pick up a dropped weapon beyond "AKs are just so cool!" feel free to do so, but communicate it - otherwise friendlies might recognize the sound of an AK firing and mistakenly ID you as an enemy.
 
-- Alt+Tab without lowering your weapon. You will probably shoot your weapon automatically alt+tabbing back in, likely at a friendly. Lowering your weapon first is one method to avoid this happening.
+- [[Alt+Tab without lowering your weapon.|welcom-to-barma-3!#the-essentials]] You will probably shoot your weapon automatically alt+tabbing back in, likely at a friendly. Lowering your weapon first is one method to avoid this happening.
 
 - Running off on your own. Good way to get yourself and friendlies killed. This game does not accomodate lonewolfes.
 
 - Refusing to accept any orders or being a disruptive shithead. It's ok to disagree with plans or to show some amount of initiative, just don't make a point of making other people's life hell. Not doing shit like TKing friendlies should not need mention.
 
-Do:
+[[Do:|the-fireteam]]
 - Keep track of where friendlies are. It's self explanatory good practice!
 
 - Scan for enemies. Situational awareness at all times is probably the best skill to have in ARMA.
 
 - Hold fire if you aren't sure whether youre aiming at friendlies. In case of unknown target ID its always better to hold off on firing and inform someone close to you.
 
-- Secure the area before moving in to help the wounded. You will only expose yourself to fire by rushing to the spot someone just got shot at.
+- [[Secure the area before moving in to help the wounded.|medical-system#casualties]] You will only expose yourself to fire by rushing to the spot someone just got shot at.
 
 If you've read all that, you should be well prepared to play with us - should you have any further questions, feel free to ask me on steam or in this thread. You will learn most things by simply playing and having the experienced players teach you things. Most important of all: Don't worry if all this seems complex - after one session you will see that ARMA is a much easier game to ease into than first impressions might tell you!
 
