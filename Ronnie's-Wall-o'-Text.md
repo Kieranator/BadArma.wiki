@@ -66,7 +66,7 @@ Don't:
 
 - Pick up enemy weapons needlessly. Your issued weapon should suffice for the most part - should you run out of ammo, or have a good reason to pick up a dropped weapon beyond "AKs are just so cool!" feel free to do so, but communicate it - otherwise friendlies might recognize the sound of an AK firing and mistakenly ID you as an enemy.
 
-- [[Alt+Tab without lowering your weapon.|welcom-to-barma-3!#the-essentials]] You will probably shoot your weapon automatically alt+tabbing back in, likely at a friendly. Lowering your weapon first is one method to avoid this happening.
+- [[Alt+Tab without lowering your weapon.|welcome-to-barma-3!#the-essentials]] You will probably shoot your weapon automatically alt+tabbing back in, likely at a friendly. Lowering your weapon first is one method to avoid this happening.
 
 - Running off on your own. Good way to get yourself and friendlies killed. This game does not accomodate lonewolfes.
 
