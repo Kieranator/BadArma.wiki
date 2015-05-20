@@ -1,5 +1,8 @@
 ##Basics
 Use interact or self interact and select "Treat" to open the medical menu.  
+
+![treatment](https://camo.githubusercontent.com/1fdd68ff372053388b26b5eefa1550fd79b3149f/687474703a2f2f692e696d6775722e636f6d2f49346c346a577a6c2e6a7067)
+
 Using the system, in short:  
 
 - **Diagnose.** Don't forget what's broke or you'll have to diagnose again.   
