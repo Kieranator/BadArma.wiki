@@ -10,4 +10,5 @@ High level plans for the various template missions, what they should include, go
 
 #Adversarial Template
 * A game on script that stops players from leaving the starting zone until leaders are ready
+* Group markers
 * Basic win and lose conditions -- OPfor killed, BLUfor killed, draw, etc.
