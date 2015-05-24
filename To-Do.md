@@ -7,6 +7,7 @@ A description of the high level administration that is planned for wiki pages.
 * Keybinds, menu notes, mod notes
 * Pictures and steps
 * Basic run down of how you can play the game, let new players join in knowing enough to not fuck up
+* **Integrates Badger Handbook**
 
 ##Badger Handbook
 * Larger scale but still brief
