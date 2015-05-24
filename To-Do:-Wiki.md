@@ -13,6 +13,7 @@ A description of the high level administration that is planned for wiki pages.
 * Larger scale but still brief
 * More in-depth guide on different systems
 * Links to specialized articles
+* **Integrates Ronnie's Wall-o-Text**
 * **Integrates Newbie's Guide**
 
 ##Editor Quick-Start
