@@ -1,4 +1,3 @@
-#Kieran's Grand To-Do
 A description of the high level administration that is planned for wiki pages.
 
 
