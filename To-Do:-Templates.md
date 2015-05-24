@@ -5,7 +5,7 @@ High level plans for the various template missions, what they should include, go
 * A simple framework that allows players to create retreat zones, so missions do not have to end in a fight to the death unless intended.
 * Scripts that govern the "must have" features, radios, group markers, etc.
 * Scripts that govern extra features, such as JIP support, preset radio configuration, debrief reports etc. These scripts will be iterated upon and cycled in and out as we find better solutions
-* _**Possibly**_ a framework, only if multiple mission editors can agree that it is a "must have" and will suit any mission, regardless of scope or scale.
+* _**Possibly**_ a scripting framework, only if multiple mission editors can agree that it is a "must have" and will suit any mission, regardless of scope or scale.
 * Basic win and lose conditions, such as all players dying.
 
 #Adversarial Template
