@@ -15,5 +15,5 @@ High level plans for the various template missions, what they should include, go
 
 ##JA2 Template
 * All characters pre-placed
-* All sound-clips included in the template (Maybe link to a subrepo?)
+* All sound-clips included in the template (Maybe tie to a subrepo?)
 * Has all the elements required for a JA2 mission to function, SQM file has a retreat zone, possibly a victory zone, preplaced.
