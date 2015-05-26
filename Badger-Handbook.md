@@ -1,6 +1,7 @@
 A quick reference of need-to-know information if you don't wanna be a fuckerlord.
 
 #How to Not be A Fuckerlord    
+* Listen to your leader.
 * Study the map and ask questions before we move out.   
 * Verify your chat channel before placing a marker.    
 * Stay with your team and don't leave anyone behind.   
