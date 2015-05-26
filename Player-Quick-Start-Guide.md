@@ -3,7 +3,7 @@
 1. Download and install [the newest teamspeak version](http://www.teamspeak.com/?page=downloads).
 2. Enable Push To Talk in Teamspeak and set a PTT button, do not use Caps Lock.
 3. Download and install http://play.withsix.com/ 
-4. After PWS is done installing, boot it up once, then close it.
+4. Boot up PWS, then close it.
 5. Put '**pws://sixupdater.stug.it.cx/arma3/DestroyAmerikkan.yml**' in your run command line, PWS will start downloading all needed mods. Wait for it to finish downloading, confirm the occassional popup box.
 6. Go to the ARMA 3 install directory, right click arma3.exe -> compability mode -> run as administrator. Do the same with teamspeak.
 
@@ -11,7 +11,7 @@ To update the modset, and play modded ARMA 3, click the big button in the lower 
 
 ![pw6join](http://iforce.co.nz/i/0afsoyjp.yzk.png)
 
-Make sure to install/update ARMA3 a few days before the session. We have over 10 gb of mods that add/restore islands, units, guns, and essential gameplay features, it's not needlessly bloated. Nonetheless, the size and unpredictable download servers can make the install/update process lengthy. Please put some time aside to configure keybinds and graphics settings before joining a session.
+Make sure to install/update ARMA3 + mods a few days before the session. We have over 10 gb of mods, the size and unpredictable download servers can make the install/update process lengthy. Please put some time aside to configure keybinds and graphics settings before joining a session.
 
 #menus and binds
 
@@ -38,7 +38,7 @@ Make sure to install/update ARMA3 a few days before the session. We have over 10
 - [[Look with your Eyes|situational-awareness]]  
 - [[Standing Around|formations]]  
 - [[Practical Rifle Stuff|basic rifle]]  
-- [[When You get Shot / When a Friend gets Shot|medical-system]]
+- [[When Someone gets Shot|medical-system]]
 
 ***
 
