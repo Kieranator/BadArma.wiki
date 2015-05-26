@@ -13,12 +13,6 @@ To update the modset, and play modded ARMA 3, click the big button in the lower 
 
 Make sure to install/update ARMA3 a few days before the session. We have over 10 gb of mods that add/restore islands, units, guns, and essential gameplay features, it's not needlessly bloated. Nonetheless, the size and unpredictable download servers can make the install/update process lengthy. Please put some time aside to configure keybinds and graphics settings before joining a session.
 
-Usual session time:
-- CEST (Central European) 5 am Saturdays  
-- CST (Central american) 10 pm Fridays  
-
-[Join this for automatic steam notifications shortly before the usual time.](http://steamcommunity.com/groups/badarma2)  
-
 #menus and binds
 
 #how play game
