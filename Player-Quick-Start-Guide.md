@@ -3,8 +3,8 @@
 1. Download and install [the newest teamspeak version](http://www.teamspeak.com/?page=downloads).
 2. Enable Push To Talk in Teamspeak and set a PTT button, do not use Caps Lock.
 3. Download and install http://play.withsix.com/ 
-4. After PWS is done installing, boot it up once.
-5. Close PWS and put '**pws://sixupdater.stug.it.cx/arma3/DestroyAmerikkan.yml**' in your run command line. PWS will start downloading all needed mods. Wait for it to finish downloading, confirm the occassional popup box.
+4. After PWS is done installing, boot it up once, then close it.
+5. Put '**pws://sixupdater.stug.it.cx/arma3/DestroyAmerikkan.yml**' in your run command line, PWS will start downloading all needed mods. Wait for it to finish downloading, confirm the occassional popup box.
 6. Go to the ARMA 3 install directory, right click arma3.exe -> compability mode -> run as administrator. Do the same with teamspeak.
 
 To update the modset, and play modded ARMA 3, click the big button in the lower left:
