@@ -7,11 +7,11 @@ Welcome 2 BadArma wiki! Come here to learn how to walk 4km and get blown up. Als
 
 Wiki pages with useful information for players and mission makers. Badger Need-to-know Manual, naming conventions, weapon class names, etc.
 
-###[Newbie's Guide to BArma 3](Welcome-to-BArma-3!)
-If you are a complete noob to Arma 3 and the Badger modset, then click here for an introduction.
+###[Player Quick-Start Guide](player-quick-start-guide)
+Installation instructions and the bare minimum info to get started.
 
 ###[Badger Handbook](Badger-Handbook)
-Need-to-know information for not being a fuckerlord. These are rules and suggestions that help you avoid making the gameplay experience shitty for yourself and others.
+Rules, suggestions, and knowledge that help you avoid making the gameplay experience shitty for yourself and others.
 
 ###[Editor Quick-Start Guide](Editor-Quick-Start)
 Go here if you're new to making Arma missions and want to get up and running as fast as possible.
