@@ -7,7 +7,7 @@
 5. Put '**pws://sixupdater.stug.it.cx/arma3/DestroyAmerikkan.yml**' in your run command line, PWS will start downloading all needed mods. Wait for it to finish downloading, confirm the occassional popup box.
 6. Go to the ARMA 3 install directory, right click arma3.exe -> compability mode -> run as administrator. Do the same with TS.
 
-To update the modset, and play modded ARMA 3, open PWS and click the big button in the lower left:
+To play modded ARMA 3, open PWS and click the big button in the lower left. If the modset needs to update, this same button will start the update.
 
 ![pw6join](http://iforce.co.nz/i/0afsoyjp.yzk.png)
 
