@@ -40,9 +40,9 @@ Positional voice chat and simulated radios.
 
 ###AGM/ACE
 Various gameplay features, knowing the interaction menus is vital.
-- **Self-Interaction menu**: Left Windows, left click to navigate.  
+- **Self-Interaction**: Left Windows, left click to navigate.  
 ![selfinteract](https://camo.githubusercontent.com/4ca85463591a2e8c0d49fdbfd07126d4505ce518/687474703a2f2f692e696d6775722e636f6d2f493651774a53706c2e6a7067)
-- **Interaction menu (with other / vehicle / object)**: Right Windows, left click to navigate.  
+- **Interaction (with other / vehicle / object)**: Right Windows.  
 ![interact](https://camo.githubusercontent.com/5b424db9957a4b9e62dc80370eaca90d3b292955/687474703a2f2f692e696d6775722e636f6d2f533472623061646c2e6a7067)
 
 #How to Not be A Fuckerlord    
