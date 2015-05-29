@@ -33,9 +33,9 @@ Mods may have additional settings elsewhere. Look in Configure Addons or the **i
 ###ACRE
 Positional voice chat and simulated radios.  
 - **Local voice chat**: Hold Teamspeak PTT key.  
-- **Local voice chat in-game volume**: Hold Delete and scroll mousewheel, range is whisper to shout.
+- **Adjust in-game voice volume**: Hold Delete and scroll mousewheel, whisper-shout.
 - **Transmit + Talk on radio**: Hold Caps Lock.  
-- **Configure Radio (change channel)**: Ctrl + Alt + Caps Lock. Left or right click to change.  
+- **Configure Radio (change channel)**: Ctrl+Alt+Caps Lock. Left/right click to change.  
 ![343channel](https://camo.githubusercontent.com/5404111294b33bc4aa83a4896b9762699c1b7f7d/687474703a2f2f692e696d6775722e636f6d2f3565683251784e2e706e67)
 
 ###AGM/ACE
@@ -60,7 +60,8 @@ Various gameplay features, knowing the interaction menus is vital.
 * Use comms appropriately. *Flagrant radio abuse is griefing.*   
 
 #Oh, word?
-**Dslyecxi's [TTP3](http://ttp3.dslyecxi.com/) is xbox huge.** We're condensing relevant info in the **[[Badger Handbook|badger-handbook]]**.
+**Dslyecxi's [TTP3](http://ttp3.dslyecxi.com/) is xbox huge.**
+We're condensing relevant info in the **[[Badger Handbook|badger-handbook]]**.
 
 **A good read for new players:**
 - [[How to Do Good as a Fireteam Member|the-fireteam]]  
