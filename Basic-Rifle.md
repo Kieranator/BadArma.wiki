@@ -39,7 +39,7 @@ What if you need to peek around the left side of cover? With your rifle on your 
 
 When you use ctrl-left leaning, you transition your weapon to your left shoulder. While moving you will stop leaning, but your weapon will stay left shouldered. Take advantage of this in urban environments with many corners to clear.
 
-###What A3's reactive crosshair actually means re: bore line
+###What A3's reactive crosshair actually means
 In many games, an expanded crosshair means you will hit randomly within the crosshair's area. Not in Arma 3. The crosshair will show you how far from the center your bore may point, *or is currently pointing*. 
 
 ![reactivecrosshair](http://i.imgur.com/4zmh6PN.jpg)
