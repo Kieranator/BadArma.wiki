@@ -1,5 +1,4 @@
-To avoid dying and do more damage, we structure ourselves into teams that work together.  
-There are 4-6 players in a fireteam, 2 fireteams in a squad, and 3 squads in a platoon.
+To avoid dying and do more damage, we structure ourselves into teams that work together. There are 4-6 players in a fireteam, 2 fireteams in a squad, and 3 squads in a platoon.
 
 As a fireteam member, please:
 * **Know your fireteam and squad.**    
