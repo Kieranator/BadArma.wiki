@@ -60,7 +60,7 @@ Various gameplay features, knowing the interaction menus is vital.
 * Use comms appropriately. *Flagrant radio abuse is griefing.*   
 
 #Oh, word?
-**Dslyecxi's [TTP3](http://ttp3.dslyecxi.com/) is xbox huge.**
+**Dslyecxi's [TTP3](http://ttp3.dslyecxi.com/) is xbox huge.**  
 We're condensing relevant info in the **[[Badger Handbook|badger-handbook]]**.
 
 **A good read for new players:**
