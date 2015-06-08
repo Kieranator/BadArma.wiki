@@ -19,6 +19,8 @@ When designing your mission and therefore writing your briefing you should make 
  1. That the command element is competent enough to have gathered intelligence and recon of the area/enemy prior to staging the mission
 
  2. That the command element is aware of nearby enemy positions, if you plan on having the enemy be reinforced from an area that is otherwise outside of the area of operations, do make a note of the enemy presence in that area lest its existence is ignored in the planning phase and suddenly players are getting gunned down from a position they didn't expect hostiles from.
+ Fog of war is the exception, not the rule.
+
 
 Do note that these assumptions do not mean that the briefing has to be 100% accurate about all positions, and all weapons available to the enemy but be a rough guide of what to expect and what to prepare for.
 A mission that involves a heavy enemy armour presence should mention this fact in the briefing, armour is noisy and obvious and any decent recon of the area prior to the assault would have noticed it.
