@@ -14,7 +14,7 @@ SMEAC is an extremely efficient way of conveying information and should be used 
 
 ## Critical Information
 
-When designing your mission and therefore writing your briefing you should make a couple assumptions on the behalf of the player.
+When designing your mission and therefore writing your briefing you should make a couple assumptions on the players behalf.
    
  1. That the command element is competent enough to have gathered intelligence and recon of the area/enemy prior to staging the mission
 
