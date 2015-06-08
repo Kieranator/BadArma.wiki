@@ -31,7 +31,7 @@ Some missions will call for an 'enemy unknown' kind of situation where you are f
 ## Explain friendly support assets
 
 When some sort of support asset is provided for the player it's a good rule of thumb to constantly mention the friendly assets in the briefing.
-In the past it has been common for the existence of such assets to be overlooked due to it either being mentioned off hand in a lengthy briefing or is a minor note in a usually ignored section.
+In the past it has been common for the existence of such assets to be overlooked due to it either being mentioned off hand in a lengthy briefing or as a minor note in a usually ignored section.
 
 It is a good idea to include the existence of such assets in the MISSION, Commander's Intent, Fire Support and Administration sections of the SMEAC. 
 
