@@ -39,6 +39,6 @@ Include both the expected friendly assets and how the player is supposed to call
 
 ## Conclusion
 
-This guide is not attempting to say that briefings should be a humourless void but that gigantic blocks of texts that contain a single line of important information should be avoided or not included in the real SMEAC briefing. Gimmick missions are an obvious exception as the mission should be designed to around the idea that it isn't to be taken seriously but if you are putting players in a serious, difficult mission, a proper briefing is not just encouraged but completely mandatory for the mission to succeed. 
+This guide is not attempting to say that briefings should be a humourless void but that gigantic blocks of texts that contain a single line of important information should be avoided or not included in the real SMEAC briefing. Gimmick missions are an obvious exception as the mission should be designed around the idea that it isn't to be taken seriously but if you are putting players in a serious, difficult mission, a proper briefing is not just encouraged but completely mandatory for the mission to succeed. 
 
 
