@@ -361,7 +361,7 @@ combinations of objectives and such.
             > blown tires etc
 
         -   Scripting to prevent immediate catastrophic kills from IEDs
-            > and other hits (zx/kevb0)
+            > and other hits 
 
 -   **Mechanized**
 
@@ -711,19 +711,3 @@ combinations of objectives and such.
         > allow supporting armor to assist, or AA assets to get air
         > support
 
-###Role of Respawn###
-
--   Represent a larger force through reinforcements
-
--   Allow for larger mission scopes and lengthier missions, while
-    > allowing everyone to play from start to finish
-
-    -   Assets can be brought to bear that are particularly dangerous,
-        > yet not overpowered, since respawn allows for a larger total
-        > force simulation. Assets such as:
-
-        -   Armor
-
-        -   Air
-
-        -   Artillery
