@@ -2,6 +2,9 @@
 
 Regardless of mission content a mission needs to be designed with the enjoyment of the players in mind. This guide intends to provide hints, pointers and a general mind set that can assist with creating fun and challenging missions.
 
+## Keep it simple, don't be overly ambitious
+--TODO--
+
 ## You are the enemy commander, you are the dungeon master, the curator.
 An extremely helpful technique for mission making is to put yourself in the shoes of the enemy commander. When making a mission you establish rules for the players to abide by in the form of limiting their equipment and at the same time you need to establish rules for the enemy.
 
@@ -45,6 +48,8 @@ A few examples of missions that would be thrown out and the officer responsible 
 
 1. Combined Arms in Ambush Alley where everyone has an RPG
 
+## Performance
+--TODO--
 
 ## Expect Competency, don't expect miracles
 --TODO--
