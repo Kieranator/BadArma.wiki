@@ -60,88 +60,12 @@ A few examples of missions that would be thrown out and the officer responsible 
 ## Gimmick Missions Vs. 'Real' missions
 --TODO--
 
-***Mission varieties***
-
--   **Standalone Mission**
-
-    -   Standard
-
-        -   30-90 mins
-
-        -   Typically no or limited respawn
-
-        -   Easiest mission type for a new designer to work on
-
-        -   Easiest mission type to create when pressed for time
-
-        -   Simple variations in terrain, positioning, etc, can make a
-            > big difference and put a new spin on things
-
-        -   Near-unlimited potential for crafting unique scenarios
-
-        -   Can span the range from simple to incredibly complex
-
-    -   Battle
-
-        -   90+ mins, upper range of max endurance is probably around 4
-            > hours
-
-        -   Respawn aspects generally required due to duration and scope
-
-        -   Due to respawn nature, unlimited potential for crafting
-            > unique scenarios that include aspects that would be less
-            > feasible in a standard standalone mission.
-
-        -   Typically have more objectives, more freedom to choose how
-            > to act, etc
-
-        -   More demanding from a design standpoint (scripting, usage of
-            > things like DAC, etc)
-
--   **Predefined Campaign**
-
-    -   Typically consist of "Standard Missions"
-
-    -   Course of campaign narrative is told through a progression
-        > of missions. Players do not influence how the overall
-        > campaign progresses.
-
--   **Progressive Campaign**
-
-    -   Typically consist of "Standard Missions"
-
-    -   Campaign course is influenced by performance of missions. New
-        > ones are developed based on the outcome of the prior one.
-
-    -   Requires dedication on mission maker's part to carry it through
-        > to the end
-
--   **ARG Campaign**
-
-    -   Typically consist of "Standard Missions"
-
-    -   High level of player direction in how the campaign plays out.
-        > Players can choose:
-
-        -   Objectives
-
-        -   Loadouts
-
-        -   Overall strategic plan
-
-        -   etc
-
-    -   Generally under 2 weeks in duration
-
-    -   Require particularly dedicated people running them for them to
-        > be successful
-
-***Example basic mission types***
+###Example basic mission types###
 
 Note that various elements can be combined together to get unique
 combinations of objectives and such.
 
--   **Patrol**
+-   ##Patrol##
 
     -   Maintain security, protect against infiltrators. Infiltrators
         > could be:
@@ -158,25 +82,25 @@ combinations of objectives and such.
         > between squads, IOT cover more ground in a presumed
         > lower-threat (ie, insurgent) theater
 
--   **Movement to contact**
+-   ##Movement to contact##
 
     -   Enemy is known to be in a given area, plan is simply to move
         > into that area until their location can be determined. At that
         > point, typical course of action is to fight.
 
--   **Recon patrol**
+-   ##Recon patrol##
 
     -   Scout out enemy assets without making contact. Generally an ARG
         > concept for lower playercounts.
 
--   **Recon in force**
+-   ##Recon in force##
 
     -   Same as recon, except with much larger units, intent is to
         > acquire intel and do general recon tasks, with the bonus that
         > direct action can be taken if the situation permits. If a
         > weakness is found, it can be immediately exploited.
 
--   **Attack fortified position**
+-   ##Attack fortified position##
 
     -   Deliberate attack against a known and guarded enemy location.
 
@@ -188,7 +112,7 @@ combinations of objectives and such.
     -   Friendlies also have demolitions to breach walls and demolish
         > structures
 
--   **Ambush**
+-   ##Ambush##
 
     -   Destroy enemy personnel, vehicles, equipment, etc
 
@@ -201,7 +125,7 @@ combinations of objectives and such.
     -   Can use a recon team to draw enemies away from their position
         > and into a prepared killzone consisting of the platoon
 
--   **Defending**
+-   ##Defending##
 
     -   Defend own unit
 
@@ -215,7 +139,7 @@ combinations of objectives and such.
 
         -   Deployable mines, flares, motion sensors, etc
 
--   **Blocking/Delaying**
+-   ##Blocking/Delaying##
 
     -   Prevent enemy from passing through friendly position and onto a
         > specific area.
@@ -237,7 +161,7 @@ combinations of objectives and such.
 
         -   Deployable mines, flares, motion sensors, etc
 
--   **Raid**
+-   ##Raid##
 
     -   Destroy or capture enemy personnel, equipment, installations,
         > etc
@@ -246,7 +170,7 @@ combinations of objectives and such.
 
     -   Concluded by disengagement and withdrawal
 
--   **Demolition/sabotage**
+-   ##Demolition/sabotage##
 
     -   Destroy or sabotage key enemy facility/asset.
 
@@ -316,7 +240,7 @@ combinations of objectives and such.
 
         -   Lowering radar performance
 
--   **Tactical recovery of aircraft & personnel (TRAP)**.
+-   ##Tactical recovery of aircraft & personnel (TRAP)##.
 
     -   Basically, USMC Combat Search & Rescue. Happens whenever an
         > aircraft goes down.
@@ -345,7 +269,7 @@ combinations of objectives and such.
 
     -   CH-53 would be great for this
 
--   **Time-sensitive capture**
+-   ##Time-sensitive capture##
 
     -   Secure an objective within a certain amount of time, else
         > enemies will destroy objective to prevent capture
@@ -373,7 +297,7 @@ combinations of objectives and such.
 
         -   Nuclear, biological, or chemical weapons
 
--   **Withdrawal**
+-   ##Withdrawal##
 
     -   Movement to the rear while bringing all supplies, vehicles,
         > personnel, casualties, etc with
@@ -386,13 +310,13 @@ combinations of objectives and such.
         > as civilians or an encircled unit. May need to improvise
         > transport of such civilians, ie with local vehicles. 
 
--   **Breakout**
+-   ##Breakout##
 
     -   Surrounded unit must pick a direction to breakout, attack that
         > direction, and fight free of their encirclement, bringing
         > along as many supplies, casualties, etc as possible.
 
--   **Escort**
+-   ##Escort##
 
     -   Protect specific units, vehicles, etc, while they move somewhere
 
@@ -405,9 +329,9 @@ combinations of objectives and such.
         -   VIP (tribal leader, religious leader, key military
             > figure, etc)
 
-***Getting there***
+###Getting there###
 
--   **Footmobile**
+-   ##Footmobile##
 
     -   Boots & utes
 
@@ -417,7 +341,7 @@ combinations of objectives and such.
 
     -   Resupply of ammunition and medical gear becomes a factor
 
--   **Motorized**
+-   ##Motorized##
 
     -   Vehicles include:
 
@@ -440,7 +364,7 @@ combinations of objectives and such.
         -   Scripting to prevent immediate catastrophic kills from IEDs
             > and other hits (zx/kevb0)
 
--   **Mechanized**
+-   ##Mechanized##
 
     -   Vehicles include:
 
@@ -472,7 +396,7 @@ combinations of objectives and such.
         -   Scripting to prevent immediate catastrophic kills from IEDs
             > and other hits (zx/kevb0)
 
--   **Seaborne**
+-   ##Seaborne##
 
     -   Boats include:
 
@@ -501,7 +425,7 @@ combinations of objectives and such.
         > landing point. With multiple coastal objectives, scope can
         > become larger. Same if AAVs are used.
 
--   **Heliborne**
+-   ##Heliborne##
 
     -   Broadest possible scope, can take place all over a
         > large terrain.
@@ -521,7 +445,7 @@ combinations of objectives and such.
 
         -   CSAR aspect if a helo goes down
 
--   **Airborne**
+-   ##Airborne##
 
     -   Parachute, HALO or standard, into enemy territory IOT conduct
         > a mission. Similar mission scope to footmobile, with the
@@ -552,9 +476,9 @@ combinations of objectives and such.
 
         -   Sow confusion
 
-***Overarching story***
+###Overarching story###
 
--   **Counter-insurgency operations**
+-   ##Counter-insurgency operations##
 
     -   Gathering intel on insurgent activities, locations, future
         > plans, etc
@@ -579,7 +503,7 @@ combinations of objectives and such.
 
         -   Collateral damage a big concern
 
--   **Full-scale war**
+-   ##Full-scale war##
 
     -   Aaaanything
 
@@ -605,7 +529,7 @@ combinations of objectives and such.
 
             -   Different platoon structures
 
--   **Insurgency operations**
+-   ##Insurgency operations##
 
     -   SF-type stuff, but without the training, budget, or support
 
@@ -619,7 +543,7 @@ combinations of objectives and such.
 
     -   Ambushes
 
-***Spice objectives***
+###Spice objectives###
 
 -   Find intel
 
@@ -689,7 +613,7 @@ combinations of objectives and such.
 
     -   Supplies
 
-***Surprises/Complications***
+###Surprises/Complications###
 
 -   Bad intel resulting in:
 
@@ -788,7 +712,7 @@ combinations of objectives and such.
         > allow supporting armor to assist, or AA assets to get air
         > support
 
-***Role of Respawn***
+###Role of Respawn###
 
 -   Represent a larger force through reinforcements
 
@@ -809,7 +733,7 @@ combinations of objectives and such.
 
 Tactical Tasks:
 
-**Enemy**
+##Enemy##
 
 -   Assault
 
@@ -847,7 +771,7 @@ Tactical Tasks:
 
 -   Fix
 
-**Terrain:**
+##Terrain:##
 
 -   Clear
 
@@ -869,7 +793,7 @@ Tactical Tasks:
 
 -   Support by fire
 
-**Friendly:**
+##Friendly:##
 
 -   Follow and support
 
@@ -881,7 +805,7 @@ Tactical Tasks:
 
 -   Infiltrate
 
-**Types of Operations**
+##Types of Operations##
 
 -   Attack
 
