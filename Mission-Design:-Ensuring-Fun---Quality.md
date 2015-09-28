@@ -240,7 +240,7 @@ combinations of objectives and such.
 
         -   Lowering radar performance
 
--   **Tactical recovery of aircraft & personnel (TRAP)##.
+-   **Tactical recovery of aircraft & personnel (TRAP)**
 
     -   Basically, USMC Combat Search & Rescue. Happens whenever an
         > aircraft goes down.
