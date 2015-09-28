@@ -17,6 +17,8 @@
 	* [Overarching story](#overarching-story)
 	* [Spice objectives](#spice-objectives)
 	* [Surprises/Complications](#surprisescomplications)
+
+
 #Mission Design: Ensuring Fun and Quality#
 
 Regardless of mission content a mission needs to be designed with the enjoyment of the players in mind. This guide intends to provide hints, pointers and a general mind set that can assist with creating fun and challenging missions.
