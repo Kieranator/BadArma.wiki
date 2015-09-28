@@ -1,6 +1,6 @@
 #Table of contents#
 
-* [Mission Design: Ensuring Fun + Quality](#mission-design-ensuring-fun--quality)
+* [Mission Design: Ensuring Fun and Quality](#mission-design-ensuring-fun-and-quality)
 	* [Keep it simple, don't be overly ambitious](#keep-it-simple-dont-be-overly-ambitious)
 	* [You are the enemy commander, you are the dungeon master, the curator.](#you-are-the-enemy-commander-you-are-the-dungeon-master-the-curator)
 	* [Static Emplacements, Enemy Vehicles, Special Assets](#static-emplacements-enemy-vehicles-special-assets)
@@ -19,6 +19,8 @@
 	* [Surprises/Complications](#surprisescomplications)
 
 
+
+
 #Mission Design: Ensuring Fun and Quality#
 
 Regardless of mission content a mission needs to be designed with the enjoyment of the players in mind. This guide intends to provide hints, pointers and a general mind set that can assist with creating fun and challenging missions.
@@ -32,7 +34,6 @@ An extremely helpful technique for mission making is to put yourself in the shoe
 Decide on the enemies equipment, numbers and experience early and put yourself in the shoes of the commander. What is the enemies objective? Are they defending a position? How can they use the terrain to their advantage? Are they aware that the players are attacking? What equipment, support or reinforcements are nearby?
 
 A common mistake in mission making is something that can be attributed to (but not necessarily) laziness where the enemy is haphazardly scattered around the AO with absolutely no regard for what they're actually supposed to be doing there. A mission where the enemy is formless, random and nonsensical is a bad mission as all it does is discourage those commanding the mission as they cannot plan for enemy movements. Similarly spawning enemies inside the AO (especially in places where the players have already moved through and cleared) is possibly the worst idea in existence.
-# Mission Design: Ensuring Fun + Quality
 
 Good missions require you to hand place and hand design many elements of it. Do not rely purely on scripted AI solutions. In a 'patrol/clear' a town mission, teleporting yourself to the town itself and running through it looking for places where you would set up a machine gun or set up an over watch position is a very simple way of improving a mission. Similar to regular AI placement, placing such assets in pointless or random spots will either defeat the purpose of the assets deployment.
 
