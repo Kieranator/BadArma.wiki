@@ -1,5 +1,26 @@
 # Mission Design: Ensuring Fun + Quality
 
+** Table of contents **
+
+* [Mission Design: Ensuring Fun + Quality](#mission-design-ensuring-fun--quality)
+	* [Keep it simple, don't be overly ambitious](#keep-it-simple-dont-be-overly-ambitious)
+	* [You are the enemy commander, you are the dungeon master, the curator.](#you-are-the-enemy-commander-you-are-the-dungeon-master-the-curator)
+	* [Static Emplacements, Enemy Vehicles, Special Assets](#static-emplacements-enemy-vehicles-special-assets)
+		* [Static Emplacements](#static-emplacements)
+		* [Enemy Vehicles](#enemy-vehicles)
+		* [Special Assets](#special-assets)
+	* [Scope of the AO, the mission, the enemy and if the mission is realistically achievable](#scope-of-the-ao-the-mission-the-enemy-and-if-the-mission-is-realistically-achievable)
+	* [Performance](#performance)
+	* [Expect Competency, don't expect miracles](#expect-competency-dont-expect-miracles)
+	* [Never rush a mission, check, check and check again](#never-rush-a-mission-check-check-and-check-again)
+	* [Gimmick Missions Vs. 'Real' missions](#gimmick-missions-vs-real-missions)
+	* [Example basic mission types](#example-basic-mission-types)
+	* [Getting there](#getting-there)
+	* [Overarching story](#overarching-story)
+	* [Spice objectives](#spice-objectives)
+	* [Surprises/Complications](#surprisescomplications)
+
+
 Regardless of mission content a mission needs to be designed with the enjoyment of the players in mind. This guide intends to provide hints, pointers and a general mind set that can assist with creating fun and challenging missions.
 
 ## Keep it simple, don't be overly ambitious
