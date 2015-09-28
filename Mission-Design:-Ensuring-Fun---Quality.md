@@ -59,7 +59,8 @@ A few examples of missions that would be thrown out and the officer responsible 
 
 ## Gimmick Missions Vs. 'Real' missions
 --TODO--
-###Example basic mission types###
+
+##Example basic mission types##
 
 Note that various elements can be combined together to get unique
 combinations of objectives and such.
@@ -328,7 +329,7 @@ combinations of objectives and such.
         -   VIP (tribal leader, religious leader, key military
             > figure, etc)
 
-###Getting there###
+##Getting there##
 
 -   **Footmobile**
 
@@ -475,7 +476,7 @@ combinations of objectives and such.
 
         -   Sow confusion
 
-###Overarching story###
+##Overarching story##
 
 -   **Counter-insurgency operations**
 
@@ -542,7 +543,7 @@ combinations of objectives and such.
 
     -   Ambushes
 
-###Spice objectives###
+##Spice objectives##
 
 -   Find intel
 
@@ -612,7 +613,7 @@ combinations of objectives and such.
 
     -   Supplies
 
-###Surprises/Complications###
+##Surprises/Complications##
 
 -   Bad intel resulting in:
 
