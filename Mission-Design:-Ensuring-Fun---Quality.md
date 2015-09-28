@@ -37,9 +37,13 @@ A mission can be designed as a 'last act of desperation' in mind but the mission
 
 A few examples of missions that would be thrown out and the officer responsible fragged are:
 1. Infantry Platoon Vs. Tank Battalion in an open field, in Germany.
+
 2. Dirt Farmers Vs. 500 people in a single building
+
 3. The Little Hind That Could Vs. A Thousand Shilkas
+
 4. Combined Arms in Ambush Alley where there's an rpg for 1/4 people
+
 
 ## Expect Competency, don't expect miracles
 --TODO--
