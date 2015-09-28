@@ -36,6 +36,7 @@ Similar to previous sections, ensure that the player and enemy are using equipme
 A mission can be designed as a 'last act of desperation' in mind but the mission needs to _feel_ that way for the players. They need to feel that they almost had the enemy, they were just barely out of reach of achieving their goal. They never should feel that they've been 'cheated' or 'stomped into a pulp'. A mission should be created with achievable goals, if your mission concept is so ridiculous that any sane person would immediately desert instead of taking part in it, you need to rethink the concept.
 
 A few examples of missions that would be thrown out and the officer responsible fragged are:
+
 1. Infantry Platoon Vs. Tank Battalion in an open field, in Germany.
 
 1. Dirt Farmers Vs. 500 people in a single building
