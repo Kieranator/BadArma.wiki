@@ -12,7 +12,7 @@
 	* [Expect Competency, don't expect miracles](#expect-competency-dont-expect-miracles)
 	* [Never rush a mission, check, check and check again](#never-rush-a-mission-check-check-and-check-again)
 	* [Gimmick Missions Vs. 'Real' missions](#gimmick-missions-vs-real-missions)
-	* [Example basic mission types](#example-basic-mission-types)
+* [Example basic mission types](#example-basic-mission-types)
 	* [Getting there](#getting-there)
 	* [Overarching story](#overarching-story)
 	* [Spice objectives](#spice-objectives)
@@ -110,7 +110,7 @@ Gimmick missions are not supposed to be taken too seriously, so when a mission m
 
 Expect the players to be less organized so the difficulty should be adjusted accordingly.
 
-##Example basic mission types##
+#Example basic mission types#
 
 Note that various elements can be combined together to get unique
 combinations of objectives and such.
