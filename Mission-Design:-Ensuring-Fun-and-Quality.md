@@ -26,7 +26,15 @@
 Regardless of mission content a mission needs to be designed with the enjoyment of the players in mind. This guide intends to provide hints, pointers and a general mind set that can assist with creating fun and challenging missions.
 
 ## Keep it simple, don't be overly ambitious
---TODO--
+A common mistake by especially new mission makers is a tendency to create overly complex missions that either surpass their own skill levels or simply do not play aswell in practice as they do on paper. Overly complicated missions can lead to multiple problems, a few examples of which would be:
+
+1. Severe performance loss - This can be caused by unoptimized scripting or simply too much scripting or enemies
+
+2. Misinformation, general confusion amongst players on how things should work
+
+3. Mission going on far too long and due to above problems, unenjoyable for everyone involved.
+
+Keep focused, keep it simple. Boil your mission idea into a handful of concepts instead of a pile of them and instead spread the ideas across multiple mission types so you can get a feel for what works and what doesn't. If you're just starting as a mission maker keep your idea as simple as possible, it's hard to do this as everyone wants to make their magnum opus but starting with an overly complex mission will only lead to anguish, burn out and probably a broken mission.
 
 ## You are the enemy commander, you are the dungeon master, the curator.
 An extremely helpful technique for mission making is to put yourself in the shoes of the enemy commander. When making a mission you establish rules for the players to abide by in the form of limiting their equipment and at the same time you need to establish rules for the enemy.
@@ -48,6 +56,8 @@ Enemy vehicles are hard to balance, a singular vehicle could lead to an entire m
 When considering the inclusion of an enemy vehicle you must have an understanding of the vehicles strengths and weaknesses. If you decide on the vehicles inclusion by saying 'wouldn't it be cool if...' then you are adding it for the wrong reasons. Adding in a roaming patrol of Apache Gunships when the players are dirt farmers driving a pick up truck with bald tires is not a situation anyone can hope to succeed in except by sheer luck and/or stupidity on the AIs part. Do not at any point think because a vehicle is 'old' that it cannot absolutely wreck shit. A T-34 is just as fearsome against infantry as an T-72 would be.
 
 Players need multiple ways of dealing with enemy vehicles just as they have multiple ways of dealing with enemy infantry. Relying purely on say a player vehicle (IE a tank or IFV) to deal with enemy vehicles is a big mistake. Because once that vehicle dies suddenly the players have no means of defeating the enemy and having a mission hinge purely on a single asset is bad design. If you absolutely need to have your mission work this way, just force the players to retreat at this point instead of having an unwinnable situation drag out.
+
+Approach these kind of design decisions as a (good) RTS would where units 'hard' counters and 'soft' counters. An example would be an enemy helicopter gunship, a hard counter of which would be a Jet as it's extremely unlikely for a helicopter to survive being strafed by a jet and even more unlikely that the helicopter could shoot it down (unless it's flown by Liquid Snake). MANPADs or dedicated anti-air equipment is also another hard counter but can be easily dispatched by a helicopter. Soft counters would be static HMGs and failing that, small arms possessed by infantry (AR, Rifles, clutch RPG-7 shots etc). If your mission is relying purely on soft counters make sure you realize the difficulty involved and adjust the mission accordingly.
 
 ### Special Assets
 Special Assets include assets that don't necessarily fall under the previous two categories. For example, a jet or mortar would be considered a special asset as typically the player has no way of directly dealing with them (except for killing the mortar crew). Special assets need to be strictly limited, while a mission maker might be tempted to create a brilliant Michael Bay-esque light show of explosions and gore it can get old very fast and drag a mission out as people are continually wounded. Employ such assets sparingly 
@@ -72,16 +82,33 @@ A few examples of missions that would be thrown out and the officer responsible 
 1. Combined Arms in Ambush Alley where everyone has an RPG
 
 ## Performance
---TODO--
+Let's make one thing clear, ARMA runs like a dog. The game has a lot of crap going on in the background that causes a lot of CPU overhead but performance in ARMA is a tricky beast and a lot of performance problems are caused by poorly optimized missions. It's extremely common in the ARMA community to blame the engine for multiple mission design problems. 
+
+A very common problem is too many enemies in a small area - You can have 600 enemies on the map moving around and the game will run perfectly fine, but if you jam 300 of them into a 1km squared urban area shit is gonna run REAL bad. This is due to the CPU intensive nature of AI in combat and while Bohemia have made a lot of improvements in this area, it's still really bad and should be avoided whenever possible. Usually mission makers have these sort of enemy numbers in order to increase the difficulty of the mission but ironically when performance drops from this, it has the tendency to do the complete opposite as if the mission is performing badly on clients chances are is running like shit on the server aswell and the worse the server performs, the worse the AI performs. This makes them dumber, slower to react as the game tries to keep up.
+
+Another common problem is poorly optimized scripting. Scripts as a mission maker are both your best friend and your worst enemy, you need to know when and how to employ them and try to avoid using them if they're not needed. Without going into too much detail, ARMA has two scripting 'engines' that have their own purpose and understanding this purpose is important for both basic and advanced scripting(but especially for the latter). 
+The two engines are Non-scheduled (Called) and Scheduled (Spawned), the main difference between the two is Called scripts have the highest priority and subsequently run the best but are linked directly to the games simulation. What this means in lame-man terms is that if you're running a poorly optimized script in a non-scheduled environment it can and will cause micro-stutters where the entire game will lock up. Regardless, whenever possible you should be scripting in a non-scheduled environment as when done properly it will have the lowest impact on performance.
+
+Scheduled scripts run on their own thread independent of the games simulation, despite this they actually have the more noticeable performance problems of the two. Poorly optimized scheduled scripts can lead to serious frame rate loss and also cause 'script lag' as all scripts that run in a scheduled environment will run slower from the performance loss. This was a significant issue for mods like ACE2 for ARMA 2 where poorly optimized scripts in a scheduled environment could lead to their wound system completely breaking as it would be stuck in time dilation and was part of the reason ACE3 moved to a completely non-scheduled system.
+
+The best way to avoid these problems is to avoid using an excessive number of loops, this includes 'while' and 'waituntil' loops. Trigger conditions are also loops and so are addactions. This isn't to say you should remove all loops from your mission but rather you need to optimize them and understand that unless you set it to run otherwise, the condition will be checked every frame. There's multiple tricks to simplify condition checks and optimize them (Lazy evaluation is one of the best) but the very best way is to understand the performance cost. Stuff like 'nearestobject' etc is extremely costly and should never be run every frame.
 
 ## Expect Competency, don't expect miracles
---TODO--
+Expect that the players will be competent, expect that prior to the mission adequate recon of the area was done and design the mission around that. This is discussed in detail in how to write a briefing: https://github.com/Kieranator/BadArma/wiki/How-to-write-a-Briefing
+
+This is an extension of what was previously discussed in regards to 'hard counters' in the static weapon section of this guide. While it's very much possible for a player to shoot down a helicopter with their automatic rifle or with a lucky AT rocket it's not a common thing, it's a 'miracle'. These are probably one off things that happened due to sheer luck and should not be treated as something people can actually achieve reliably. Balance your mission with this in mind.
 
 ## Never rush a mission, check, check and check again
---TODO--
+Something that comes up a lot is missions get rushed, people want to get their mission out as soon as possible and due to lack of time or over-enthusiasm, put the cart before the horse and end up with a broken mission that could have been avoided if testing was done on it prior to going live.
+
+If you are relying on complex scripts, please test your mission thoroughly prior to the actual session. Testing it in the editor is not enough, test it on a dedicated server.
 
 ## Gimmick Missions Vs. 'Real' missions
---TODO--
+This has become more of an issue in Arma 3 than it was in Arma 2 but it seems gimmick missions are not being held to the same standards as a real missions are, and I don't mean by the players.
+
+Gimmick missions are not supposed to be taken too seriously, so when a mission maker makes it balls to the wall harder than a typical 'real' mission it's not going to be fun for anyone involved. Just because the players are going to relax and take it easy doesn't mean the mission maker can make stupid mistakes that lead to an unfun, unenjoyable mission.
+
+Expect the players to be less organized so the difficulty should be adjusted accordingly.
 
 ##Example basic mission types##
 
