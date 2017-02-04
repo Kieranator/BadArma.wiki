@@ -79,7 +79,7 @@ The interaction menu is vital. You can configure these bindings
 
 #Oh, word?
 **Dslyecxi's [TTP3](http://ttp3.dslyecxi.com/) is way too long.**  
-The **[[Badger Handbook|badger-handbook]]** is short, please skim.
+The **[[Badger Handbook|badger-handbook]]** is short.
 
 **A good read for new players:**
 - [[How to Do Good as a Fireteam Member|the-fireteam]]  
